@@ -3959,6 +3959,1086 @@
       "audioId": "yor-l049-d007",
       "text": "Wọ́n pín in. Ìtàn náà kọ́ wa pé ká máa ṣeun sí àwọn ẹlòmíì, torí a kì í mọ ohun tí ọ̀la ń fún wa.",
       "legacyPath": "yoruba/dialogue/won_pin_in_itan_naa_ko_wa_pe_ka_maa_seun_si_awon_elomii_tori_a_ki_i_mo_ohun_ti_ola_n_fun_wa.mp3"
+    },
+    {
+      "level": 31,
+      "type": "vocabulary",
+      "audioId": "yor-l031-v001",
+      "text": "ọkọ̀",
+      "legacyPath": null,
+      "recordingStatus": "PENDING_NATIVE_REVIEW"
+    },
+    {
+      "level": 31,
+      "type": "vocabulary",
+      "audioId": "yor-l031-v002",
+      "text": "ọkọ̀ ayọ́kẹ́lẹ́",
+      "legacyPath": null,
+      "recordingStatus": "PENDING_NATIVE_REVIEW"
+    },
+    {
+      "level": 31,
+      "type": "vocabulary",
+      "audioId": "yor-l031-v003",
+      "text": "ọkọ̀ akérò",
+      "legacyPath": null,
+      "recordingStatus": "PENDING_NATIVE_REVIEW"
+    },
+    {
+      "level": 31,
+      "type": "vocabulary",
+      "audioId": "yor-l031-v004",
+      "text": "ọkọ̀ ojú irin",
+      "legacyPath": null,
+      "recordingStatus": "PENDING_NATIVE_REVIEW"
+    },
+    {
+      "level": 31,
+      "type": "vocabulary",
+      "audioId": "yor-l031-v005",
+      "text": "awakọ̀",
+      "legacyPath": null,
+      "recordingStatus": "PENDING_NATIVE_REVIEW"
+    },
+    {
+      "level": 31,
+      "type": "vocabulary",
+      "audioId": "yor-l031-v006",
+      "text": "arìnrìn-àjò",
+      "legacyPath": null,
+      "recordingStatus": "PENDING_NATIVE_REVIEW"
+    },
+    {
+      "level": 31,
+      "type": "vocabulary",
+      "audioId": "yor-l031-v007",
+      "text": "ibùdó",
+      "legacyPath": null,
+      "recordingStatus": "PENDING_NATIVE_REVIEW"
+    },
+    {
+      "level": 31,
+      "type": "vocabulary",
+      "audioId": "yor-l031-v008",
+      "text": "ọ̀nà",
+      "legacyPath": null,
+      "recordingStatus": "PENDING_NATIVE_REVIEW"
+    },
+    {
+      "level": 31,
+      "type": "vocabulary",
+      "audioId": "yor-l031-v009",
+      "text": "ìrìnàjò",
+      "legacyPath": null,
+      "recordingStatus": "PENDING_NATIVE_REVIEW"
+    },
+    {
+      "level": 31,
+      "type": "vocabulary",
+      "audioId": "yor-l031-v010",
+      "text": "dé",
+      "legacyPath": null,
+      "recordingStatus": "PENDING_NATIVE_REVIEW"
+    },
+    {
+      "level": 31,
+      "type": "dialogue",
+      "audioId": "yor-l031-d001",
+      "text": "Ẹ káàsán. Ṣé ọkọ̀ akérò sí Ìbàdàn ti lọ?",
+      "legacyPath": null,
+      "recordingStatus": "PENDING_NATIVE_REVIEW"
+    },
+    {
+      "level": 31,
+      "type": "dialogue",
+      "audioId": "yor-l031-d002",
+      "text": "Bẹ́ẹ̀ ni, ṣùgbọ́n òmíràn yóò dé láìpẹ́.",
+      "legacyPath": null,
+      "recordingStatus": "PENDING_NATIVE_REVIEW"
+    },
+    {
+      "level": 31,
+      "type": "dialogue",
+      "audioId": "yor-l031-d003",
+      "text": "Níbo ni ibùdó rẹ̀ wà?",
+      "legacyPath": null,
+      "recordingStatus": "PENDING_NATIVE_REVIEW"
+    },
+    {
+      "level": 31,
+      "type": "dialogue",
+      "audioId": "yor-l031-d004",
+      "text": "Ó wà lẹ́gbẹ̀ẹ́ ọjà.",
+      "legacyPath": null,
+      "recordingStatus": "PENDING_NATIVE_REVIEW"
+    },
+    {
+      "level": 31,
+      "type": "dialogue",
+      "audioId": "yor-l031-d005",
+      "text": "Ẹ ṣé. Màá dúró de e níbẹ̀.",
+      "legacyPath": null,
+      "recordingStatus": "PENDING_NATIVE_REVIEW"
+    },
+    {
+      "level": 32,
+      "type": "vocabulary",
+      "audioId": "yor-l032-v001",
+      "text": "ilé-ẹ̀kọ́",
+      "legacyPath": null,
+      "recordingStatus": "PENDING_NATIVE_REVIEW"
+    },
+    {
+      "level": 32,
+      "type": "vocabulary",
+      "audioId": "yor-l032-v002",
+      "text": "akẹ́kọ̀ọ́",
+      "legacyPath": null,
+      "recordingStatus": "PENDING_NATIVE_REVIEW"
+    },
+    {
+      "level": 32,
+      "type": "vocabulary",
+      "audioId": "yor-l032-v003",
+      "text": "olùkọ́",
+      "legacyPath": null,
+      "recordingStatus": "PENDING_NATIVE_REVIEW"
+    },
+    {
+      "level": 32,
+      "type": "vocabulary",
+      "audioId": "yor-l032-v004",
+      "text": "kíláàsì",
+      "legacyPath": null,
+      "recordingStatus": "PENDING_NATIVE_REVIEW"
+    },
+    {
+      "level": 32,
+      "type": "vocabulary",
+      "audioId": "yor-l032-v005",
+      "text": "ẹ̀kọ́",
+      "legacyPath": null,
+      "recordingStatus": "PENDING_NATIVE_REVIEW"
+    },
+    {
+      "level": 32,
+      "type": "vocabulary",
+      "audioId": "yor-l032-v006",
+      "text": "ìwé",
+      "legacyPath": null,
+      "recordingStatus": "PENDING_NATIVE_REVIEW"
+    },
+    {
+      "level": 32,
+      "type": "vocabulary",
+      "audioId": "yor-l032-v007",
+      "text": "kàwé",
+      "legacyPath": null,
+      "recordingStatus": "PENDING_NATIVE_REVIEW"
+    },
+    {
+      "level": 32,
+      "type": "vocabulary",
+      "audioId": "yor-l032-v008",
+      "text": "kọ",
+      "legacyPath": null,
+      "recordingStatus": "PENDING_NATIVE_REVIEW"
+    },
+    {
+      "level": 32,
+      "type": "vocabulary",
+      "audioId": "yor-l032-v009",
+      "text": "béèrè",
+      "legacyPath": null,
+      "recordingStatus": "PENDING_NATIVE_REVIEW"
+    },
+    {
+      "level": 32,
+      "type": "vocabulary",
+      "audioId": "yor-l032-v010",
+      "text": "dáhùn",
+      "legacyPath": null,
+      "recordingStatus": "PENDING_NATIVE_REVIEW"
+    },
+    {
+      "level": 32,
+      "type": "dialogue",
+      "audioId": "yor-l032-d001",
+      "text": "Ẹ káàárọ̀, olùkọ́. Ṣé a lè béèrè ìbéèrè?",
+      "legacyPath": null,
+      "recordingStatus": "PENDING_NATIVE_REVIEW"
+    },
+    {
+      "level": 32,
+      "type": "dialogue",
+      "audioId": "yor-l032-d002",
+      "text": "Bẹ́ẹ̀ ni. Kí ni ẹ fẹ́ mọ̀?",
+      "legacyPath": null,
+      "recordingStatus": "PENDING_NATIVE_REVIEW"
+    },
+    {
+      "level": 32,
+      "type": "dialogue",
+      "audioId": "yor-l032-d003",
+      "text": "Báwo la ṣe kọ ọ̀rọ̀ yìí?",
+      "legacyPath": null,
+      "recordingStatus": "PENDING_NATIVE_REVIEW"
+    },
+    {
+      "level": 32,
+      "type": "dialogue",
+      "audioId": "yor-l032-d004",
+      "text": "Ẹ kọ́ ọ sí inú ìwé yín.",
+      "legacyPath": null,
+      "recordingStatus": "PENDING_NATIVE_REVIEW"
+    },
+    {
+      "level": 32,
+      "type": "dialogue",
+      "audioId": "yor-l032-d005",
+      "text": "A ti lóye rẹ̀. Ẹ ṣé.",
+      "legacyPath": null,
+      "recordingStatus": "PENDING_NATIVE_REVIEW"
+    },
+    {
+      "level": 33,
+      "type": "vocabulary",
+      "audioId": "yor-l033-v001",
+      "text": "aṣọ",
+      "legacyPath": null,
+      "recordingStatus": "PENDING_NATIVE_REVIEW"
+    },
+    {
+      "level": 33,
+      "type": "vocabulary",
+      "audioId": "yor-l033-v002",
+      "text": "bàtà",
+      "legacyPath": null,
+      "recordingStatus": "PENDING_NATIVE_REVIEW"
+    },
+    {
+      "level": 33,
+      "type": "vocabulary",
+      "audioId": "yor-l033-v003",
+      "text": "fìlà",
+      "legacyPath": null,
+      "recordingStatus": "PENDING_NATIVE_REVIEW"
+    },
+    {
+      "level": 33,
+      "type": "vocabulary",
+      "audioId": "yor-l033-v004",
+      "text": "aṣọ òkè",
+      "legacyPath": null,
+      "recordingStatus": "PENDING_NATIVE_REVIEW"
+    },
+    {
+      "level": 33,
+      "type": "vocabulary",
+      "audioId": "yor-l033-v005",
+      "text": "wọ̀",
+      "legacyPath": null,
+      "recordingStatus": "PENDING_NATIVE_REVIEW"
+    },
+    {
+      "level": 33,
+      "type": "vocabulary",
+      "audioId": "yor-l033-v006",
+      "text": "rà",
+      "legacyPath": null,
+      "recordingStatus": "PENDING_NATIVE_REVIEW"
+    },
+    {
+      "level": 33,
+      "type": "vocabulary",
+      "audioId": "yor-l033-v007",
+      "text": "tóbi",
+      "legacyPath": null,
+      "recordingStatus": "PENDING_NATIVE_REVIEW"
+    },
+    {
+      "level": 33,
+      "type": "vocabulary",
+      "audioId": "yor-l033-v008",
+      "text": "kékeré",
+      "legacyPath": null,
+      "recordingStatus": "PENDING_NATIVE_REVIEW"
+    },
+    {
+      "level": 33,
+      "type": "vocabulary",
+      "audioId": "yor-l033-v009",
+      "text": "tuntun",
+      "legacyPath": null,
+      "recordingStatus": "PENDING_NATIVE_REVIEW"
+    },
+    {
+      "level": 33,
+      "type": "vocabulary",
+      "audioId": "yor-l033-v010",
+      "text": "àtijọ́",
+      "legacyPath": null,
+      "recordingStatus": "PENDING_NATIVE_REVIEW"
+    },
+    {
+      "level": 33,
+      "type": "dialogue",
+      "audioId": "yor-l033-d001",
+      "text": "Ẹ káàsán. Mo fẹ́ rà aṣọ.",
+      "legacyPath": null,
+      "recordingStatus": "PENDING_NATIVE_REVIEW"
+    },
+    {
+      "level": 33,
+      "type": "dialogue",
+      "audioId": "yor-l033-d002",
+      "text": "Irú aṣọ wo ni ẹ fẹ́?",
+      "legacyPath": null,
+      "recordingStatus": "PENDING_NATIVE_REVIEW"
+    },
+    {
+      "level": 33,
+      "type": "dialogue",
+      "audioId": "yor-l033-d003",
+      "text": "Mo fẹ́ aṣọ tuntun tó bá mi mu.",
+      "legacyPath": null,
+      "recordingStatus": "PENDING_NATIVE_REVIEW"
+    },
+    {
+      "level": 33,
+      "type": "dialogue",
+      "audioId": "yor-l033-d004",
+      "text": "Ẹ wo èyí. Ṣé ó tóbi jù fún yín?",
+      "legacyPath": null,
+      "recordingStatus": "PENDING_NATIVE_REVIEW"
+    },
+    {
+      "level": 33,
+      "type": "dialogue",
+      "audioId": "yor-l033-d005",
+      "text": "Rárá, ó dára fún mi. Èló ni?",
+      "legacyPath": null,
+      "recordingStatus": "PENDING_NATIVE_REVIEW"
+    },
+    {
+      "level": 34,
+      "type": "vocabulary",
+      "audioId": "yor-l034-v001",
+      "text": "ìdáná",
+      "legacyPath": null,
+      "recordingStatus": "PENDING_NATIVE_REVIEW"
+    },
+    {
+      "level": 34,
+      "type": "vocabulary",
+      "audioId": "yor-l034-v002",
+      "text": "oúnjẹ",
+      "legacyPath": null,
+      "recordingStatus": "PENDING_NATIVE_REVIEW"
+    },
+    {
+      "level": 34,
+      "type": "vocabulary",
+      "audioId": "yor-l034-v003",
+      "text": "ìrẹsì",
+      "legacyPath": null,
+      "recordingStatus": "PENDING_NATIVE_REVIEW"
+    },
+    {
+      "level": 34,
+      "type": "vocabulary",
+      "audioId": "yor-l034-v004",
+      "text": "ẹ̀wà",
+      "legacyPath": null,
+      "recordingStatus": "PENDING_NATIVE_REVIEW"
+    },
+    {
+      "level": 34,
+      "type": "vocabulary",
+      "audioId": "yor-l034-v005",
+      "text": "ẹran",
+      "legacyPath": null,
+      "recordingStatus": "PENDING_NATIVE_REVIEW"
+    },
+    {
+      "level": 34,
+      "type": "vocabulary",
+      "audioId": "yor-l034-v006",
+      "text": "ẹja",
+      "legacyPath": null,
+      "recordingStatus": "PENDING_NATIVE_REVIEW"
+    },
+    {
+      "level": 34,
+      "type": "vocabulary",
+      "audioId": "yor-l034-v007",
+      "text": "iyọ̀",
+      "legacyPath": null,
+      "recordingStatus": "PENDING_NATIVE_REVIEW"
+    },
+    {
+      "level": 34,
+      "type": "vocabulary",
+      "audioId": "yor-l034-v008",
+      "text": "epo",
+      "legacyPath": null,
+      "recordingStatus": "PENDING_NATIVE_REVIEW"
+    },
+    {
+      "level": 34,
+      "type": "vocabulary",
+      "audioId": "yor-l034-v009",
+      "text": "sè",
+      "legacyPath": null,
+      "recordingStatus": "PENDING_NATIVE_REVIEW"
+    },
+    {
+      "level": 34,
+      "type": "vocabulary",
+      "audioId": "yor-l034-v010",
+      "text": "jẹ",
+      "legacyPath": null,
+      "recordingStatus": "PENDING_NATIVE_REVIEW"
+    },
+    {
+      "level": 34,
+      "type": "dialogue",
+      "audioId": "yor-l034-d001",
+      "text": "Jọ̀wọ́, mú ìrẹsì wá síbí.",
+      "legacyPath": null,
+      "recordingStatus": "PENDING_NATIVE_REVIEW"
+    },
+    {
+      "level": 34,
+      "type": "dialogue",
+      "audioId": "yor-l034-d002",
+      "text": "Èmi yóò mú un wá. Ṣé a nílò ẹja?",
+      "legacyPath": null,
+      "recordingStatus": "PENDING_NATIVE_REVIEW"
+    },
+    {
+      "level": 34,
+      "type": "dialogue",
+      "audioId": "yor-l034-d003",
+      "text": "Bẹ́ẹ̀ ni. Fi iyọ̀ díẹ̀ sínú rẹ̀ náà.",
+      "legacyPath": null,
+      "recordingStatus": "PENDING_NATIVE_REVIEW"
+    },
+    {
+      "level": 34,
+      "type": "dialogue",
+      "audioId": "yor-l034-d004",
+      "text": "Ṣé epo ti tó?",
+      "legacyPath": null,
+      "recordingStatus": "PENDING_NATIVE_REVIEW"
+    },
+    {
+      "level": 34,
+      "type": "dialogue",
+      "audioId": "yor-l034-d005",
+      "text": "Ó tó. Oúnjẹ náà yóò tètè ṣe tán.",
+      "legacyPath": null,
+      "recordingStatus": "PENDING_NATIVE_REVIEW"
+    },
+    {
+      "level": 35,
+      "type": "vocabulary",
+      "audioId": "yor-l035-v001",
+      "text": "fóònù",
+      "legacyPath": null,
+      "recordingStatus": "PENDING_NATIVE_REVIEW"
+    },
+    {
+      "level": 35,
+      "type": "vocabulary",
+      "audioId": "yor-l035-v002",
+      "text": "kọ̀ǹpútà",
+      "legacyPath": null,
+      "recordingStatus": "PENDING_NATIVE_REVIEW"
+    },
+    {
+      "level": 35,
+      "type": "vocabulary",
+      "audioId": "yor-l035-v003",
+      "text": "íńtánẹ́ẹ̀tì",
+      "legacyPath": null,
+      "recordingStatus": "PENDING_NATIVE_REVIEW"
+    },
+    {
+      "level": 35,
+      "type": "vocabulary",
+      "audioId": "yor-l035-v004",
+      "text": "ìfiránṣẹ́",
+      "legacyPath": null,
+      "recordingStatus": "PENDING_NATIVE_REVIEW"
+    },
+    {
+      "level": 35,
+      "type": "vocabulary",
+      "audioId": "yor-l035-v005",
+      "text": "pe",
+      "legacyPath": null,
+      "recordingStatus": "PENDING_NATIVE_REVIEW"
+    },
+    {
+      "level": 35,
+      "type": "vocabulary",
+      "audioId": "yor-l035-v006",
+      "text": "ránṣẹ́",
+      "legacyPath": null,
+      "recordingStatus": "PENDING_NATIVE_REVIEW"
+    },
+    {
+      "level": 35,
+      "type": "vocabulary",
+      "audioId": "yor-l035-v007",
+      "text": "fọ́tò",
+      "legacyPath": null,
+      "recordingStatus": "PENDING_NATIVE_REVIEW"
+    },
+    {
+      "level": 35,
+      "type": "vocabulary",
+      "audioId": "yor-l035-v008",
+      "text": "fídíò",
+      "legacyPath": null,
+      "recordingStatus": "PENDING_NATIVE_REVIEW"
+    },
+    {
+      "level": 35,
+      "type": "vocabulary",
+      "audioId": "yor-l035-v009",
+      "text": "gba",
+      "legacyPath": null,
+      "recordingStatus": "PENDING_NATIVE_REVIEW"
+    },
+    {
+      "level": 35,
+      "type": "vocabulary",
+      "audioId": "yor-l035-v010",
+      "text": "ṣí",
+      "legacyPath": null,
+      "recordingStatus": "PENDING_NATIVE_REVIEW"
+    },
+    {
+      "level": 35,
+      "type": "dialogue",
+      "audioId": "yor-l035-d001",
+      "text": "Ṣé o rí ìfiránṣẹ́ tí mo rán sí ọ?",
+      "legacyPath": null,
+      "recordingStatus": "PENDING_NATIVE_REVIEW"
+    },
+    {
+      "level": 35,
+      "type": "dialogue",
+      "audioId": "yor-l035-d002",
+      "text": "Bẹ́ẹ̀ ni, mo rí i lórí fóònù mi.",
+      "legacyPath": null,
+      "recordingStatus": "PENDING_NATIVE_REVIEW"
+    },
+    {
+      "level": 35,
+      "type": "dialogue",
+      "audioId": "yor-l035-d003",
+      "text": "Mo tún fi fọ́tò ránṣẹ́.",
+      "legacyPath": null,
+      "recordingStatus": "PENDING_NATIVE_REVIEW"
+    },
+    {
+      "level": 35,
+      "type": "dialogue",
+      "audioId": "yor-l035-d004",
+      "text": "Mi ò tíì rí fọ́tò náà; íńtánẹ́ẹ̀tì kò ṣiṣẹ́.",
+      "legacyPath": null,
+      "recordingStatus": "PENDING_NATIVE_REVIEW"
+    },
+    {
+      "level": 35,
+      "type": "dialogue",
+      "audioId": "yor-l035-d005",
+      "text": "Ó yá, màá tún rán an sí ọ lẹ́yìn náà.",
+      "legacyPath": null,
+      "recordingStatus": "PENDING_NATIVE_REVIEW"
+    },
+    {
+      "level": 36,
+      "type": "vocabulary",
+      "audioId": "yor-l036-v001",
+      "text": "ilé ìwòsàn",
+      "legacyPath": null,
+      "recordingStatus": "PENDING_NATIVE_REVIEW"
+    },
+    {
+      "level": 36,
+      "type": "vocabulary",
+      "audioId": "yor-l036-v002",
+      "text": "ilé ìwé ìkàwé",
+      "legacyPath": null,
+      "recordingStatus": "PENDING_NATIVE_REVIEW"
+    },
+    {
+      "level": 36,
+      "type": "vocabulary",
+      "audioId": "yor-l036-v003",
+      "text": "báǹkì",
+      "legacyPath": null,
+      "recordingStatus": "PENDING_NATIVE_REVIEW"
+    },
+    {
+      "level": 36,
+      "type": "vocabulary",
+      "audioId": "yor-l036-v004",
+      "text": "ibùdó ọkọ̀",
+      "legacyPath": null,
+      "recordingStatus": "PENDING_NATIVE_REVIEW"
+    },
+    {
+      "level": 36,
+      "type": "vocabulary",
+      "audioId": "yor-l036-v005",
+      "text": "ọjà",
+      "legacyPath": null,
+      "recordingStatus": "PENDING_NATIVE_REVIEW"
+    },
+    {
+      "level": 36,
+      "type": "vocabulary",
+      "audioId": "yor-l036-v006",
+      "text": "ilé iṣẹ́ ọlọ́pàá",
+      "legacyPath": null,
+      "recordingStatus": "PENDING_NATIVE_REVIEW"
+    },
+    {
+      "level": 36,
+      "type": "vocabulary",
+      "audioId": "yor-l036-v007",
+      "text": "ilé ìjọ́sìn",
+      "legacyPath": null,
+      "recordingStatus": "PENDING_NATIVE_REVIEW"
+    },
+    {
+      "level": 36,
+      "type": "vocabulary",
+      "audioId": "yor-l036-v008",
+      "text": "ilé ìjọba",
+      "legacyPath": null,
+      "recordingStatus": "PENDING_NATIVE_REVIEW"
+    },
+    {
+      "level": 36,
+      "type": "vocabulary",
+      "audioId": "yor-l036-v009",
+      "text": "wà lẹ́gbẹ̀ẹ́",
+      "legacyPath": null,
+      "recordingStatus": "PENDING_NATIVE_REVIEW"
+    },
+    {
+      "level": 36,
+      "type": "vocabulary",
+      "audioId": "yor-l036-v010",
+      "text": "wà níwájú",
+      "legacyPath": null,
+      "recordingStatus": "PENDING_NATIVE_REVIEW"
+    },
+    {
+      "level": 36,
+      "type": "dialogue",
+      "audioId": "yor-l036-d001",
+      "text": "Ẹ jọ̀ọ́, níbo ni báǹkì wà?",
+      "legacyPath": null,
+      "recordingStatus": "PENDING_NATIVE_REVIEW"
+    },
+    {
+      "level": 36,
+      "type": "dialogue",
+      "audioId": "yor-l036-d002",
+      "text": "Ó wà lẹ́gbẹ̀ẹ́ ọjà.",
+      "legacyPath": null,
+      "recordingStatus": "PENDING_NATIVE_REVIEW"
+    },
+    {
+      "level": 36,
+      "type": "dialogue",
+      "audioId": "yor-l036-d003",
+      "text": "Ṣé ilé ìwòsàn tún wà ní agbègbè yìí?",
+      "legacyPath": null,
+      "recordingStatus": "PENDING_NATIVE_REVIEW"
+    },
+    {
+      "level": 36,
+      "type": "dialogue",
+      "audioId": "yor-l036-d004",
+      "text": "Bẹ́ẹ̀ ni, ó wà níwájú ibùdó ọkọ̀.",
+      "legacyPath": null,
+      "recordingStatus": "PENDING_NATIVE_REVIEW"
+    },
+    {
+      "level": 36,
+      "type": "dialogue",
+      "audioId": "yor-l036-d005",
+      "text": "Ẹ ṣé gan-an fún ìrànlọ́wọ́ yín.",
+      "legacyPath": null,
+      "recordingStatus": "PENDING_NATIVE_REVIEW"
+    },
+    {
+      "level": 37,
+      "type": "vocabulary",
+      "audioId": "yor-l037-v001",
+      "text": "èto",
+      "legacyPath": null,
+      "recordingStatus": "PENDING_NATIVE_REVIEW"
+    },
+    {
+      "level": 37,
+      "type": "vocabulary",
+      "audioId": "yor-l037-v002",
+      "text": "ètò iṣẹ́",
+      "legacyPath": null,
+      "recordingStatus": "PENDING_NATIVE_REVIEW"
+    },
+    {
+      "level": 37,
+      "type": "vocabulary",
+      "audioId": "yor-l037-v003",
+      "text": "ọ̀la",
+      "legacyPath": null,
+      "recordingStatus": "PENDING_NATIVE_REVIEW"
+    },
+    {
+      "level": 37,
+      "type": "vocabulary",
+      "audioId": "yor-l037-v004",
+      "text": "lọ́sẹ̀ tó ń bọ̀",
+      "legacyPath": null,
+      "recordingStatus": "PENDING_NATIVE_REVIEW"
+    },
+    {
+      "level": 37,
+      "type": "vocabulary",
+      "audioId": "yor-l037-v005",
+      "text": "fẹ́",
+      "legacyPath": null,
+      "recordingStatus": "PENDING_NATIVE_REVIEW"
+    },
+    {
+      "level": 37,
+      "type": "vocabulary",
+      "audioId": "yor-l037-v006",
+      "text": "lè",
+      "legacyPath": null,
+      "recordingStatus": "PENDING_NATIVE_REVIEW"
+    },
+    {
+      "level": 37,
+      "type": "vocabulary",
+      "audioId": "yor-l037-v007",
+      "text": "gbọ́dọ̀",
+      "legacyPath": null,
+      "recordingStatus": "PENDING_NATIVE_REVIEW"
+    },
+    {
+      "level": 37,
+      "type": "vocabulary",
+      "audioId": "yor-l037-v008",
+      "text": "nílò",
+      "legacyPath": null,
+      "recordingStatus": "PENDING_NATIVE_REVIEW"
+    },
+    {
+      "level": 37,
+      "type": "vocabulary",
+      "audioId": "yor-l037-v009",
+      "text": "ṣètò",
+      "legacyPath": null,
+      "recordingStatus": "PENDING_NATIVE_REVIEW"
+    },
+    {
+      "level": 37,
+      "type": "vocabulary",
+      "audioId": "yor-l037-v010",
+      "text": "ṣe tán",
+      "legacyPath": null,
+      "recordingStatus": "PENDING_NATIVE_REVIEW"
+    },
+    {
+      "level": 37,
+      "type": "dialogue",
+      "audioId": "yor-l037-d001",
+      "text": "Kí ni èto rẹ fún lọ́la?",
+      "legacyPath": null,
+      "recordingStatus": "PENDING_NATIVE_REVIEW"
+    },
+    {
+      "level": 37,
+      "type": "dialogue",
+      "audioId": "yor-l037-d002",
+      "text": "Mo fẹ́ lọ sí ọjà ní òwúrọ̀.",
+      "legacyPath": null,
+      "recordingStatus": "PENDING_NATIVE_REVIEW"
+    },
+    {
+      "level": 37,
+      "type": "dialogue",
+      "audioId": "yor-l037-d003",
+      "text": "Ṣé o lè dé síbí ní ọ̀sán?",
+      "legacyPath": null,
+      "recordingStatus": "PENDING_NATIVE_REVIEW"
+    },
+    {
+      "level": 37,
+      "type": "dialogue",
+      "audioId": "yor-l037-d004",
+      "text": "Bẹ́ẹ̀ ni, ṣùgbọ́n mo gbọ́dọ̀ parí iṣẹ́ mi kọ́kọ́.",
+      "legacyPath": null,
+      "recordingStatus": "PENDING_NATIVE_REVIEW"
+    },
+    {
+      "level": 37,
+      "type": "dialogue",
+      "audioId": "yor-l037-d005",
+      "text": "Ó dára. Ẹ jẹ́ ká pàdé ní agogo mẹ́ta.",
+      "legacyPath": null,
+      "recordingStatus": "PENDING_NATIVE_REVIEW"
+    },
+    {
+      "level": 38,
+      "type": "vocabulary",
+      "audioId": "yor-l038-v001",
+      "text": "dára",
+      "legacyPath": null,
+      "recordingStatus": "PENDING_NATIVE_REVIEW"
+    },
+    {
+      "level": 38,
+      "type": "vocabulary",
+      "audioId": "yor-l038-v002",
+      "text": "burú",
+      "legacyPath": null,
+      "recordingStatus": "PENDING_NATIVE_REVIEW"
+    },
+    {
+      "level": 38,
+      "type": "vocabulary",
+      "audioId": "yor-l038-v003",
+      "text": "ga",
+      "legacyPath": null,
+      "recordingStatus": "PENDING_NATIVE_REVIEW"
+    },
+    {
+      "level": 38,
+      "type": "vocabulary",
+      "audioId": "yor-l038-v004",
+      "text": "kúrú",
+      "legacyPath": null,
+      "recordingStatus": "PENDING_NATIVE_REVIEW"
+    },
+    {
+      "level": 38,
+      "type": "vocabulary",
+      "audioId": "yor-l038-v005",
+      "text": "gùn",
+      "legacyPath": null,
+      "recordingStatus": "PENDING_NATIVE_REVIEW"
+    },
+    {
+      "level": 38,
+      "type": "vocabulary",
+      "audioId": "yor-l038-v006",
+      "text": "yára",
+      "legacyPath": null,
+      "recordingStatus": "PENDING_NATIVE_REVIEW"
+    },
+    {
+      "level": 38,
+      "type": "vocabulary",
+      "audioId": "yor-l038-v007",
+      "text": "lọ́ra",
+      "legacyPath": null,
+      "recordingStatus": "PENDING_NATIVE_REVIEW"
+    },
+    {
+      "level": 38,
+      "type": "vocabulary",
+      "audioId": "yor-l038-v008",
+      "text": "dọ́gba",
+      "legacyPath": null,
+      "recordingStatus": "PENDING_NATIVE_REVIEW"
+    },
+    {
+      "level": 38,
+      "type": "vocabulary",
+      "audioId": "yor-l038-v009",
+      "text": "jù",
+      "legacyPath": null,
+      "recordingStatus": "PENDING_NATIVE_REVIEW"
+    },
+    {
+      "level": 38,
+      "type": "vocabulary",
+      "audioId": "yor-l038-v010",
+      "text": "bíi",
+      "legacyPath": null,
+      "recordingStatus": "PENDING_NATIVE_REVIEW"
+    },
+    {
+      "level": 38,
+      "type": "dialogue",
+      "audioId": "yor-l038-d001",
+      "text": "Èwo ni o fẹ́, ọkọ̀ yìí tàbí èyẹn?",
+      "legacyPath": null,
+      "recordingStatus": "PENDING_NATIVE_REVIEW"
+    },
+    {
+      "level": 38,
+      "type": "dialogue",
+      "audioId": "yor-l038-d002",
+      "text": "Èyí dára, ṣùgbọ́n èyẹn yára ju u lọ.",
+      "legacyPath": null,
+      "recordingStatus": "PENDING_NATIVE_REVIEW"
+    },
+    {
+      "level": 38,
+      "type": "dialogue",
+      "audioId": "yor-l038-d003",
+      "text": "Ṣé ó tún tóbi ju èyí lọ?",
+      "legacyPath": null,
+      "recordingStatus": "PENDING_NATIVE_REVIEW"
+    },
+    {
+      "level": 38,
+      "type": "dialogue",
+      "audioId": "yor-l038-d004",
+      "text": "Bẹ́ẹ̀ ni. Ṣùgbọ́n èyí kúrú sí i.",
+      "legacyPath": null,
+      "recordingStatus": "PENDING_NATIVE_REVIEW"
+    },
+    {
+      "level": 38,
+      "type": "dialogue",
+      "audioId": "yor-l038-d005",
+      "text": "Ó dáa, ẹ jẹ́ ká yan èyí tó bá wa mu.",
+      "legacyPath": null,
+      "recordingStatus": "PENDING_NATIVE_REVIEW"
+    },
+    {
+      "level": 39,
+      "type": "vocabulary",
+      "audioId": "yor-l039-v001",
+      "text": "ìṣòro",
+      "legacyPath": null,
+      "recordingStatus": "PENDING_NATIVE_REVIEW"
+    },
+    {
+      "level": 39,
+      "type": "vocabulary",
+      "audioId": "yor-l039-v002",
+      "text": "ojútùú",
+      "legacyPath": null,
+      "recordingStatus": "PENDING_NATIVE_REVIEW"
+    },
+    {
+      "level": 39,
+      "type": "vocabulary",
+      "audioId": "yor-l039-v003",
+      "text": "ràn lọ́wọ́",
+      "legacyPath": null,
+      "recordingStatus": "PENDING_NATIVE_REVIEW"
+    },
+    {
+      "level": 39,
+      "type": "vocabulary",
+      "audioId": "yor-l039-v004",
+      "text": "bàjẹ́",
+      "legacyPath": null,
+      "recordingStatus": "PENDING_NATIVE_REVIEW"
+    },
+    {
+      "level": 39,
+      "type": "vocabulary",
+      "audioId": "yor-l039-v005",
+      "text": "sọnù",
+      "legacyPath": null,
+      "recordingStatus": "PENDING_NATIVE_REVIEW"
+    },
+    {
+      "level": 39,
+      "type": "vocabulary",
+      "audioId": "yor-l039-v006",
+      "text": "túnṣe",
+      "legacyPath": null,
+      "recordingStatus": "PENDING_NATIVE_REVIEW"
+    },
+    {
+      "level": 39,
+      "type": "vocabulary",
+      "audioId": "yor-l039-v007",
+      "text": "ṣàlàyé",
+      "legacyPath": null,
+      "recordingStatus": "PENDING_NATIVE_REVIEW"
+    },
+    {
+      "level": 39,
+      "type": "vocabulary",
+      "audioId": "yor-l039-v008",
+      "text": "gbìyànjú",
+      "legacyPath": null,
+      "recordingStatus": "PENDING_NATIVE_REVIEW"
+    },
+    {
+      "level": 39,
+      "type": "vocabulary",
+      "audioId": "yor-l039-v009",
+      "text": "ṣàyẹ̀wò",
+      "legacyPath": null,
+      "recordingStatus": "PENDING_NATIVE_REVIEW"
+    },
+    {
+      "level": 39,
+      "type": "vocabulary",
+      "audioId": "yor-l039-v010",
+      "text": "parí",
+      "legacyPath": null,
+      "recordingStatus": "PENDING_NATIVE_REVIEW"
+    },
+    {
+      "level": 39,
+      "type": "dialogue",
+      "audioId": "yor-l039-d001",
+      "text": "Mo ní ìṣòro kan.",
+      "legacyPath": null,
+      "recordingStatus": "PENDING_NATIVE_REVIEW"
+    },
+    {
+      "level": 39,
+      "type": "dialogue",
+      "audioId": "yor-l039-d002",
+      "text": "Kí ni ó ṣẹlẹ̀?",
+      "legacyPath": null,
+      "recordingStatus": "PENDING_NATIVE_REVIEW"
+    },
+    {
+      "level": 39,
+      "type": "dialogue",
+      "audioId": "yor-l039-d003",
+      "text": "Fóònù mi bàjẹ́, mi ò sì mọ bí mo ṣe lè tún un ṣe.",
+      "legacyPath": null,
+      "recordingStatus": "PENDING_NATIVE_REVIEW"
+    },
+    {
+      "level": 39,
+      "type": "dialogue",
+      "audioId": "yor-l039-d004",
+      "text": "Jọ̀wọ́, jẹ́ kí n ṣàyẹ̀wò rẹ̀.",
+      "legacyPath": null,
+      "recordingStatus": "PENDING_NATIVE_REVIEW"
+    },
+    {
+      "level": 39,
+      "type": "dialogue",
+      "audioId": "yor-l039-d005",
+      "text": "Ẹ ṣé. Mo nírètí pé a ó rí ojútùú.",
+      "legacyPath": null,
+      "recordingStatus": "PENDING_NATIVE_REVIEW"
     }
   ]
 }
