@@ -1,0 +1,47 @@
+name: Migrate Yoruba audio to stable IDs
+
+on:
+  workflow_dispatch:
+    inputs:
+      execute:
+        description: "Actually copy files (leave unchecked for a dry run)"
+        required: true
+        type: boolean
+        default: false
+
+permissions:
+  contents: read
+
+concurrency:
+  group: yoruba-audio-stable-id-migration
+  cancel-in-progress: false
+
+jobs:
+  migrate:
+    runs-on: ubuntu-latest
+    timeout-minutes: 30
+    steps:
+      - name: Check out repository
+        uses: actions/checkout@v4
+
+      - name: Set up Node.js
+        uses: actions/setup-node@v4
+        with:
+          node-version: 22
+
+      - name: Install migration dependency
+        run: npm install --no-save @supabase/supabase-js
+
+      - name: Validate and preview migration
+        if: ${{ inputs.execute == false }}
+        env:
+          SUPABASE_URL: https://megxgmsivslzdxaqxxpl.supabase.co
+          SUPABASE_SERVICE_ROLE_KEY: ${{ secrets.SUPABASE_SERVICE_ROLE_KEY }}
+        run: node scripts/migrate-yoruba-audio.mjs
+
+      - name: Copy and verify stable-ID recordings
+        if: ${{ inputs.execute == true }}
+        env:
+          SUPABASE_URL: https://megxgmsivslzdxaqxxpl.supabase.co
+          SUPABASE_SERVICE_ROLE_KEY: ${{ secrets.SUPABASE_SERVICE_ROLE_KEY }}
+        run: node scripts/migrate-yoruba-audio.mjs --execute
