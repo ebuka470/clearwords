@@ -1042,7 +1042,8 @@ const AudioMgr = {
     return this.TYPES.includes(type) ? type : 'vocabulary';
   },
 
-  cacheKey(text, language, type) {
+  cacheKey(text, language, type, audioId) {
+    if (audioId) return language + '/' + this._normType(type) + '/' + audioId + '.mp3';
     const clean = String(text || '')
       .toLowerCase().trim()
       .normalize('NFD').replace(/[\u0300-\u036f]/g, '')
@@ -1071,12 +1072,12 @@ const AudioMgr = {
     if ('speechSynthesis' in window) window.speechSynthesis.cancel();
   },
 
-  async play(text, language, type) {
+  async play(text, language, type, audioId) {
     if (!text || !String(text).trim()) return false;
     this.stop();
 
     const langCfg = CW_CONFIG.LANGUAGES[language] || CW_CONFIG.LANGUAGES.yoruba;
-    const key = this.cacheKey(text, language, type);
+    const key = this.cacheKey(text, language, type, audioId);
 
     if (await this.existsInSupabase(key)) {
       return this._playUrl(this.supabaseUrl(key));
@@ -1118,7 +1119,7 @@ const AudioMgr = {
 
   async playDialogue(lines, language) {
     for (const line of lines) {
-      await this.play(line.text, language, 'dialogue');
+      await this.play(line.text, language, 'dialogue', line.audioId);
       await new Promise(r => setTimeout(r, 400));
     }
   }
