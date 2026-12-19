@@ -989,7 +989,7 @@ const Learn = {
     if (btn) { btn.classList.add('playing'); btn.textContent = '🔊 Playing…'; }
     try {
       // Vocabulary audio lives in <language>/vocabulary/
-      await AudioMgr.play(w.word, State.currentLanguage, 'vocabulary');
+      await AudioMgr.play(w.word, State.currentLanguage, 'vocabulary', w.audioId);
     } catch (e) {
       if (!Paywall.fromError(e)) {
         showToast('Audio unavailable right now.', 'error');
@@ -1102,7 +1102,7 @@ const Learn = {
     if (btn) { btn.classList.add('playing'); btn.textContent = '🔊'; }
     try {
       // Dialogue audio lives in <language>/dialogue/
-      await AudioMgr.play(line.text, State.currentLanguage, 'dialogue');
+      await AudioMgr.play(line.text, State.currentLanguage, 'dialogue', line.audioId);
     } catch (e) {
       if (!Paywall.fromError(e)) {
         showToast('Audio unavailable right now.', 'error');
