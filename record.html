@@ -266,7 +266,8 @@
     const $ = id => document.getElementById(id);
 
     // ==================== 1. CORE LOGIC ====================
-    function getAudioCacheKey(text, language, type) {
+    function getAudioCacheKey(text, language, type, audioId) {
+      if (audioId) return `${language}/${type}/${audioId}.mp3`;
       if (!text || text.trim().length < 2) {
         return `${language}/${type}/word_${Date.now()}.mp3`;
       }
@@ -321,12 +322,12 @@
           data.levels.forEach(level => {
             if (level.vocabulary) {
               level.vocabulary.forEach(v => {
-                if (v.word) allItems.push({ text: v.word, translation: v.translation || '', type: 'vocabulary', level: level.level });
+                if (v.word) allItems.push({ text: v.word, translation: v.translation || '', type: 'vocabulary', level: level.level, audioId: v.audioId || '' });
               });
             }
             if (level.dialogue) {
               level.dialogue.forEach(d => {
-                if (d.text) allItems.push({ text: d.text, translation: d.translation || '', type: 'dialogue', speaker: d.speaker || 'Speaker', level: level.level });
+                if (d.text) allItems.push({ text: d.text, translation: d.translation || '', type: 'dialogue', speaker: d.speaker || 'Speaker', level: level.level, audioId: d.audioId || '' });
               });
             }
           });
@@ -338,7 +339,7 @@
 
         // 3. Filter out existing files
         queue = allItems.filter(item => {
-          const cacheKey = getAudioCacheKey(item.text, selectedLang, item.type);
+          const cacheKey = getAudioCacheKey(item.text, selectedLang, item.type, item.audioId);
           return !existingFiles.has(cacheKey);
         });
 
