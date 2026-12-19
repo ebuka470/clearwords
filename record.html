@@ -562,7 +562,7 @@
       $('status-text').textContent = "Saving to database...";
       $('status-text').style.color = "#4169E1";
 
-      const cacheKey = getAudioCacheKey(item.text, selectedLang, item.type);
+      const cacheKey = getAudioCacheKey(item.text, selectedLang, item.type, item.audioId);
 
       try {
         const response = await fetch(`${SUPABASE_URL}/storage/v1/object/${SUPABASE_BUCKET}/${cacheKey}`, {
