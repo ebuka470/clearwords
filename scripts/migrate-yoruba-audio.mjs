@@ -23,8 +23,12 @@ const execute = process.argv.includes('--execute');
 const supabaseUrl = process.env.SUPABASE_URL;
 const serviceRoleKey = process.env.SUPABASE_SERVICE_ROLE_KEY;
 
-if (!supabaseUrl || !serviceRoleKey) {
-  console.error('Missing SUPABASE_URL or SUPABASE_SERVICE_ROLE_KEY.');
+if (!supabaseUrl) {
+  console.error('Missing SUPABASE_URL.');
+  process.exit(1);
+}
+if (execute && !serviceRoleKey) {
+  console.error('Missing SUPABASE_SERVICE_ROLE_KEY. Add it as a GitHub Actions repository secret before executing.');
   process.exit(1);
 }
 
