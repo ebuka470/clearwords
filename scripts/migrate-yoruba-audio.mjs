@@ -79,30 +79,42 @@ let skipped = 0;
 let failed = 0;
 
 for (const item of eligible) {
-  // copy() is deliberately used instead of move() or upload(..., { upsert: true }).
-  // Existing destinations are not overwritten.
-  const { data, error } = await supabase.storage
+  // Check the destination immediately before copying. Never intentionally replace
+  // an existing stable-ID object.
+  const slash = item.destinationPath.lastIndexOf('/');
+  const folder = slash >= 0 ? item.destinationPath.slice(0, slash) : '';
+  const filename = item.destinationPath.slice(slash + 1);
+
+  const { data: beforeCopy, error: precheckError } = await supabase.storage
+    .from(manifest.bucket)
+    .list(folder, { search: filename, limit: 100 });
+
+  if (precheckError) {
+    console.error(`PRECHECK FAILED: ${item.destinationPath}: ${precheckError.message}`);
+    failed++;
+    continue;
+  }
+
+  if (beforeCopy?.some(file => file.name === filename)) {
+    console.log(`SKIP existing destination: ${item.destinationPath}`);
+    skipped++;
+    continue;
+  }
+
+  const { error } = await supabase.storage
     .from(manifest.bucket)
     .copy(item.sourcePath, item.destinationPath);
 
   if (error) {
-    if (/already exists|duplicate|409/i.test(error.message ?? '')) {
-      console.log(`SKIP existing destination: ${item.destinationPath}`);
-      skipped++;
-    } else {
-      console.error(`FAIL ${item.sourcePath} -> ${item.destinationPath}: ${error.message}`);
-      failed++;
-    }
+    console.error(`FAIL ${item.sourcePath} -> ${item.destinationPath}: ${error.message}`);
+    failed++;
     continue;
   }
 
   // Verify the new object is visible in Storage before counting it as copied.
-  const slash = item.destinationPath.lastIndexOf('/');
-  const folder = slash >= 0 ? item.destinationPath.slice(0, slash) : '';
-  const filename = item.destinationPath.slice(slash + 1);
   const { data: listed, error: listError } = await supabase.storage
     .from(manifest.bucket)
-    .list(folder, { search: filename, limit: 10 });
+    .list(folder, { search: filename, limit: 100 });
 
   if (listError || !listed?.some(file => file.name === filename)) {
     console.error(`VERIFY FAILED: ${item.destinationPath}${listError ? ` (${listError.message})` : ''}`);
