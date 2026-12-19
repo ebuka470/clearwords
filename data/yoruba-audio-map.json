@@ -1,0 +1,3964 @@
+{
+  "scheme": {
+    "vocabulary": "yor-lNNN-vNNN",
+    "dialogue": "yor-lNNN-dNNN",
+    "storage": "yoruba/<type>/<audioId>.mp3"
+  },
+  "items": [
+    {
+      "level": 1,
+      "type": "vocabulary",
+      "audioId": "yor-l001-v001",
+      "text": "Ẹ káàárọ̀",
+      "legacyPath": "yoruba/vocabulary/e_kaaaro.mp3"
+    },
+    {
+      "level": 1,
+      "type": "vocabulary",
+      "audioId": "yor-l001-v002",
+      "text": "Ẹ káàsán",
+      "legacyPath": "yoruba/vocabulary/e_kaasan.mp3"
+    },
+    {
+      "level": 1,
+      "type": "vocabulary",
+      "audioId": "yor-l001-v003",
+      "text": "Ẹ káalẹ́",
+      "legacyPath": "yoruba/vocabulary/e_kaale.mp3"
+    },
+    {
+      "level": 1,
+      "type": "vocabulary",
+      "audioId": "yor-l001-v004",
+      "text": "Báwo ni?",
+      "legacyPath": "yoruba/vocabulary/bawo_ni.mp3"
+    },
+    {
+      "level": 1,
+      "type": "vocabulary",
+      "audioId": "yor-l001-v005",
+      "text": "Dáadáa ni",
+      "legacyPath": "yoruba/vocabulary/daadaa_ni.mp3"
+    },
+    {
+      "level": 1,
+      "type": "vocabulary",
+      "audioId": "yor-l001-v006",
+      "text": "Ẹ ṣé",
+      "legacyPath": "yoruba/vocabulary/e_se.mp3"
+    },
+    {
+      "level": 1,
+      "type": "vocabulary",
+      "audioId": "yor-l001-v007",
+      "text": "Kò tọ́pẹ́",
+      "legacyPath": "yoruba/vocabulary/ko_tope.mp3"
+    },
+    {
+      "level": 1,
+      "type": "vocabulary",
+      "audioId": "yor-l001-v008",
+      "text": "Ẹ kú iṣẹ́",
+      "legacyPath": "yoruba/vocabulary/e_ku_ise.mp3"
+    },
+    {
+      "level": 1,
+      "type": "vocabulary",
+      "audioId": "yor-l001-v009",
+      "text": "Ẹ kú ojúmọ́",
+      "legacyPath": "yoruba/vocabulary/e_ku_ojumo.mp3"
+    },
+    {
+      "level": 1,
+      "type": "vocabulary",
+      "audioId": "yor-l001-v010",
+      "text": "Ó dàbọ̀",
+      "legacyPath": "yoruba/vocabulary/o_dabo.mp3"
+    },
+    {
+      "level": 1,
+      "type": "dialogue",
+      "audioId": "yor-l001-d001",
+      "text": "Ẹ káàárọ̀, ọmọ mi.",
+      "legacyPath": "yoruba/dialogue/e_kaaaro_omo_mi.mp3"
+    },
+    {
+      "level": 1,
+      "type": "dialogue",
+      "audioId": "yor-l001-d002",
+      "text": "Ẹ káàárọ̀, bàbá. Ẹ kú iṣẹ́?",
+      "legacyPath": "yoruba/dialogue/e_kaaaro_baba_e_ku_ise.mp3"
+    },
+    {
+      "level": 1,
+      "type": "dialogue",
+      "audioId": "yor-l001-d003",
+      "text": "Dáadáa ni, ọmọ mi. Báwo ni ilé?",
+      "legacyPath": "yoruba/dialogue/daadaa_ni_omo_mi_bawo_ni_ile.mp3"
+    },
+    {
+      "level": 1,
+      "type": "dialogue",
+      "audioId": "yor-l001-d004",
+      "text": "Ilé wà dáadáa. Ẹ ṣé.",
+      "legacyPath": "yoruba/dialogue/ile_wa_daadaa_e_se.mp3"
+    },
+    {
+      "level": 2,
+      "type": "vocabulary",
+      "audioId": "yor-l002-v001",
+      "text": "Oókan",
+      "legacyPath": "yoruba/vocabulary/ookan.mp3"
+    },
+    {
+      "level": 2,
+      "type": "vocabulary",
+      "audioId": "yor-l002-v002",
+      "text": "Èjì",
+      "legacyPath": "yoruba/vocabulary/eji.mp3"
+    },
+    {
+      "level": 2,
+      "type": "vocabulary",
+      "audioId": "yor-l002-v003",
+      "text": "Ẹ̀ta",
+      "legacyPath": "yoruba/vocabulary/eta.mp3"
+    },
+    {
+      "level": 2,
+      "type": "vocabulary",
+      "audioId": "yor-l002-v004",
+      "text": "Ẹ̀rin",
+      "legacyPath": "yoruba/vocabulary/erin.mp3"
+    },
+    {
+      "level": 2,
+      "type": "vocabulary",
+      "audioId": "yor-l002-v005",
+      "text": "Àrún",
+      "legacyPath": "yoruba/vocabulary/arun.mp3"
+    },
+    {
+      "level": 2,
+      "type": "vocabulary",
+      "audioId": "yor-l002-v006",
+      "text": "Ẹ̀fà",
+      "legacyPath": "yoruba/vocabulary/efa.mp3"
+    },
+    {
+      "level": 2,
+      "type": "vocabulary",
+      "audioId": "yor-l002-v007",
+      "text": "Èje",
+      "legacyPath": "yoruba/vocabulary/eje.mp3"
+    },
+    {
+      "level": 2,
+      "type": "vocabulary",
+      "audioId": "yor-l002-v008",
+      "text": "Ẹ̀jọ",
+      "legacyPath": "yoruba/vocabulary/ejo.mp3"
+    },
+    {
+      "level": 2,
+      "type": "vocabulary",
+      "audioId": "yor-l002-v009",
+      "text": "Ẹ̀sán",
+      "legacyPath": "yoruba/vocabulary/esan.mp3"
+    },
+    {
+      "level": 2,
+      "type": "vocabulary",
+      "audioId": "yor-l002-v010",
+      "text": "Ẹ̀wá",
+      "legacyPath": "yoruba/vocabulary/ewa.mp3"
+    },
+    {
+      "level": 2,
+      "type": "dialogue",
+      "audioId": "yor-l002-d001",
+      "text": "Ẹ káàárọ̀! Kí lẹ ń tà?",
+      "legacyPath": "yoruba/dialogue/e_kaaaro_ki_le_n_ta.mp3"
+    },
+    {
+      "level": 2,
+      "type": "dialogue",
+      "audioId": "yor-l002-d002",
+      "text": "Mò ń ta ọsàn. Mélo ló fẹ́?",
+      "legacyPath": "yoruba/dialogue/mo_n_ta_osan_melo_lo_fe.mp3"
+    },
+    {
+      "level": 2,
+      "type": "dialogue",
+      "audioId": "yor-l002-d003",
+      "text": "Èló ni ọ̀kan?",
+      "legacyPath": "yoruba/dialogue/elo_ni_okan.mp3"
+    },
+    {
+      "level": 2,
+      "type": "dialogue",
+      "audioId": "yor-l002-d004",
+      "text": "Ó jẹ́ àádọ́ta náírà.",
+      "legacyPath": "yoruba/dialogue/o_je_aadota_naira.mp3"
+    },
+    {
+      "level": 2,
+      "type": "dialogue",
+      "audioId": "yor-l002-d005",
+      "text": "Fún mi ní àrún. Èló ni màá san?",
+      "legacyPath": "yoruba/dialogue/fun_mi_ni_arun_elo_ni_maa_san.mp3"
+    },
+    {
+      "level": 2,
+      "type": "dialogue",
+      "audioId": "yor-l002-d006",
+      "text": "Wàá san igba ó lé àádọ́ta náírà.",
+      "legacyPath": "yoruba/dialogue/waa_san_igba_o_le_aadota_naira.mp3"
+    },
+    {
+      "level": 3,
+      "type": "vocabulary",
+      "audioId": "yor-l003-v001",
+      "text": "Mo wá láti …",
+      "legacyPath": "yoruba/vocabulary/mo_wa_lati_.mp3"
+    },
+    {
+      "level": 3,
+      "type": "vocabulary",
+      "audioId": "yor-l003-v002",
+      "text": "Ilú",
+      "legacyPath": "yoruba/vocabulary/ilu.mp3"
+    },
+    {
+      "level": 3,
+      "type": "vocabulary",
+      "audioId": "yor-l003-v003",
+      "text": "Iṣẹ́",
+      "legacyPath": "yoruba/vocabulary/ise.mp3"
+    },
+    {
+      "level": 3,
+      "type": "vocabulary",
+      "audioId": "yor-l003-v004",
+      "text": "Agbẹ̀",
+      "legacyPath": "yoruba/vocabulary/agbe.mp3"
+    },
+    {
+      "level": 3,
+      "type": "vocabulary",
+      "audioId": "yor-l003-v005",
+      "text": "Ọmọ ilé ìwé",
+      "legacyPath": "yoruba/vocabulary/omo_ile_iwe.mp3"
+    },
+    {
+      "level": 3,
+      "type": "vocabulary",
+      "audioId": "yor-l003-v006",
+      "text": "Olùkọ́",
+      "legacyPath": "yoruba/vocabulary/oluko.mp3"
+    },
+    {
+      "level": 3,
+      "type": "vocabulary",
+      "audioId": "yor-l003-v007",
+      "text": "Oníṣòwò",
+      "legacyPath": "yoruba/vocabulary/onisowo.mp3"
+    },
+    {
+      "level": 3,
+      "type": "vocabulary",
+      "audioId": "yor-l003-v008",
+      "text": "Bàbá",
+      "legacyPath": "yoruba/vocabulary/baba.mp3"
+    },
+    {
+      "level": 3,
+      "type": "vocabulary",
+      "audioId": "yor-l003-v009",
+      "text": "Ìyá",
+      "legacyPath": "yoruba/vocabulary/iya.mp3"
+    },
+    {
+      "level": 3,
+      "type": "vocabulary",
+      "audioId": "yor-l003-v010",
+      "text": "Ẹbí",
+      "legacyPath": "yoruba/vocabulary/ebi.mp3"
+    },
+    {
+      "level": 3,
+      "type": "dialogue",
+      "audioId": "yor-l003-d001",
+      "text": "Ẹ káàsán. Orúkọ mi ni Bísí. Ìwọ ńkọ́?",
+      "legacyPath": "yoruba/dialogue/e_kaasan_oruko_mi_ni_bisi_iwo_nko.mp3"
+    },
+    {
+      "level": 3,
+      "type": "dialogue",
+      "audioId": "yor-l003-d002",
+      "text": "Orúkọ mi ni Táyé. Mo wá láti Ìbàdàn. Ìwọ wá láti ibo?",
+      "legacyPath": "yoruba/dialogue/oruko_mi_ni_taye_mo_wa_lati_ibadan_iwo_wa_lati_ibo.mp3"
+    },
+    {
+      "level": 3,
+      "type": "dialogue",
+      "audioId": "yor-l003-d003",
+      "text": "Mo wá láti Èkó. Kí ni iṣẹ́ rẹ?",
+      "legacyPath": "yoruba/dialogue/mo_wa_lati_eko_ki_ni_ise_re.mp3"
+    },
+    {
+      "level": 3,
+      "type": "dialogue",
+      "audioId": "yor-l003-d004",
+      "text": "Mo jẹ́ olùkọ́. Ìwọ ẹ?",
+      "legacyPath": "yoruba/dialogue/mo_je_oluko_iwo_e.mp3"
+    },
+    {
+      "level": 3,
+      "type": "dialogue",
+      "audioId": "yor-l003-d005",
+      "text": "Mo jẹ́ oníṣòwò. Ẹbí mi wà ní Èkó.",
+      "legacyPath": "yoruba/dialogue/mo_je_onisowo_ebi_mi_wa_ni_eko.mp3"
+    },
+    {
+      "level": 4,
+      "type": "vocabulary",
+      "audioId": "yor-l004-v001",
+      "text": "Má bínú",
+      "legacyPath": "yoruba/vocabulary/ma_binu.mp3"
+    },
+    {
+      "level": 4,
+      "type": "vocabulary",
+      "audioId": "yor-l004-v002",
+      "text": "Ẹ mà bínú",
+      "legacyPath": "yoruba/vocabulary/e_ma_binu.mp3"
+    },
+    {
+      "level": 4,
+      "type": "vocabulary",
+      "audioId": "yor-l004-v003",
+      "text": "Ẹ tọrọ àforíjì",
+      "legacyPath": "yoruba/vocabulary/e_toro_aforiji.mp3"
+    },
+    {
+      "level": 4,
+      "type": "vocabulary",
+      "audioId": "yor-l004-v004",
+      "text": "Kò burú",
+      "legacyPath": "yoruba/vocabulary/ko_buru.mp3"
+    },
+    {
+      "level": 4,
+      "type": "vocabulary",
+      "audioId": "yor-l004-v005",
+      "text": "Ó dára",
+      "legacyPath": "yoruba/vocabulary/o_dara.mp3"
+    },
+    {
+      "level": 4,
+      "type": "vocabulary",
+      "audioId": "yor-l004-v006",
+      "text": "Ẹ kú ìnú rere",
+      "legacyPath": "yoruba/vocabulary/e_ku_inu_rere.mp3"
+    },
+    {
+      "level": 4,
+      "type": "vocabulary",
+      "audioId": "yor-l004-v007",
+      "text": "Ẹ máa gbàdúrà",
+      "legacyPath": "yoruba/vocabulary/e_maa_gbadura.mp3"
+    },
+    {
+      "level": 4,
+      "type": "vocabulary",
+      "audioId": "yor-l004-v008",
+      "text": "Kò sí wahala",
+      "legacyPath": "yoruba/vocabulary/ko_si_wahala.mp3"
+    },
+    {
+      "level": 4,
+      "type": "vocabulary",
+      "audioId": "yor-l004-v009",
+      "text": "Ó ṣàdédé",
+      "legacyPath": "yoruba/vocabulary/o_sadede.mp3"
+    },
+    {
+      "level": 4,
+      "type": "vocabulary",
+      "audioId": "yor-l004-v010",
+      "text": "Mo tọrọ àyè",
+      "legacyPath": "yoruba/vocabulary/mo_toro_aye.mp3"
+    },
+    {
+      "level": 4,
+      "type": "dialogue",
+      "audioId": "yor-l004-d001",
+      "text": "Má bínú, mo tẹ̀ ẹ́ mọ́lẹ̀ láìmọ̀.",
+      "legacyPath": "yoruba/dialogue/ma_binu_mo_te_e_mole_laimo.mp3"
+    },
+    {
+      "level": 4,
+      "type": "dialogue",
+      "audioId": "yor-l004-d002",
+      "text": "Kò burú, ó ṣàdédé.",
+      "legacyPath": "yoruba/dialogue/ko_buru_o_sadede.mp3"
+    },
+    {
+      "level": 4,
+      "type": "dialogue",
+      "audioId": "yor-l004-d003",
+      "text": "Ẹ mà bínú fún pípé.",
+      "legacyPath": "yoruba/dialogue/e_ma_binu_fun_pipe.mp3"
+    },
+    {
+      "level": 4,
+      "type": "dialogue",
+      "audioId": "yor-l004-d004",
+      "text": "Ó dára, wọlé.",
+      "legacyPath": "yoruba/dialogue/o_dara_wole.mp3"
+    },
+    {
+      "level": 4,
+      "type": "dialogue",
+      "audioId": "yor-l004-d005",
+      "text": "Mo tọrọ àforíjì fún gbogbo rẹ̀.",
+      "legacyPath": "yoruba/dialogue/mo_toro_aforiji_fun_gbogbo_re.mp3"
+    },
+    {
+      "level": 4,
+      "type": "dialogue",
+      "audioId": "yor-l004-d006",
+      "text": "Kò sí wahala, a dúpẹ́.",
+      "legacyPath": "yoruba/dialogue/ko_si_wahala_a_dupe.mp3"
+    },
+    {
+      "level": 5,
+      "type": "vocabulary",
+      "audioId": "yor-l005-v001",
+      "text": "Omi",
+      "legacyPath": "yoruba/vocabulary/omi.mp3"
+    },
+    {
+      "level": 5,
+      "type": "vocabulary",
+      "audioId": "yor-l005-v002",
+      "text": "Oúnjẹ",
+      "legacyPath": "yoruba/vocabulary/ounje.mp3"
+    },
+    {
+      "level": 5,
+      "type": "vocabulary",
+      "audioId": "yor-l005-v003",
+      "text": "Ilé ìgbọ̀nsẹ̀",
+      "legacyPath": "yoruba/vocabulary/ile_igbonse.mp3"
+    },
+    {
+      "level": 5,
+      "type": "vocabulary",
+      "audioId": "yor-l005-v004",
+      "text": "Ìrànlọ́wọ́",
+      "legacyPath": "yoruba/vocabulary/iranlowo.mp3"
+    },
+    {
+      "level": 5,
+      "type": "vocabulary",
+      "audioId": "yor-l005-v005",
+      "text": "Mo fẹ́",
+      "legacyPath": "yoruba/vocabulary/mo_fe.mp3"
+    },
+    {
+      "level": 5,
+      "type": "vocabulary",
+      "audioId": "yor-l005-v006",
+      "text": "Jọ̀wọ́",
+      "legacyPath": "yoruba/vocabulary/jowo.mp3"
+    },
+    {
+      "level": 5,
+      "type": "vocabulary",
+      "audioId": "yor-l005-v007",
+      "text": "Fún mi ní …",
+      "legacyPath": "yoruba/vocabulary/fun_mi_ni_.mp3"
+    },
+    {
+      "level": 5,
+      "type": "vocabulary",
+      "audioId": "yor-l005-v008",
+      "text": "Kò sí",
+      "legacyPath": "yoruba/vocabulary/ko_si.mp3"
+    },
+    {
+      "level": 5,
+      "type": "vocabulary",
+      "audioId": "yor-l005-v009",
+      "text": "Wà níbí",
+      "legacyPath": "yoruba/vocabulary/wa_nibi.mp3"
+    },
+    {
+      "level": 5,
+      "type": "vocabulary",
+      "audioId": "yor-l005-v010",
+      "text": "Gbọ́",
+      "legacyPath": "yoruba/vocabulary/gbo.mp3"
+    },
+    {
+      "level": 5,
+      "type": "dialogue",
+      "audioId": "yor-l005-d001",
+      "text": "Jọ̀wọ́, mo fẹ́ omi mu.",
+      "legacyPath": "yoruba/dialogue/jowo_mo_fe_omi_mu.mp3"
+    },
+    {
+      "level": 5,
+      "type": "dialogue",
+      "audioId": "yor-l005-d002",
+      "text": "Omi wà nínú àpótí. Kí ló tún ṣe?",
+      "legacyPath": "yoruba/dialogue/omi_wa_ninu_apoti_ki_lo_tun_se.mp3"
+    },
+    {
+      "level": 5,
+      "type": "dialogue",
+      "audioId": "yor-l005-d003",
+      "text": "Níbo ni ilé ìgbọ̀nsẹ̀ wà?",
+      "legacyPath": "yoruba/dialogue/nibo_ni_ile_igbonse_wa.mp3"
+    },
+    {
+      "level": 5,
+      "type": "dialogue",
+      "audioId": "yor-l005-d004",
+      "text": "Ó wà lẹ́yìn ilé.",
+      "legacyPath": "yoruba/dialogue/o_wa_leyin_ile.mp3"
+    },
+    {
+      "level": 5,
+      "type": "dialogue",
+      "audioId": "yor-l005-d005",
+      "text": "Mo dúpẹ́. Mo fẹ́ ìrànlọ́wọ́ pẹ̀lú.",
+      "legacyPath": "yoruba/dialogue/mo_dupe_mo_fe_iranlowo_pelu.mp3"
+    },
+    {
+      "level": 5,
+      "type": "dialogue",
+      "audioId": "yor-l005-d006",
+      "text": "Kò sí wahala. Kí ni?",
+      "legacyPath": "yoruba/dialogue/ko_si_wahala_ki_ni.mp3"
+    },
+    {
+      "level": 6,
+      "type": "vocabulary",
+      "audioId": "yor-l006-v001",
+      "text": "Bọ̀lì",
+      "legacyPath": "yoruba/vocabulary/boli.mp3"
+    },
+    {
+      "level": 6,
+      "type": "vocabulary",
+      "audioId": "yor-l006-v002",
+      "text": "Sùyà",
+      "legacyPath": "yoruba/vocabulary/suya.mp3"
+    },
+    {
+      "level": 6,
+      "type": "vocabulary",
+      "audioId": "yor-l006-v003",
+      "text": "Ẹ̀ja kíkún",
+      "legacyPath": "yoruba/vocabulary/eja_kikun.mp3"
+    },
+    {
+      "level": 6,
+      "type": "vocabulary",
+      "audioId": "yor-l006-v004",
+      "text": "Ẹ̀ko",
+      "legacyPath": "yoruba/vocabulary/eko.mp3"
+    },
+    {
+      "level": 6,
+      "type": "vocabulary",
+      "audioId": "yor-l006-v005",
+      "text": "Ata",
+      "legacyPath": "yoruba/vocabulary/ata.mp3"
+    },
+    {
+      "level": 6,
+      "type": "vocabulary",
+      "audioId": "yor-l006-v006",
+      "text": "Díẹ̀",
+      "legacyPath": "yoruba/vocabulary/die.mp3"
+    },
+    {
+      "level": 6,
+      "type": "vocabulary",
+      "audioId": "yor-l006-v007",
+      "text": "Pọ̀",
+      "legacyPath": "yoruba/vocabulary/po.mp3"
+    },
+    {
+      "level": 6,
+      "type": "vocabulary",
+      "audioId": "yor-l006-v008",
+      "text": "Sí i",
+      "legacyPath": "yoruba/vocabulary/si_i.mp3"
+    },
+    {
+      "level": 6,
+      "type": "vocabulary",
+      "audioId": "yor-l006-v009",
+      "text": "Ẹ fi gbé",
+      "legacyPath": "yoruba/vocabulary/e_fi_gbe.mp3"
+    },
+    {
+      "level": 6,
+      "type": "vocabulary",
+      "audioId": "yor-l006-v010",
+      "text": "Jẹun",
+      "legacyPath": "yoruba/vocabulary/jeun.mp3"
+    },
+    {
+      "level": 6,
+      "type": "dialogue",
+      "audioId": "yor-l006-d001",
+      "text": "Ẹ kú iṣẹ́. Mo fẹ́ bọ̀lì mẹ́rin.",
+      "legacyPath": "yoruba/dialogue/e_ku_ise_mo_fe_boli_merin.mp3"
+    },
+    {
+      "level": 6,
+      "type": "dialogue",
+      "audioId": "yor-l006-d002",
+      "text": "Ó dára. Ẹ fẹ́ fi ata sí i?",
+      "legacyPath": "yoruba/dialogue/o_dara_e_fe_fi_ata_si_i.mp3"
+    },
+    {
+      "level": 6,
+      "type": "dialogue",
+      "audioId": "yor-l006-d003",
+      "text": "Bẹ́ẹ̀ ni, ẹ fi díẹ̀ sí i. Ẹ̀wo ló wà?",
+      "legacyPath": "yoruba/dialogue/bee_ni_e_fi_die_si_i_ewo_lo_wa.mp3"
+    },
+    {
+      "level": 6,
+      "type": "dialogue",
+      "audioId": "yor-l006-d004",
+      "text": "Ọ́ọ́ń ṣe márùn-ún. Ẹ fẹ́ sùyà pẹ̀lú?",
+      "legacyPath": "yoruba/dialogue/oon_se_marunun_e_fe_suya_pelu.mp3"
+    },
+    {
+      "level": 6,
+      "type": "dialogue",
+      "audioId": "yor-l006-d005",
+      "text": "Rárá o, bọ̀lì nìkan. Ẹ fi gbé.",
+      "legacyPath": "yoruba/dialogue/rara_o_boli_nikan_e_fi_gbe.mp3"
+    },
+    {
+      "level": 6,
+      "type": "dialogue",
+      "audioId": "yor-l006-d006",
+      "text": "Kò burú. Ẹ jọ̀wọ́ ẹ dúró díẹ̀.",
+      "legacyPath": "yoruba/dialogue/ko_buru_e_jowo_e_duro_die.mp3"
+    },
+    {
+      "level": 7,
+      "type": "vocabulary",
+      "audioId": "yor-l007-v001",
+      "text": "Níbo ni … wà?",
+      "legacyPath": "yoruba/vocabulary/nibo_ni__wa.mp3"
+    },
+    {
+      "level": 7,
+      "type": "vocabulary",
+      "audioId": "yor-l007-v002",
+      "text": "Lọ síwájú",
+      "legacyPath": "yoruba/vocabulary/lo_siwaju.mp3"
+    },
+    {
+      "level": 7,
+      "type": "vocabulary",
+      "audioId": "yor-l007-v003",
+      "text": "Yí sí apá òtún",
+      "legacyPath": "yoruba/vocabulary/yi_si_apa_otun.mp3"
+    },
+    {
+      "level": 7,
+      "type": "vocabulary",
+      "audioId": "yor-l007-v004",
+      "text": "Yí sí apá òsì",
+      "legacyPath": "yoruba/vocabulary/yi_si_apa_osi.mp3"
+    },
+    {
+      "level": 7,
+      "type": "vocabulary",
+      "audioId": "yor-l007-v005",
+      "text": "Nítòsí",
+      "legacyPath": "yoruba/vocabulary/nitosi.mp3"
+    },
+    {
+      "level": 7,
+      "type": "vocabulary",
+      "audioId": "yor-l007-v006",
+      "text": "Jìnnà sí",
+      "legacyPath": "yoruba/vocabulary/jinna_si.mp3"
+    },
+    {
+      "level": 7,
+      "type": "vocabulary",
+      "audioId": "yor-l007-v007",
+      "text": "Lẹ́yìn",
+      "legacyPath": "yoruba/vocabulary/leyin.mp3"
+    },
+    {
+      "level": 7,
+      "type": "vocabulary",
+      "audioId": "yor-l007-v008",
+      "text": "Níwájú",
+      "legacyPath": "yoruba/vocabulary/niwaju.mp3"
+    },
+    {
+      "level": 7,
+      "type": "vocabulary",
+      "audioId": "yor-l007-v009",
+      "text": "Igi ọ̀pẹ̀",
+      "legacyPath": "yoruba/vocabulary/igi_ope.mp3"
+    },
+    {
+      "level": 7,
+      "type": "vocabulary",
+      "audioId": "yor-l007-v010",
+      "text": "Òpópónà",
+      "legacyPath": "yoruba/vocabulary/opopona.mp3"
+    },
+    {
+      "level": 7,
+      "type": "dialogue",
+      "audioId": "yor-l007-d001",
+      "text": "Ẹ jọ̀wọ́, níbo ni ilé oúnjẹ tó súnmọ́ tó wà?",
+      "legacyPath": "yoruba/dialogue/e_jowo_nibo_ni_ile_ounje_to_sunmo_to_wa.mp3"
+    },
+    {
+      "level": 7,
+      "type": "dialogue",
+      "audioId": "yor-l007-d002",
+      "text": "Lọ síwájú títí o fi dé igi ọ̀pẹ̀ ńlá. Lẹ́yìn náà, yí sí apá òsì.",
+      "legacyPath": "yoruba/dialogue/lo_siwaju_titi_o_fi_de_igi_ope_nla_leyin_naa_yi_si_apa_osi.mp3"
+    },
+    {
+      "level": 7,
+      "type": "dialogue",
+      "audioId": "yor-l007-d003",
+      "text": "Ṣé ó wà nítòsí ibẹ̀?",
+      "legacyPath": "yoruba/dialogue/se_o_wa_nitosi_ibe.mp3"
+    },
+    {
+      "level": 7,
+      "type": "dialogue",
+      "audioId": "yor-l007-d004",
+      "text": "Bẹ́ẹ̀ ni, ó wà ní apá òsì rẹ, lójú òpópónà.",
+      "legacyPath": "yoruba/dialogue/bee_ni_o_wa_ni_apa_osi_re_loju_opopona.mp3"
+    },
+    {
+      "level": 7,
+      "type": "dialogue",
+      "audioId": "yor-l007-d005",
+      "text": "Mo dúpẹ́ púpọ̀.",
+      "legacyPath": "yoruba/dialogue/mo_dupe_pupo.mp3"
+    },
+    {
+      "level": 8,
+      "type": "vocabulary",
+      "audioId": "yor-l008-v001",
+      "text": "Èló?",
+      "legacyPath": "yoruba/vocabulary/elo.mp3"
+    },
+    {
+      "level": 8,
+      "type": "vocabulary",
+      "audioId": "yor-l008-v002",
+      "text": "Dín kù",
+      "legacyPath": "yoruba/vocabulary/din_ku.mp3"
+    },
+    {
+      "level": 8,
+      "type": "vocabulary",
+      "audioId": "yor-l008-v003",
+      "text": "Ó pọ̀ jù",
+      "legacyPath": "yoruba/vocabulary/o_po_ju.mp3"
+    },
+    {
+      "level": 8,
+      "type": "vocabulary",
+      "audioId": "yor-l008-v004",
+      "text": "Ìdíẹ̀",
+      "legacyPath": "yoruba/vocabulary/idie.mp3"
+    },
+    {
+      "level": 8,
+      "type": "vocabulary",
+      "audioId": "yor-l008-v005",
+      "text": "Iye tó kẹ́yìn",
+      "legacyPath": "yoruba/vocabulary/iye_to_keyin.mp3"
+    },
+    {
+      "level": 8,
+      "type": "vocabulary",
+      "audioId": "yor-l008-v006",
+      "text": "Mo gbà",
+      "legacyPath": "yoruba/vocabulary/mo_gba.mp3"
+    },
+    {
+      "level": 8,
+      "type": "vocabulary",
+      "audioId": "yor-l008-v007",
+      "text": "Kò ṣeé ṣe",
+      "legacyPath": "yoruba/vocabulary/ko_see_se.mp3"
+    },
+    {
+      "level": 8,
+      "type": "vocabulary",
+      "audioId": "yor-l008-v008",
+      "text": "Ẹ jọ̀wọ́",
+      "legacyPath": "yoruba/vocabulary/e_jowo.mp3"
+    },
+    {
+      "level": 8,
+      "type": "vocabulary",
+      "audioId": "yor-l008-v009",
+      "text": "Ìwọ ló ń ṣe bába",
+      "legacyPath": "yoruba/vocabulary/iwo_lo_n_se_baba.mp3"
+    },
+    {
+      "level": 8,
+      "type": "vocabulary",
+      "audioId": "yor-l008-v010",
+      "text": "Mo máa ronú",
+      "legacyPath": "yoruba/vocabulary/mo_maa_ronu.mp3"
+    },
+    {
+      "level": 8,
+      "type": "dialogue",
+      "audioId": "yor-l008-d001",
+      "text": "Èló ni bàtà yìí?",
+      "legacyPath": "yoruba/dialogue/elo_ni_bata_yii.mp3"
+    },
+    {
+      "level": 8,
+      "type": "dialogue",
+      "audioId": "yor-l008-d002",
+      "text": "Ó ń ṣe ẹgbẹ̀rún mẹ́wàá naira.",
+      "legacyPath": "yoruba/dialogue/o_n_se_egberun_mewaa_naira.mp3"
+    },
+    {
+      "level": 8,
+      "type": "dialogue",
+      "audioId": "yor-l008-d003",
+      "text": "Ó pọ̀ jù! Ẹ jọ̀wọ́, ẹ dín kù.",
+      "legacyPath": "yoruba/dialogue/o_po_ju_e_jowo_e_din_ku.mp3"
+    },
+    {
+      "level": 8,
+      "type": "dialogue",
+      "audioId": "yor-l008-d004",
+      "text": "Kò ṣeé ṣe. Ẹ̀wẹ́, ó dára púpọ̀.",
+      "legacyPath": "yoruba/dialogue/ko_see_se_ewe_o_dara_pupo.mp3"
+    },
+    {
+      "level": 8,
+      "type": "dialogue",
+      "audioId": "yor-l008-d005",
+      "text": "Mo fún yín ní ẹgbẹ̀rún méjìdínlógún. Ìwọ ló ń ṣe bába!",
+      "legacyPath": "yoruba/dialogue/mo_fun_yin_ni_egberun_mejidinlogun_iwo_lo_n_se_baba.mp3"
+    },
+    {
+      "level": 8,
+      "type": "dialogue",
+      "audioId": "yor-l008-d006",
+      "text": "Ó dára, mo gbà. Kí ni o tún fẹ́?",
+      "legacyPath": "yoruba/dialogue/o_dara_mo_gba_ki_ni_o_tun_fe.mp3"
+    },
+    {
+      "level": 9,
+      "type": "vocabulary",
+      "audioId": "yor-l009-v001",
+      "text": "Mo kánjú",
+      "legacyPath": "yoruba/vocabulary/mo_kanju.mp3"
+    },
+    {
+      "level": 9,
+      "type": "vocabulary",
+      "audioId": "yor-l009-v002",
+      "text": "Jẹ́ ki n lọ díẹ̀",
+      "legacyPath": "yoruba/vocabulary/je_ki_n_lo_die.mp3"
+    },
+    {
+      "level": 9,
+      "type": "vocabulary",
+      "audioId": "yor-l009-v003",
+      "text": "Màá padà wá",
+      "legacyPath": "yoruba/vocabulary/maa_pada_wa.mp3"
+    },
+    {
+      "level": 9,
+      "type": "vocabulary",
+      "audioId": "yor-l009-v004",
+      "text": "Ó dàbọ̀",
+      "legacyPath": "yoruba/vocabulary/o_dabo.mp3"
+    },
+    {
+      "level": 9,
+      "type": "vocabulary",
+      "audioId": "yor-l009-v005",
+      "text": "Ó máa bọ̀",
+      "legacyPath": "yoruba/vocabulary/o_maa_bo.mp3"
+    },
+    {
+      "level": 9,
+      "type": "vocabulary",
+      "audioId": "yor-l009-v006",
+      "text": "Ẹ rora",
+      "legacyPath": "yoruba/vocabulary/e_rora.mp3"
+    },
+    {
+      "level": 9,
+      "type": "vocabulary",
+      "audioId": "yor-l009-v007",
+      "text": "Àṣẹ́ o",
+      "legacyPath": "yoruba/vocabulary/ase_o.mp3"
+    },
+    {
+      "level": 9,
+      "type": "vocabulary",
+      "audioId": "yor-l009-v008",
+      "text": "Kí ni ó dùn?",
+      "legacyPath": "yoruba/vocabulary/ki_ni_o_dun.mp3"
+    },
+    {
+      "level": 9,
+      "type": "vocabulary",
+      "audioId": "yor-l009-v009",
+      "text": "Nítorí àìsàn",
+      "legacyPath": "yoruba/vocabulary/nitori_aisan.mp3"
+    },
+    {
+      "level": 9,
+      "type": "vocabulary",
+      "audioId": "yor-l009-v010",
+      "text": "Ọlọ́run á san mí",
+      "legacyPath": "yoruba/vocabulary/olorun_a_san_mi.mp3"
+    },
+    {
+      "level": 9,
+      "type": "dialogue",
+      "audioId": "yor-l009-d001",
+      "text": "Ẹ jọ̀wọ́, mo kánjú. Mo máa lọ nísisìyí.",
+      "legacyPath": "yoruba/dialogue/e_jowo_mo_kanju_mo_maa_lo_nisisiyi.mp3"
+    },
+    {
+      "level": 9,
+      "type": "dialogue",
+      "audioId": "yor-l009-d002",
+      "text": "Kí ló ṣẹlẹ̀? Kí ni ó dùn?",
+      "legacyPath": "yoruba/dialogue/ki_lo_sele_ki_ni_o_dun.mp3"
+    },
+    {
+      "level": 9,
+      "type": "dialogue",
+      "audioId": "yor-l009-d003",
+      "text": "Mo ní ìpàdé kan. Màá padà wá lọ́la.",
+      "legacyPath": "yoruba/dialogue/mo_ni_ipade_kan_maa_pada_wa_lola.mp3"
+    },
+    {
+      "level": 9,
+      "type": "dialogue",
+      "audioId": "yor-l009-d004",
+      "text": "Ó dàbọ̀, ẹ rora lọ.",
+      "legacyPath": "yoruba/dialogue/o_dabo_e_rora_lo.mp3"
+    },
+    {
+      "level": 9,
+      "type": "dialogue",
+      "audioId": "yor-l009-d005",
+      "text": "Ó dàbọ̀, ó máa bọ̀.",
+      "legacyPath": "yoruba/dialogue/o_dabo_o_maa_bo.mp3"
+    },
+    {
+      "level": 11,
+      "type": "vocabulary",
+      "audioId": "yor-l011-v001",
+      "text": "Ilé",
+      "legacyPath": "yoruba/vocabulary/ile.mp3"
+    },
+    {
+      "level": 11,
+      "type": "vocabulary",
+      "audioId": "yor-l011-v002",
+      "text": "Pàràńgà",
+      "legacyPath": "yoruba/vocabulary/paranga.mp3"
+    },
+    {
+      "level": 11,
+      "type": "vocabulary",
+      "audioId": "yor-l011-v003",
+      "text": "Pálọ́ọ̀",
+      "legacyPath": "yoruba/vocabulary/paloo.mp3"
+    },
+    {
+      "level": 11,
+      "type": "vocabulary",
+      "audioId": "yor-l011-v004",
+      "text": "Ìdáná",
+      "legacyPath": "yoruba/vocabulary/idana.mp3"
+    },
+    {
+      "level": 11,
+      "type": "vocabulary",
+      "audioId": "yor-l011-v005",
+      "text": "Yàrá ìsùn",
+      "legacyPath": "yoruba/vocabulary/yara_isun.mp3"
+    },
+    {
+      "level": 11,
+      "type": "vocabulary",
+      "audioId": "yor-l011-v006",
+      "text": "Kẹ́túlù",
+      "legacyPath": "yoruba/vocabulary/ketulu.mp3"
+    },
+    {
+      "level": 11,
+      "type": "vocabulary",
+      "audioId": "yor-l011-v007",
+      "text": "Àga",
+      "legacyPath": "yoruba/vocabulary/aga.mp3"
+    },
+    {
+      "level": 11,
+      "type": "vocabulary",
+      "audioId": "yor-l011-v008",
+      "text": "Tábìlì",
+      "legacyPath": "yoruba/vocabulary/tabili.mp3"
+    },
+    {
+      "level": 11,
+      "type": "vocabulary",
+      "audioId": "yor-l011-v009",
+      "text": "Fèrèsé",
+      "legacyPath": "yoruba/vocabulary/ferese.mp3"
+    },
+    {
+      "level": 11,
+      "type": "vocabulary",
+      "audioId": "yor-l011-v010",
+      "text": "Ilẹ̀kùn",
+      "legacyPath": "yoruba/vocabulary/ilekun.mp3"
+    },
+    {
+      "level": 11,
+      "type": "dialogue",
+      "audioId": "yor-l011-d001",
+      "text": "Ọmọ mi, lọ mú kẹ́túlù wá nínú ìdáná.",
+      "legacyPath": "yoruba/dialogue/omo_mi_lo_mu_ketulu_wa_ninu_idana.mp3"
+    },
+    {
+      "level": 11,
+      "type": "dialogue",
+      "audioId": "yor-l011-d002",
+      "text": "Kí ni màá fi ṣe?",
+      "legacyPath": "yoruba/dialogue/ki_ni_maa_fi_se.mp3"
+    },
+    {
+      "level": 11,
+      "type": "dialogue",
+      "audioId": "yor-l011-d003",
+      "text": "A máa bu omi mu. Wá gbé e wá sí pálọ́ọ̀.",
+      "legacyPath": "yoruba/dialogue/a_maa_bu_omi_mu_wa_gbe_e_wa_si_paloo.mp3"
+    },
+    {
+      "level": 11,
+      "type": "dialogue",
+      "audioId": "yor-l011-d004",
+      "text": "Níbo ni omi wà?",
+      "legacyPath": "yoruba/dialogue/nibo_ni_omi_wa.mp3"
+    },
+    {
+      "level": 11,
+      "type": "dialogue",
+      "audioId": "yor-l011-d005",
+      "text": "Omi wà nínú fírììjì.",
+      "legacyPath": "yoruba/dialogue/omi_wa_ninu_firiiji.mp3"
+    },
+    {
+      "level": 11,
+      "type": "dialogue",
+      "audioId": "yor-l011-d006",
+      "text": "Ó dára, màá lọ.",
+      "legacyPath": "yoruba/dialogue/o_dara_maa_lo.mp3"
+    },
+    {
+      "level": 12,
+      "type": "vocabulary",
+      "audioId": "yor-l012-v001",
+      "text": "Bàbá",
+      "legacyPath": "yoruba/vocabulary/baba.mp3"
+    },
+    {
+      "level": 12,
+      "type": "vocabulary",
+      "audioId": "yor-l012-v002",
+      "text": "Ìyá",
+      "legacyPath": "yoruba/vocabulary/iya.mp3"
+    },
+    {
+      "level": 12,
+      "type": "vocabulary",
+      "audioId": "yor-l012-v003",
+      "text": "Ìyá àgbà",
+      "legacyPath": "yoruba/vocabulary/iya_agba.mp3"
+    },
+    {
+      "level": 12,
+      "type": "vocabulary",
+      "audioId": "yor-l012-v004",
+      "text": "Bàbá àgbà",
+      "legacyPath": "yoruba/vocabulary/baba_agba.mp3"
+    },
+    {
+      "level": 12,
+      "type": "vocabulary",
+      "audioId": "yor-l012-v005",
+      "text": "Ìyá òkàn",
+      "legacyPath": "yoruba/vocabulary/iya_okan.mp3"
+    },
+    {
+      "level": 12,
+      "type": "vocabulary",
+      "audioId": "yor-l012-v006",
+      "text": "Bàbá òkàn",
+      "legacyPath": "yoruba/vocabulary/baba_okan.mp3"
+    },
+    {
+      "level": 12,
+      "type": "vocabulary",
+      "audioId": "yor-l012-v007",
+      "text": "Àbúrò",
+      "legacyPath": "yoruba/vocabulary/aburo.mp3"
+    },
+    {
+      "level": 12,
+      "type": "vocabulary",
+      "audioId": "yor-l012-v008",
+      "text": "Ẹ̀gbọ́n",
+      "legacyPath": "yoruba/vocabulary/egbon.mp3"
+    },
+    {
+      "level": 12,
+      "type": "vocabulary",
+      "audioId": "yor-l012-v009",
+      "text": "Ọmọ",
+      "legacyPath": "yoruba/vocabulary/omo.mp3"
+    },
+    {
+      "level": 12,
+      "type": "vocabulary",
+      "audioId": "yor-l012-v010",
+      "text": "Mọ̀lẹ́bí",
+      "legacyPath": "yoruba/vocabulary/molebi.mp3"
+    },
+    {
+      "level": 12,
+      "type": "dialogue",
+      "audioId": "yor-l012-d001",
+      "text": "Ta ni obìnrin yẹn?",
+      "legacyPath": "yoruba/dialogue/ta_ni_obinrin_yen.mp3"
+    },
+    {
+      "level": 12,
+      "type": "dialogue",
+      "audioId": "yor-l012-d002",
+      "text": "Ìyá òkàn mi ni, láti ọ̀dọ̀ bàbá mi.",
+      "legacyPath": "yoruba/dialogue/iya_okan_mi_ni_lati_odo_baba_mi.mp3"
+    },
+    {
+      "level": 12,
+      "type": "dialogue",
+      "audioId": "yor-l012-d003",
+      "text": "Ṣé ẹ̀gbọ́n bàbá rẹ ni?",
+      "legacyPath": "yoruba/dialogue/se_egbon_baba_re_ni.mp3"
+    },
+    {
+      "level": 12,
+      "type": "dialogue",
+      "audioId": "yor-l012-d004",
+      "text": "Bẹ́ẹ̀ ni, ìyá àgbà ni fún mi.",
+      "legacyPath": "yoruba/dialogue/bee_ni_iya_agba_ni_fun_mi.mp3"
+    },
+    {
+      "level": 12,
+      "type": "dialogue",
+      "audioId": "yor-l012-d005",
+      "text": "Ó yẹ kí n kí i.",
+      "legacyPath": "yoruba/dialogue/o_ye_ki_n_ki_i.mp3"
+    },
+    {
+      "level": 12,
+      "type": "dialogue",
+      "audioId": "yor-l012-d006",
+      "text": "Bẹ́ẹ̀ ni, ẹ jọ̀wọ́.",
+      "legacyPath": "yoruba/dialogue/bee_ni_e_jowo.mp3"
+    },
+    {
+      "level": 13,
+      "type": "vocabulary",
+      "audioId": "yor-l013-v001",
+      "text": "Orí",
+      "legacyPath": "yoruba/vocabulary/ori.mp3"
+    },
+    {
+      "level": 13,
+      "type": "vocabulary",
+      "audioId": "yor-l013-v002",
+      "text": "Ojú",
+      "legacyPath": "yoruba/vocabulary/oju.mp3"
+    },
+    {
+      "level": 13,
+      "type": "vocabulary",
+      "audioId": "yor-l013-v003",
+      "text": "Imú",
+      "legacyPath": "yoruba/vocabulary/imu.mp3"
+    },
+    {
+      "level": 13,
+      "type": "vocabulary",
+      "audioId": "yor-l013-v004",
+      "text": "Ẹnu",
+      "legacyPath": "yoruba/vocabulary/enu.mp3"
+    },
+    {
+      "level": 13,
+      "type": "vocabulary",
+      "audioId": "yor-l013-v005",
+      "text": "Apá",
+      "legacyPath": "yoruba/vocabulary/apa.mp3"
+    },
+    {
+      "level": 13,
+      "type": "vocabulary",
+      "audioId": "yor-l013-v006",
+      "text": "Ọwọ́",
+      "legacyPath": "yoruba/vocabulary/owo.mp3"
+    },
+    {
+      "level": 13,
+      "type": "vocabulary",
+      "audioId": "yor-l013-v007",
+      "text": "Ẹsẹ̀",
+      "legacyPath": "yoruba/vocabulary/ese.mp3"
+    },
+    {
+      "level": 13,
+      "type": "vocabulary",
+      "audioId": "yor-l013-v008",
+      "text": "Ìkùn",
+      "legacyPath": "yoruba/vocabulary/ikun.mp3"
+    },
+    {
+      "level": 13,
+      "type": "vocabulary",
+      "audioId": "yor-l013-v009",
+      "text": "Ọkàn",
+      "legacyPath": "yoruba/vocabulary/okan.mp3"
+    },
+    {
+      "level": 13,
+      "type": "vocabulary",
+      "audioId": "yor-l013-v010",
+      "text": "Egungun",
+      "legacyPath": "yoruba/vocabulary/egungun.mp3"
+    },
+    {
+      "level": 13,
+      "type": "dialogue",
+      "audioId": "yor-l013-d001",
+      "text": "Kí ló ń ṣe ọ́?",
+      "legacyPath": "yoruba/dialogue/ki_lo_n_se_o.mp3"
+    },
+    {
+      "level": 13,
+      "type": "dialogue",
+      "audioId": "yor-l013-d002",
+      "text": "Orí mi ń dun mi, ìkùn mi sì ń pa mí.",
+      "legacyPath": "yoruba/dialogue/ori_mi_n_dun_mi_ikun_mi_si_n_pa_mi.mp3"
+    },
+    {
+      "level": 13,
+      "type": "dialogue",
+      "audioId": "yor-l013-d003",
+      "text": "Ṣí ẹnu rẹ, jẹ́ kí n wo ọ́.",
+      "legacyPath": "yoruba/dialogue/si_enu_re_je_ki_n_wo_o.mp3"
+    },
+    {
+      "level": 13,
+      "type": "dialogue",
+      "audioId": "yor-l013-d004",
+      "text": "Òò, mo ṣe.",
+      "legacyPath": "yoruba/dialogue/oo_mo_se.mp3"
+    },
+    {
+      "level": 13,
+      "type": "dialogue",
+      "audioId": "yor-l013-d005",
+      "text": "Ó ṣeé ṣe kó jẹ́ ibà. Màá fún ọ lóògùn.",
+      "legacyPath": "yoruba/dialogue/o_see_se_ko_je_iba_maa_fun_o_loogun.mp3"
+    },
+    {
+      "level": 14,
+      "type": "vocabulary",
+      "audioId": "yor-l014-v001",
+      "text": "Funfun",
+      "legacyPath": "yoruba/vocabulary/funfun.mp3"
+    },
+    {
+      "level": 14,
+      "type": "vocabulary",
+      "audioId": "yor-l014-v002",
+      "text": "Dúdú",
+      "legacyPath": "yoruba/vocabulary/dudu.mp3"
+    },
+    {
+      "level": 14,
+      "type": "vocabulary",
+      "audioId": "yor-l014-v003",
+      "text": "Pupa",
+      "legacyPath": "yoruba/vocabulary/pupa.mp3"
+    },
+    {
+      "level": 14,
+      "type": "vocabulary",
+      "audioId": "yor-l014-v004",
+      "text": "Búlúù",
+      "legacyPath": "yoruba/vocabulary/buluu.mp3"
+    },
+    {
+      "level": 14,
+      "type": "vocabulary",
+      "audioId": "yor-l014-v005",
+      "text": "Aláwọ̀ ewé",
+      "legacyPath": "yoruba/vocabulary/alawo_ewe.mp3"
+    },
+    {
+      "level": 14,
+      "type": "vocabulary",
+      "audioId": "yor-l014-v006",
+      "text": "Ọ̀sàn",
+      "legacyPath": "yoruba/vocabulary/osan.mp3"
+    },
+    {
+      "level": 14,
+      "type": "vocabulary",
+      "audioId": "yor-l014-v007",
+      "text": "Yèlò",
+      "legacyPath": "yoruba/vocabulary/yelo.mp3"
+    },
+    {
+      "level": 14,
+      "type": "vocabulary",
+      "audioId": "yor-l014-v008",
+      "text": "Ankára",
+      "legacyPath": "yoruba/vocabulary/ankara.mp3"
+    },
+    {
+      "level": 14,
+      "type": "vocabulary",
+      "audioId": "yor-l014-v009",
+      "text": "Jọ́jì",
+      "legacyPath": "yoruba/vocabulary/joji.mp3"
+    },
+    {
+      "level": 14,
+      "type": "vocabulary",
+      "audioId": "yor-l014-v010",
+      "text": "Àdìrẹ",
+      "legacyPath": "yoruba/vocabulary/adire.mp3"
+    },
+    {
+      "level": 14,
+      "type": "dialogue",
+      "audioId": "yor-l014-d001",
+      "text": "Aṣọ rẹ dára gan. Kí ni àwọ̀ rẹ̀?",
+      "legacyPath": "yoruba/dialogue/aso_re_dara_gan_ki_ni_awo_re.mp3"
+    },
+    {
+      "level": 14,
+      "type": "dialogue",
+      "audioId": "yor-l014-d002",
+      "text": "Aláwọ̀ búlúù àti funfun ni. Mo rà á ní ọjà.",
+      "legacyPath": "yoruba/dialogue/alawo_buluu_ati_funfun_ni_mo_ra_a_ni_oja.mp3"
+    },
+    {
+      "level": 14,
+      "type": "dialogue",
+      "audioId": "yor-l014-d003",
+      "text": "Ṣé Ankára ni?",
+      "legacyPath": "yoruba/dialogue/se_ankara_ni.mp3"
+    },
+    {
+      "level": 14,
+      "type": "dialogue",
+      "audioId": "yor-l014-d004",
+      "text": "Rárá, Jọ́jì ni. Aso ìgbéyẹ́wó ni.",
+      "legacyPath": "yoruba/dialogue/rara_joji_ni_aso_igbeyewo_ni.mp3"
+    },
+    {
+      "level": 14,
+      "type": "dialogue",
+      "audioId": "yor-l014-d005",
+      "text": "Ó yẹ ọ́ gan. Àwọ̀ funfun sì dára fún ìgbéyẹ́wó.",
+      "legacyPath": "yoruba/dialogue/o_ye_o_gan_awo_funfun_si_dara_fun_igbeyewo.mp3"
+    },
+    {
+      "level": 15,
+      "type": "vocabulary",
+      "audioId": "yor-l015-v001",
+      "text": "Jí",
+      "legacyPath": "yoruba/vocabulary/ji.mp3"
+    },
+    {
+      "level": 15,
+      "type": "vocabulary",
+      "audioId": "yor-l015-v002",
+      "text": "Wẹ̀",
+      "legacyPath": "yoruba/vocabulary/we.mp3"
+    },
+    {
+      "level": 15,
+      "type": "vocabulary",
+      "audioId": "yor-l015-v003",
+      "text": "Jẹun",
+      "legacyPath": "yoruba/vocabulary/jeun.mp3"
+    },
+    {
+      "level": 15,
+      "type": "vocabulary",
+      "audioId": "yor-l015-v004",
+      "text": "Mu",
+      "legacyPath": "yoruba/vocabulary/mu.mp3"
+    },
+    {
+      "level": 15,
+      "type": "vocabulary",
+      "audioId": "yor-l015-v005",
+      "text": "Wọ̀",
+      "legacyPath": "yoruba/vocabulary/wo.mp3"
+    },
+    {
+      "level": 15,
+      "type": "vocabulary",
+      "audioId": "yor-l015-v006",
+      "text": "Lọ",
+      "legacyPath": "yoruba/vocabulary/lo.mp3"
+    },
+    {
+      "level": 15,
+      "type": "vocabulary",
+      "audioId": "yor-l015-v007",
+      "text": "Padà",
+      "legacyPath": "yoruba/vocabulary/pada.mp3"
+    },
+    {
+      "level": 15,
+      "type": "vocabulary",
+      "audioId": "yor-l015-v008",
+      "text": "Kọ́",
+      "legacyPath": "yoruba/vocabulary/ko.mp3"
+    },
+    {
+      "level": 15,
+      "type": "vocabulary",
+      "audioId": "yor-l015-v009",
+      "text": "Gbàdúrà",
+      "legacyPath": "yoruba/vocabulary/gbadura.mp3"
+    },
+    {
+      "level": 15,
+      "type": "vocabulary",
+      "audioId": "yor-l015-v010",
+      "text": "Yára",
+      "legacyPath": "yoruba/vocabulary/yara.mp3"
+    },
+    {
+      "level": 15,
+      "type": "dialogue",
+      "audioId": "yor-l015-d001",
+      "text": "Kí ló o ṣe láràárọ̀?",
+      "legacyPath": "yoruba/dialogue/ki_lo_o_se_laraaro.mp3"
+    },
+    {
+      "level": 15,
+      "type": "dialogue",
+      "audioId": "yor-l015-d002",
+      "text": "Mo jí ní àgọ́ márùn-ún, mo wẹ̀, mo sì jẹun.",
+      "legacyPath": "yoruba/dialogue/mo_ji_ni_ago_marunun_mo_we_mo_si_jeun.mp3"
+    },
+    {
+      "level": 15,
+      "type": "dialogue",
+      "audioId": "yor-l015-d003",
+      "text": "Ṣé o gbàdúrà kí o tó jáde?",
+      "legacyPath": "yoruba/dialogue/se_o_gbadura_ki_o_to_jade.mp3"
+    },
+    {
+      "level": 15,
+      "type": "dialogue",
+      "audioId": "yor-l015-d004",
+      "text": "Bẹ́ẹ̀ ni, mo gbàdúrà kí n tó wọ̀ aṣọ.",
+      "legacyPath": "yoruba/dialogue/bee_ni_mo_gbadura_ki_n_to_wo_aso.mp3"
+    },
+    {
+      "level": 15,
+      "type": "dialogue",
+      "audioId": "yor-l015-d005",
+      "text": "Nígbà wo lo lọ sí iṣẹ́?",
+      "legacyPath": "yoruba/dialogue/nigba_wo_lo_lo_si_ise.mp3"
+    },
+    {
+      "level": 15,
+      "type": "dialogue",
+      "audioId": "yor-l015-d006",
+      "text": "Mo lọ ní àgọ́ keje.",
+      "legacyPath": "yoruba/dialogue/mo_lo_ni_ago_keje.mp3"
+    },
+    {
+      "level": 16,
+      "type": "vocabulary",
+      "audioId": "yor-l016-v001",
+      "text": "Ìmọ́lẹ̀ kú",
+      "legacyPath": "yoruba/vocabulary/imole_ku.mp3"
+    },
+    {
+      "level": 16,
+      "type": "vocabulary",
+      "audioId": "yor-l016-v002",
+      "text": "Fìtílà",
+      "legacyPath": "yoruba/vocabulary/fitila.mp3"
+    },
+    {
+      "level": 16,
+      "type": "vocabulary",
+      "audioId": "yor-l016-v003",
+      "text": "Dúró níbí",
+      "legacyPath": "yoruba/vocabulary/duro_nibi.mp3"
+    },
+    {
+      "level": 16,
+      "type": "vocabulary",
+      "audioId": "yor-l016-v004",
+      "text": "Okáda",
+      "legacyPath": "yoruba/vocabulary/okada.mp3"
+    },
+    {
+      "level": 16,
+      "type": "vocabulary",
+      "audioId": "yor-l016-v005",
+      "text": "Kẹ́kẹ́",
+      "legacyPath": "yoruba/vocabulary/keke.mp3"
+    },
+    {
+      "level": 16,
+      "type": "vocabulary",
+      "audioId": "yor-l016-v006",
+      "text": "Dá owó dúró",
+      "legacyPath": "yoruba/vocabulary/da_owo_duro.mp3"
+    },
+    {
+      "level": 16,
+      "type": "vocabulary",
+      "audioId": "yor-l016-v007",
+      "text": "Tìrù",
+      "legacyPath": "yoruba/vocabulary/tiru.mp3"
+    },
+    {
+      "level": 16,
+      "type": "vocabulary",
+      "audioId": "yor-l016-v008",
+      "text": "Gẹ̀sì",
+      "legacyPath": "yoruba/vocabulary/gesi.mp3"
+    },
+    {
+      "level": 16,
+      "type": "vocabulary",
+      "audioId": "yor-l016-v009",
+      "text": "Púpù",
+      "legacyPath": "yoruba/vocabulary/pupu.mp3"
+    },
+    {
+      "level": 16,
+      "type": "vocabulary",
+      "audioId": "yor-l016-v010",
+      "text": "Ọ̀nà",
+      "legacyPath": "yoruba/vocabulary/ona.mp3"
+    },
+    {
+      "level": 16,
+      "type": "dialogue",
+      "audioId": "yor-l016-d001",
+      "text": "Ọkọ̀, dúró níbí!",
+      "legacyPath": "yoruba/dialogue/oko_duro_nibi.mp3"
+    },
+    {
+      "level": 16,
+      "type": "dialogue",
+      "audioId": "yor-l016-d002",
+      "text": "Níbo? Níbí yìí?",
+      "legacyPath": "yoruba/dialogue/nibo_nibi_yii.mp3"
+    },
+    {
+      "level": 16,
+      "type": "dialogue",
+      "audioId": "yor-l016-d003",
+      "text": "Bẹ́ẹ̀ ni, dúró. Èló ni?",
+      "legacyPath": "yoruba/dialogue/bee_ni_duro_elo_ni.mp3"
+    },
+    {
+      "level": 16,
+      "type": "dialogue",
+      "audioId": "yor-l016-d004",
+      "text": "Ọ́ọ́ń ṣe márùn-ún naira.",
+      "legacyPath": "yoruba/dialogue/oon_se_marunun_naira.mp3"
+    },
+    {
+      "level": 16,
+      "type": "dialogue",
+      "audioId": "yor-l016-d005",
+      "text": "Ẹ gba ẹgbẹ̀rún, dá owó dúró.",
+      "legacyPath": "yoruba/dialogue/e_gba_egberun_da_owo_duro.mp3"
+    },
+    {
+      "level": 16,
+      "type": "dialogue",
+      "audioId": "yor-l016-d006",
+      "text": "Ẹ ṣé púpọ̀. Kí ọlọ́run bù kún un yín.",
+      "legacyPath": "yoruba/dialogue/e_se_pupo_ki_olorun_bu_kun_un_yin.mp3"
+    },
+    {
+      "level": 17,
+      "type": "vocabulary",
+      "audioId": "yor-l017-v001",
+      "text": "Oníṣòwò",
+      "legacyPath": "yoruba/vocabulary/onisowo.mp3"
+    },
+    {
+      "level": 17,
+      "type": "vocabulary",
+      "audioId": "yor-l017-v002",
+      "text": "Olùkọ́",
+      "legacyPath": "yoruba/vocabulary/oluko.mp3"
+    },
+    {
+      "level": 17,
+      "type": "vocabulary",
+      "audioId": "yor-l017-v003",
+      "text": "Adájọ́",
+      "legacyPath": "yoruba/vocabulary/adajo.mp3"
+    },
+    {
+      "level": 17,
+      "type": "vocabulary",
+      "audioId": "yor-l017-v004",
+      "text": "Ọ̀jẹ̀",
+      "legacyPath": "yoruba/vocabulary/oje.mp3"
+    },
+    {
+      "level": 17,
+      "type": "vocabulary",
+      "audioId": "yor-l017-v005",
+      "text": "Alágbẹ̀dẹ",
+      "legacyPath": "yoruba/vocabulary/alagbede.mp3"
+    },
+    {
+      "level": 17,
+      "type": "vocabulary",
+      "audioId": "yor-l017-v006",
+      "text": "Oníṣẹ́ abẹ",
+      "legacyPath": "yoruba/vocabulary/onise_abe.mp3"
+    },
+    {
+      "level": 17,
+      "type": "vocabulary",
+      "audioId": "yor-l017-v007",
+      "text": "Onílé oúnjẹ",
+      "legacyPath": "yoruba/vocabulary/onile_ounje.mp3"
+    },
+    {
+      "level": 17,
+      "type": "vocabulary",
+      "audioId": "yor-l017-v008",
+      "text": "Agbẹ̀",
+      "legacyPath": "yoruba/vocabulary/agbe.mp3"
+    },
+    {
+      "level": 17,
+      "type": "vocabulary",
+      "audioId": "yor-l017-v009",
+      "text": "Ọmọ ilé ìwé",
+      "legacyPath": "yoruba/vocabulary/omo_ile_iwe.mp3"
+    },
+    {
+      "level": 17,
+      "type": "vocabulary",
+      "audioId": "yor-l017-v010",
+      "text": "Aláìṣiṣẹ́",
+      "legacyPath": "yoruba/vocabulary/alaisise.mp3"
+    },
+    {
+      "level": 17,
+      "type": "dialogue",
+      "audioId": "yor-l017-d001",
+      "text": "Kí ni iṣẹ́ rẹ?",
+      "legacyPath": "yoruba/dialogue/ki_ni_ise_re.mp3"
+    },
+    {
+      "level": 17,
+      "type": "dialogue",
+      "audioId": "yor-l017-d002",
+      "text": "Mo jẹ́ oníṣòwò, mo ń ta bàtà ní ọjà.",
+      "legacyPath": "yoruba/dialogue/mo_je_onisowo_mo_n_ta_bata_ni_oja.mp3"
+    },
+    {
+      "level": 17,
+      "type": "dialogue",
+      "audioId": "yor-l017-d003",
+      "text": "Ṣé o ní ilé ìtajà?",
+      "legacyPath": "yoruba/dialogue/se_o_ni_ile_itaja.mp3"
+    },
+    {
+      "level": 17,
+      "type": "dialogue",
+      "audioId": "yor-l017-d004",
+      "text": "Rárá, mo ń tà lójú pópó.",
+      "legacyPath": "yoruba/dialogue/rara_mo_n_ta_loju_popo.mp3"
+    },
+    {
+      "level": 17,
+      "type": "dialogue",
+      "audioId": "yor-l017-d005",
+      "text": "Ó ṣe é. Ọlọ́run á ràn ọ́ lọ́wọ́.",
+      "legacyPath": "yoruba/dialogue/o_se_e_olorun_a_ran_o_lowo.mp3"
+    },
+    {
+      "level": 18,
+      "type": "vocabulary",
+      "audioId": "yor-l018-v001",
+      "text": "Àgọ́ mélòó?",
+      "legacyPath": "yoruba/vocabulary/ago_meloo.mp3"
+    },
+    {
+      "level": 18,
+      "type": "vocabulary",
+      "audioId": "yor-l018-v002",
+      "text": "Àgọ́ mẹ́fà",
+      "legacyPath": "yoruba/vocabulary/ago_mefa.mp3"
+    },
+    {
+      "level": 18,
+      "type": "vocabulary",
+      "audioId": "yor-l018-v003",
+      "text": "Nísinsìnyí",
+      "legacyPath": "yoruba/vocabulary/nisinsinyi.mp3"
+    },
+    {
+      "level": 18,
+      "type": "vocabulary",
+      "audioId": "yor-l018-v004",
+      "text": "Báyìí báyìí",
+      "legacyPath": "yoruba/vocabulary/bayii_bayii.mp3"
+    },
+    {
+      "level": 18,
+      "type": "vocabulary",
+      "audioId": "yor-l018-v005",
+      "text": "Fúngbà díẹ̀",
+      "legacyPath": "yoruba/vocabulary/fungba_die.mp3"
+    },
+    {
+      "level": 18,
+      "type": "vocabulary",
+      "audioId": "yor-l018-v006",
+      "text": "Lọ́la",
+      "legacyPath": "yoruba/vocabulary/lola.mp3"
+    },
+    {
+      "level": 18,
+      "type": "vocabulary",
+      "audioId": "yor-l018-v007",
+      "text": "Lánàá",
+      "legacyPath": "yoruba/vocabulary/lanaa.mp3"
+    },
+    {
+      "level": 18,
+      "type": "vocabulary",
+      "audioId": "yor-l018-v008",
+      "text": "Lówọ́ọ́",
+      "legacyPath": "yoruba/vocabulary/lowoo.mp3"
+    },
+    {
+      "level": 18,
+      "type": "vocabulary",
+      "audioId": "yor-l018-v009",
+      "text": "Ìdajì àgọ́",
+      "legacyPath": "yoruba/vocabulary/idaji_ago.mp3"
+    },
+    {
+      "level": 18,
+      "type": "vocabulary",
+      "audioId": "yor-l018-v010",
+      "text": "Kù sí àgọ́",
+      "legacyPath": "yoruba/vocabulary/ku_si_ago.mp3"
+    },
+    {
+      "level": 18,
+      "type": "dialogue",
+      "audioId": "yor-l018-d001",
+      "text": "Àgọ́ mélòó ló ń ṣe nísisìnyí?",
+      "legacyPath": "yoruba/dialogue/ago_meloo_lo_n_se_nisisinyi.mp3"
+    },
+    {
+      "level": 18,
+      "type": "dialogue",
+      "audioId": "yor-l018-d002",
+      "text": "Àgọ́ mẹ́fà àbọ̀ (6:30). Kí ló dé?",
+      "legacyPath": "yoruba/dialogue/ago_mefa_abo_630_ki_lo_de.mp3"
+    },
+    {
+      "level": 18,
+      "type": "dialogue",
+      "audioId": "yor-l018-d003",
+      "text": "Mo ní ìpàdé ní àgọ́ méje. Ṣé màá lọ nísisìnyí?",
+      "legacyPath": "yoruba/dialogue/mo_ni_ipade_ni_ago_meje_se_maa_lo_nisisinyi.mp3"
+    },
+    {
+      "level": 18,
+      "type": "dialogue",
+      "audioId": "yor-l018-d004",
+      "text": "Ó ṣì ní ìṣẹ́jú ọgbọ̀n. Lọ báyìí báyìí.",
+      "legacyPath": "yoruba/dialogue/o_si_ni_iseju_ogbon_lo_bayii_bayii.mp3"
+    },
+    {
+      "level": 18,
+      "type": "dialogue",
+      "audioId": "yor-l018-d005",
+      "text": "Ó dára. A ó pàdé lọ́la.",
+      "legacyPath": "yoruba/dialogue/o_dara_a_o_pade_lola.mp3"
+    },
+    {
+      "level": 18,
+      "type": "dialogue",
+      "audioId": "yor-l018-d006",
+      "text": "Hmm, ṣeé ṣe. Báyìí báyìí ni mo máa wà.",
+      "legacyPath": "yoruba/dialogue/hmm_see_se_bayii_bayii_ni_mo_maa_wa.mp3"
+    },
+    {
+      "level": 19,
+      "type": "vocabulary",
+      "audioId": "yor-l019-v001",
+      "text": "Ọ̀rọ̀ọ̀rún",
+      "legacyPath": "yoruba/vocabulary/oroorun.mp3"
+    },
+    {
+      "level": 19,
+      "type": "vocabulary",
+      "audioId": "yor-l019-v002",
+      "text": "Ó gbóná",
+      "legacyPath": "yoruba/vocabulary/o_gbona.mp3"
+    },
+    {
+      "level": 19,
+      "type": "vocabulary",
+      "audioId": "yor-l019-v003",
+      "text": "Ó tutù",
+      "legacyPath": "yoruba/vocabulary/o_tutu.mp3"
+    },
+    {
+      "level": 19,
+      "type": "vocabulary",
+      "audioId": "yor-l019-v004",
+      "text": "Òjò",
+      "legacyPath": "yoruba/vocabulary/ojo.mp3"
+    },
+    {
+      "level": 19,
+      "type": "vocabulary",
+      "audioId": "yor-l019-v005",
+      "text": "Atẹ́gùn",
+      "legacyPath": "yoruba/vocabulary/ategun.mp3"
+    },
+    {
+      "level": 19,
+      "type": "vocabulary",
+      "audioId": "yor-l019-v006",
+      "text": "Ìgbà ẹ̀rùn",
+      "legacyPath": "yoruba/vocabulary/igba_erun.mp3"
+    },
+    {
+      "level": 19,
+      "type": "vocabulary",
+      "audioId": "yor-l019-v007",
+      "text": "Ìgbà òjò",
+      "legacyPath": "yoruba/vocabulary/igba_ojo.mp3"
+    },
+    {
+      "level": 19,
+      "type": "vocabulary",
+      "audioId": "yor-l019-v008",
+      "text": "Harmattan",
+      "legacyPath": "yoruba/vocabulary/harmattan.mp3"
+    },
+    {
+      "level": 19,
+      "type": "vocabulary",
+      "audioId": "yor-l019-v009",
+      "text": "Efúùfú",
+      "legacyPath": "yoruba/vocabulary/efuufu.mp3"
+    },
+    {
+      "level": 19,
+      "type": "vocabulary",
+      "audioId": "yor-l019-v010",
+      "text": "Ààmì ojú ọjọ́",
+      "legacyPath": "yoruba/vocabulary/aami_oju_ojo.mp3"
+    },
+    {
+      "level": 19,
+      "type": "dialogue",
+      "audioId": "yor-l019-d001",
+      "text": "Ọ̀rọ̀ọ̀rún gbóná lónìí, àbí?",
+      "legacyPath": "yoruba/dialogue/oroorun_gbona_lonii_abi.mp3"
+    },
+    {
+      "level": 19,
+      "type": "dialogue",
+      "audioId": "yor-l019-d002",
+      "text": "Bẹ́ẹ̀ ni, ó gbóná ju. Òjò ò rọ̀ láìpẹ́.",
+      "legacyPath": "yoruba/dialogue/bee_ni_o_gbona_ju_ojo_o_ro_laipe.mp3"
+    },
+    {
+      "level": 19,
+      "type": "dialogue",
+      "audioId": "yor-l019-d003",
+      "text": "Ṣùgbọ́n Harmattan ń bọ̀, a ó tutù.",
+      "legacyPath": "yoruba/dialogue/sugbon_harmattan_n_bo_a_o_tutu.mp3"
+    },
+    {
+      "level": 19,
+      "type": "dialogue",
+      "audioId": "yor-l019-d004",
+      "text": "Mo fẹ́ràn atẹ́gùn Harmattan, ṣùgbọ́n efúùfú ń kọ́ àìsàn.",
+      "legacyPath": "yoruba/dialogue/mo_feran_ategun_harmattan_sugbon_efuufu_n_ko_aisan.mp3"
+    },
+    {
+      "level": 19,
+      "type": "dialogue",
+      "audioId": "yor-l019-d005",
+      "text": "Ó dára, ká máa bó ara wa lójú efúùfú.",
+      "legacyPath": "yoruba/dialogue/o_dara_ka_maa_bo_ara_wa_loju_efuufu.mp3"
+    },
+    {
+      "level": 21,
+      "type": "vocabulary",
+      "audioId": "yor-l021-v001",
+      "text": "Báwo ni ara rẹ?",
+      "legacyPath": "yoruba/vocabulary/bawo_ni_ara_re.mp3"
+    },
+    {
+      "level": 21,
+      "type": "vocabulary",
+      "audioId": "yor-l021-v002",
+      "text": "Ó rẹ̀ mí",
+      "legacyPath": "yoruba/vocabulary/o_re_mi.mp3"
+    },
+    {
+      "level": 21,
+      "type": "vocabulary",
+      "audioId": "yor-l021-v003",
+      "text": "Mo ń wú kọ́ọ́",
+      "legacyPath": "yoruba/vocabulary/mo_n_wu_koo.mp3"
+    },
+    {
+      "level": 21,
+      "type": "vocabulary",
+      "audioId": "yor-l021-v004",
+      "text": "Ó ń dùn mí",
+      "legacyPath": "yoruba/vocabulary/o_n_dun_mi.mp3"
+    },
+    {
+      "level": 21,
+      "type": "vocabulary",
+      "audioId": "yor-l021-v005",
+      "text": "Mo ní ibà",
+      "legacyPath": "yoruba/vocabulary/mo_ni_iba.mp3"
+    },
+    {
+      "level": 21,
+      "type": "vocabulary",
+      "audioId": "yor-l021-v006",
+      "text": "Ẹ kú ìrora",
+      "legacyPath": "yoruba/vocabulary/e_ku_irora.mp3"
+    },
+    {
+      "level": 21,
+      "type": "vocabulary",
+      "audioId": "yor-l021-v007",
+      "text": "Ó dára báyìí",
+      "legacyPath": "yoruba/vocabulary/o_dara_bayii.mp3"
+    },
+    {
+      "level": 21,
+      "type": "vocabulary",
+      "audioId": "yor-l021-v008",
+      "text": "Ara kò yá",
+      "legacyPath": "yoruba/vocabulary/ara_ko_ya.mp3"
+    },
+    {
+      "level": 21,
+      "type": "vocabulary",
+      "audioId": "yor-l021-v009",
+      "text": "Ó ń gbóná",
+      "legacyPath": "yoruba/vocabulary/o_n_gbona.mp3"
+    },
+    {
+      "level": 21,
+      "type": "vocabulary",
+      "audioId": "yor-l021-v010",
+      "text": "Mú oògùn",
+      "legacyPath": "yoruba/vocabulary/mu_oogun.mp3"
+    },
+    {
+      "level": 21,
+      "type": "dialogue",
+      "audioId": "yor-l021-d001",
+      "text": "Báwo ni ara rẹ? Mo gbọ́ pé o ń ṣàìsàn.",
+      "legacyPath": "yoruba/dialogue/bawo_ni_ara_re_mo_gbo_pe_o_n_saisan.mp3"
+    },
+    {
+      "level": 21,
+      "type": "dialogue",
+      "audioId": "yor-l021-d002",
+      "text": "Kò yá rárá. Mo ní ibà, ó sì ń dùn mí.",
+      "legacyPath": "yoruba/dialogue/ko_ya_rara_mo_ni_iba_o_si_n_dun_mi.mp3"
+    },
+    {
+      "level": 21,
+      "type": "dialogue",
+      "audioId": "yor-l021-d003",
+      "text": "Ẹ kú ìrora. Ṣé o ti lọ sí ilé ìwòsàn?",
+      "legacyPath": "yoruba/dialogue/e_ku_irora_se_o_ti_lo_si_ile_iwosan.mp3"
+    },
+    {
+      "level": 21,
+      "type": "dialogue",
+      "audioId": "yor-l021-d004",
+      "text": "Bẹ́ẹ̀ ni, mo gba oògùn. Mo ní láti sinmi.",
+      "legacyPath": "yoruba/dialogue/bee_ni_mo_gba_oogun_mo_ni_lati_sinmi.mp3"
+    },
+    {
+      "level": 21,
+      "type": "dialogue",
+      "audioId": "yor-l021-d005",
+      "text": "Sinmi dáadáa, kí o yára sàn.",
+      "legacyPath": "yoruba/dialogue/sinmi_daadaa_ki_o_yara_san.mp3"
+    },
+    {
+      "level": 22,
+      "type": "vocabulary",
+      "audioId": "yor-l022-v001",
+      "text": "Ṣé o ti ní ìyàwó?",
+      "legacyPath": "yoruba/vocabulary/se_o_ti_ni_iyawo.mp3"
+    },
+    {
+      "level": 22,
+      "type": "vocabulary",
+      "audioId": "yor-l022-v002",
+      "text": "Mélòó ní ọmọ?",
+      "legacyPath": "yoruba/vocabulary/meloo_ni_omo.mp3"
+    },
+    {
+      "level": 22,
+      "type": "vocabulary",
+      "audioId": "yor-l022-v003",
+      "text": "Kí ló dé tí o ò fi sanra?",
+      "legacyPath": "yoruba/vocabulary/ki_lo_de_ti_o_o_fi_sanra.mp3"
+    },
+    {
+      "level": 22,
+      "type": "vocabulary",
+      "audioId": "yor-l022-v004",
+      "text": "Ọlọ́run ló mọ̀",
+      "legacyPath": "yoruba/vocabulary/olorun_lo_mo.mp3"
+    },
+    {
+      "level": 22,
+      "type": "vocabulary",
+      "audioId": "yor-l022-v005",
+      "text": "Bó bá ṣe é",
+      "legacyPath": "yoruba/vocabulary/bo_ba_se_e.mp3"
+    },
+    {
+      "level": 22,
+      "type": "vocabulary",
+      "audioId": "yor-l022-v006",
+      "text": "Mo ṣì ń rò ó",
+      "legacyPath": "yoruba/vocabulary/mo_si_n_ro_o.mp3"
+    },
+    {
+      "level": 22,
+      "type": "vocabulary",
+      "audioId": "yor-l022-v007",
+      "text": "Ẹ̀yin ló dára",
+      "legacyPath": "yoruba/vocabulary/eyin_lo_dara.mp3"
+    },
+    {
+      "level": 22,
+      "type": "vocabulary",
+      "audioId": "yor-l022-v008",
+      "text": "Àkúnlẹ̀bù",
+      "legacyPath": "yoruba/vocabulary/akunlebu.mp3"
+    },
+    {
+      "level": 22,
+      "type": "vocabulary",
+      "audioId": "yor-l022-v009",
+      "text": "Kò sí ìdí",
+      "legacyPath": "yoruba/vocabulary/ko_si_idi.mp3"
+    },
+    {
+      "level": 22,
+      "type": "vocabulary",
+      "audioId": "yor-l022-v010",
+      "text": "Rárá o, ò tíì tó",
+      "legacyPath": "yoruba/vocabulary/rara_o_o_tii_to.mp3"
+    },
+    {
+      "level": 22,
+      "type": "dialogue",
+      "audioId": "yor-l022-d001",
+      "text": "Ọmọ mi, ṣé o ti ní ìyàwó?",
+      "legacyPath": "yoruba/dialogue/omo_mi_se_o_ti_ni_iyawo.mp3"
+    },
+    {
+      "level": 22,
+      "type": "dialogue",
+      "audioId": "yor-l022-d002",
+      "text": "Rárá o, ò tíì tó. Mo ṣì ń kọ́ iṣẹ́.",
+      "legacyPath": "yoruba/dialogue/rara_o_o_tii_to_mo_si_n_ko_ise.mp3"
+    },
+    {
+      "level": 22,
+      "type": "dialogue",
+      "audioId": "yor-l022-d003",
+      "text": "Ṣé o fẹ́ ọmọ? Mélòó?",
+      "legacyPath": "yoruba/dialogue/se_o_fe_omo_meloo.mp3"
+    },
+    {
+      "level": 22,
+      "type": "dialogue",
+      "audioId": "yor-l022-d004",
+      "text": "Ọlọ́run ló mọ̀. Bó bá ṣe é ni.",
+      "legacyPath": "yoruba/dialogue/olorun_lo_mo_bo_ba_se_e_ni.mp3"
+    },
+    {
+      "level": 22,
+      "type": "dialogue",
+      "audioId": "yor-l022-d005",
+      "text": "Kí ló dé tí o ò fi sanra? O ń jẹun dáadáa bí?",
+      "legacyPath": "yoruba/dialogue/ki_lo_de_ti_o_o_fi_sanra_o_n_jeun_daadaa_bi.mp3"
+    },
+    {
+      "level": 22,
+      "type": "dialogue",
+      "audioId": "yor-l022-d006",
+      "text": "Ẹ̀yin ló dára! Èmi kì í sanra rárá.",
+      "legacyPath": "yoruba/dialogue/eyin_lo_dara_emi_ki_i_sanra_rara.mp3"
+    },
+    {
+      "level": 23,
+      "type": "vocabulary",
+      "audioId": "yor-l023-v001",
+      "text": "Mo nífẹ̀ẹ́",
+      "legacyPath": "yoruba/vocabulary/mo_nifee.mp3"
+    },
+    {
+      "level": 23,
+      "type": "vocabulary",
+      "audioId": "yor-l023-v002",
+      "text": "Mo fẹ́ràn",
+      "legacyPath": "yoruba/vocabulary/mo_feran.mp3"
+    },
+    {
+      "level": 23,
+      "type": "vocabulary",
+      "audioId": "yor-l023-v003",
+      "text": "Mo kórìíra",
+      "legacyPath": "yoruba/vocabulary/mo_koriira.mp3"
+    },
+    {
+      "level": 23,
+      "type": "vocabulary",
+      "audioId": "yor-l023-v004",
+      "text": "Kò dùn mí",
+      "legacyPath": "yoruba/vocabulary/ko_dun_mi.mp3"
+    },
+    {
+      "level": 23,
+      "type": "vocabulary",
+      "audioId": "yor-l023-v005",
+      "text": "Wàhálà",
+      "legacyPath": "yoruba/vocabulary/wahala.mp3"
+    },
+    {
+      "level": 23,
+      "type": "vocabulary",
+      "audioId": "yor-l023-v006",
+      "text": "Mo fẹ́ràn láti",
+      "legacyPath": "yoruba/vocabulary/mo_feran_lati.mp3"
+    },
+    {
+      "level": 23,
+      "type": "vocabulary",
+      "audioId": "yor-l023-v007",
+      "text": "Jù lọ",
+      "legacyPath": "yoruba/vocabulary/ju_lo.mp3"
+    },
+    {
+      "level": 23,
+      "type": "vocabulary",
+      "audioId": "yor-l023-v008",
+      "text": "Kò ṣeé ṣe fún mi",
+      "legacyPath": "yoruba/vocabulary/ko_see_se_fun_mi.mp3"
+    },
+    {
+      "level": 23,
+      "type": "vocabulary",
+      "audioId": "yor-l023-v009",
+      "text": "Dára ju",
+      "legacyPath": "yoruba/vocabulary/dara_ju.mp3"
+    },
+    {
+      "level": 23,
+      "type": "vocabulary",
+      "audioId": "yor-l023-v010",
+      "text": "Ṣe pàtàkì",
+      "legacyPath": "yoruba/vocabulary/se_pataki.mp3"
+    },
+    {
+      "level": 23,
+      "type": "dialogue",
+      "audioId": "yor-l023-d001",
+      "text": "Ṣé o fẹ́ràn ẹ̀bà?",
+      "legacyPath": "yoruba/dialogue/se_o_feran_eba.mp3"
+    },
+    {
+      "level": 23,
+      "type": "dialogue",
+      "audioId": "yor-l023-d002",
+      "text": "Bẹ́ẹ̀ ni, mo fẹ́ràn ẹ̀bà púpọ̀, àmọ́ mo kórìíra ẹ̀fọ́.",
+      "legacyPath": "yoruba/dialogue/bee_ni_mo_feran_eba_pupo_amo_mo_koriira_efo.mp3"
+    },
+    {
+      "level": 23,
+      "type": "dialogue",
+      "audioId": "yor-l023-d003",
+      "text": "Kí ló dé tí o kórìíra ẹ̀fọ́?",
+      "legacyPath": "yoruba/dialogue/ki_lo_de_ti_o_koriira_efo.mp3"
+    },
+    {
+      "level": 23,
+      "type": "dialogue",
+      "audioId": "yor-l023-d004",
+      "text": "Kò dùn mí, ó ń korò. Mo fẹ́ràn ata jù.",
+      "legacyPath": "yoruba/dialogue/ko_dun_mi_o_n_koro_mo_feran_ata_ju.mp3"
+    },
+    {
+      "level": 23,
+      "type": "dialogue",
+      "audioId": "yor-l023-d005",
+      "text": "Èmi náà fẹ́ràn ata, ṣùgbọ́n kò dùn mí tí ó bá pọ̀ jù.",
+      "legacyPath": "yoruba/dialogue/emi_naa_feran_ata_sugbon_ko_dun_mi_ti_o_ba_po_ju.mp3"
+    },
+    {
+      "level": 24,
+      "type": "vocabulary",
+      "audioId": "yor-l024-v001",
+      "text": "Ṣé o gbọ́?",
+      "legacyPath": "yoruba/vocabulary/se_o_gbo.mp3"
+    },
+    {
+      "level": 24,
+      "type": "vocabulary",
+      "audioId": "yor-l024-v002",
+      "text": "Ta ló sọ fún ọ?",
+      "legacyPath": "yoruba/vocabulary/ta_lo_so_fun_o.mp3"
+    },
+    {
+      "level": 24,
+      "type": "vocabulary",
+      "audioId": "yor-l024-v003",
+      "text": "Jẹ́ kí ó wà láàárín wa",
+      "legacyPath": "yoruba/vocabulary/je_ki_o_wa_laaarin_wa.mp3"
+    },
+    {
+      "level": 24,
+      "type": "vocabulary",
+      "audioId": "yor-l024-v004",
+      "text": "Má sọ fún ẹnikẹ́ni",
+      "legacyPath": "yoruba/vocabulary/ma_so_fun_enikeni.mp3"
+    },
+    {
+      "level": 24,
+      "type": "vocabulary",
+      "audioId": "yor-l024-v005",
+      "text": "Àdìrẹ́",
+      "legacyPath": "yoruba/vocabulary/adire.mp3"
+    },
+    {
+      "level": 24,
+      "type": "vocabulary",
+      "audioId": "yor-l024-v006",
+      "text": "Ó ṣẹlẹ̀ báyìí…",
+      "legacyPath": "yoruba/vocabulary/o_sele_bayii.mp3"
+    },
+    {
+      "level": 24,
+      "type": "vocabulary",
+      "audioId": "yor-l024-v007",
+      "text": "Ó jẹ́ òótọ́?",
+      "legacyPath": "yoruba/vocabulary/o_je_ooto.mp3"
+    },
+    {
+      "level": 24,
+      "type": "vocabulary",
+      "audioId": "yor-l024-v008",
+      "text": "Ọ̀rọ̀ yìí kò ní jáde",
+      "legacyPath": "yoruba/vocabulary/oro_yii_ko_ni_jade.mp3"
+    },
+    {
+      "level": 24,
+      "type": "vocabulary",
+      "audioId": "yor-l024-v009",
+      "text": "Gbé e fún mi",
+      "legacyPath": "yoruba/vocabulary/gbe_e_fun_mi.mp3"
+    },
+    {
+      "level": 24,
+      "type": "vocabulary",
+      "audioId": "yor-l024-v010",
+      "text": "Ẹnu mi á dí",
+      "legacyPath": "yoruba/vocabulary/enu_mi_a_di.mp3"
+    },
+    {
+      "level": 24,
+      "type": "dialogue",
+      "audioId": "yor-l024-d001",
+      "text": "Ṣé o gbọ́ ohun tó ṣẹlẹ̀ lánàá?",
+      "legacyPath": "yoruba/dialogue/se_o_gbo_ohun_to_sele_lanaa.mp3"
+    },
+    {
+      "level": 24,
+      "type": "dialogue",
+      "audioId": "yor-l024-d002",
+      "text": "Rárá, kí ló ṣẹlẹ̀? Ta ló sọ fún ọ?",
+      "legacyPath": "yoruba/dialogue/rara_ki_lo_sele_ta_lo_so_fun_o.mp3"
+    },
+    {
+      "level": 24,
+      "type": "dialogue",
+      "audioId": "yor-l024-d003",
+      "text": "Mo rí i lójú mi. Ṣùgbọ́n jẹ́ kí ó wà láàárín wa.",
+      "legacyPath": "yoruba/dialogue/mo_ri_i_loju_mi_sugbon_je_ki_o_wa_laaarin_wa.mp3"
+    },
+    {
+      "level": 24,
+      "type": "dialogue",
+      "audioId": "yor-l024-d004",
+      "text": "Ó dára, ẹnu mi á dí. Sọ fún mi.",
+      "legacyPath": "yoruba/dialogue/o_dara_enu_mi_a_di_so_fun_mi.mp3"
+    },
+    {
+      "level": 24,
+      "type": "dialogue",
+      "audioId": "yor-l024-d005",
+      "text": "Ó ṣẹlẹ̀ báyìí… Adé ti fẹ́ ìyàwó!",
+      "legacyPath": "yoruba/dialogue/o_sele_bayii_ade_ti_fe_iyawo.mp3"
+    },
+    {
+      "level": 24,
+      "type": "dialogue",
+      "audioId": "yor-l024-d006",
+      "text": "Ó jẹ́ òótọ́? Ọlọ́run!",
+      "legacyPath": "yoruba/dialogue/o_je_ooto_olorun.mp3"
+    },
+    {
+      "level": 25,
+      "type": "vocabulary",
+      "audioId": "yor-l025-v001",
+      "text": "Inú mi dùn",
+      "legacyPath": "yoruba/vocabulary/inu_mi_dun.mp3"
+    },
+    {
+      "level": 25,
+      "type": "vocabulary",
+      "audioId": "yor-l025-v002",
+      "text": "Inú mi bí",
+      "legacyPath": "yoruba/vocabulary/inu_mi_bi.mp3"
+    },
+    {
+      "level": 25,
+      "type": "vocabulary",
+      "audioId": "yor-l025-v003",
+      "text": "Ọkàn mi bàjẹ́",
+      "legacyPath": "yoruba/vocabulary/okan_mi_baje.mp3"
+    },
+    {
+      "level": 25,
+      "type": "vocabulary",
+      "audioId": "yor-l025-v004",
+      "text": "Ó rú mi lójú",
+      "legacyPath": "yoruba/vocabulary/o_ru_mi_loju.mp3"
+    },
+    {
+      "level": 25,
+      "type": "vocabulary",
+      "audioId": "yor-l025-v005",
+      "text": "Má ṣe dà mí nídèé",
+      "legacyPath": "yoruba/vocabulary/ma_se_da_mi_nidee.mp3"
+    },
+    {
+      "level": 25,
+      "type": "vocabulary",
+      "audioId": "yor-l025-v006",
+      "text": "Mo ń rẹ́rìn-ín",
+      "legacyPath": "yoruba/vocabulary/mo_n_rerinin.mp3"
+    },
+    {
+      "level": 25,
+      "type": "vocabulary",
+      "audioId": "yor-l025-v007",
+      "text": "Ẹ máa rẹ́rìn-ín",
+      "legacyPath": "yoruba/vocabulary/e_maa_rerinin.mp3"
+    },
+    {
+      "level": 25,
+      "type": "vocabulary",
+      "audioId": "yor-l025-v008",
+      "text": "Ó dùn mí",
+      "legacyPath": "yoruba/vocabulary/o_dun_mi.mp3"
+    },
+    {
+      "level": 25,
+      "type": "vocabulary",
+      "audioId": "yor-l025-v009",
+      "text": "Inú mi tì",
+      "legacyPath": "yoruba/vocabulary/inu_mi_ti.mp3"
+    },
+    {
+      "level": 25,
+      "type": "vocabulary",
+      "audioId": "yor-l025-v010",
+      "text": "Kò sí ọ̀rọ̀",
+      "legacyPath": "yoruba/vocabulary/ko_si_oro.mp3"
+    },
+    {
+      "level": 25,
+      "type": "dialogue",
+      "audioId": "yor-l025-d001",
+      "text": "Kí ló dé? Ojú rẹ kò dára.",
+      "legacyPath": "yoruba/dialogue/ki_lo_de_oju_re_ko_dara.mp3"
+    },
+    {
+      "level": 25,
+      "type": "dialogue",
+      "audioId": "yor-l025-d002",
+      "text": "Inú mi bí. Ọ̀rọ̀ kan ṣẹlẹ̀ lónìí.",
+      "legacyPath": "yoruba/dialogue/inu_mi_bi_oro_kan_sele_lonii.mp3"
+    },
+    {
+      "level": 25,
+      "type": "dialogue",
+      "audioId": "yor-l025-d003",
+      "text": "Má bínú, sọ fún mi kí n lè ràn ọ́.",
+      "legacyPath": "yoruba/dialogue/ma_binu_so_fun_mi_ki_n_le_ran_o.mp3"
+    },
+    {
+      "level": 25,
+      "type": "dialogue",
+      "audioId": "yor-l025-d004",
+      "text": "Ó ṣeun, ṣùgbọ́n kò sí ọ̀rọ̀. Mo máa fi í sílẹ̀.",
+      "legacyPath": "yoruba/dialogue/o_seun_sugbon_ko_si_oro_mo_maa_fi_i_sile.mp3"
+    },
+    {
+      "level": 25,
+      "type": "dialogue",
+      "audioId": "yor-l025-d005",
+      "text": "Inú mi dùn pé o sọ fún mi. Jẹ́ ká jẹun papọ̀.",
+      "legacyPath": "yoruba/dialogue/inu_mi_dun_pe_o_so_fun_mi_je_ka_jeun_papo.mp3"
+    },
+    {
+      "level": 25,
+      "type": "dialogue",
+      "audioId": "yor-l025-d006",
+      "text": "Ó dára, mo fẹ́ràn ìyẹn.",
+      "legacyPath": "yoruba/dialogue/o_dara_mo_feran_iyen.mp3"
+    },
+    {
+      "level": 26,
+      "type": "vocabulary",
+      "audioId": "yor-l026-v001",
+      "text": "A ń pe ọ",
+      "legacyPath": "yoruba/vocabulary/a_n_pe_o.mp3"
+    },
+    {
+      "level": 26,
+      "type": "vocabulary",
+      "audioId": "yor-l026-v002",
+      "text": "Ayẹyẹ",
+      "legacyPath": "yoruba/vocabulary/ayeye.mp3"
+    },
+    {
+      "level": 26,
+      "type": "vocabulary",
+      "audioId": "yor-l026-v003",
+      "text": "Ìgbéyẹ́wó",
+      "legacyPath": "yoruba/vocabulary/igbeyewo.mp3"
+    },
+    {
+      "level": 26,
+      "type": "vocabulary",
+      "audioId": "yor-l026-v004",
+      "text": "Ìsìnkú",
+      "legacyPath": "yoruba/vocabulary/isinku.mp3"
+    },
+    {
+      "level": 26,
+      "type": "vocabulary",
+      "audioId": "yor-l026-v005",
+      "text": "Wá",
+      "legacyPath": "yoruba/vocabulary/wa.mp3"
+    },
+    {
+      "level": 26,
+      "type": "vocabulary",
+      "audioId": "yor-l026-v006",
+      "text": "Ibùdó",
+      "legacyPath": "yoruba/vocabulary/ibudo.mp3"
+    },
+    {
+      "level": 26,
+      "type": "vocabulary",
+      "audioId": "yor-l026-v007",
+      "text": "Ọjọ́",
+      "legacyPath": "yoruba/vocabulary/ojo.mp3"
+    },
+    {
+      "level": 26,
+      "type": "vocabulary",
+      "audioId": "yor-l026-v008",
+      "text": "Wákàtí",
+      "legacyPath": "yoruba/vocabulary/wakati.mp3"
+    },
+    {
+      "level": 26,
+      "type": "vocabulary",
+      "audioId": "yor-l026-v009",
+      "text": "A fẹ́ kí o wà",
+      "legacyPath": "yoruba/vocabulary/a_fe_ki_o_wa.mp3"
+    },
+    {
+      "level": 26,
+      "type": "vocabulary",
+      "audioId": "yor-l026-v010",
+      "text": "Ẹ wá fi ọwọ́ pàdé",
+      "legacyPath": "yoruba/vocabulary/e_wa_fi_owo_pade.mp3"
+    },
+    {
+      "level": 26,
+      "type": "dialogue",
+      "audioId": "yor-l026-d001",
+      "text": "Bísí, a ń pe ọ sí ayẹyẹ ọjọ́ ìbí wa.",
+      "legacyPath": "yoruba/dialogue/bisi_a_n_pe_o_si_ayeye_ojo_ibi_wa.mp3"
+    },
+    {
+      "level": 26,
+      "type": "dialogue",
+      "audioId": "yor-l026-d002",
+      "text": "Ọpẹ́ o! Nígbà wo? Níbo?",
+      "legacyPath": "yoruba/dialogue/ope_o_nigba_wo_nibo.mp3"
+    },
+    {
+      "level": 26,
+      "type": "dialogue",
+      "audioId": "yor-l026-d003",
+      "text": "Ní ọjọ́ kẹrìndínlógún oṣù keje, ní Ilé Ìgbìmọ̀, ní Ìkejà.",
+      "legacyPath": "yoruba/dialogue/ni_ojo_kerindinlogun_osu_keje_ni_ile_igbimo_ni_ikeja.mp3"
+    },
+    {
+      "level": 26,
+      "type": "dialogue",
+      "audioId": "yor-l026-d004",
+      "text": "Wákàtí mélòó?",
+      "legacyPath": "yoruba/dialogue/wakati_meloo.mp3"
+    },
+    {
+      "level": 26,
+      "type": "dialogue",
+      "audioId": "yor-l026-d005",
+      "text": "A ó bẹ̀rẹ̀ ní wákàtí kẹfà ìrọ̀lẹ́. Ẹ wá fi ọwọ́ pàdé.",
+      "legacyPath": "yoruba/dialogue/a_o_bere_ni_wakati_kefa_irole_e_wa_fi_owo_pade.mp3"
+    },
+    {
+      "level": 26,
+      "type": "dialogue",
+      "audioId": "yor-l026-d006",
+      "text": "Mo máa wá, ó dàbọ̀.",
+      "legacyPath": "yoruba/dialogue/mo_maa_wa_o_dabo.mp3"
+    },
+    {
+      "level": 27,
+      "type": "vocabulary",
+      "audioId": "yor-l027-v001",
+      "text": "Mo máa wá",
+      "legacyPath": "yoruba/vocabulary/mo_maa_wa.mp3"
+    },
+    {
+      "level": 27,
+      "type": "vocabulary",
+      "audioId": "yor-l027-v002",
+      "text": "Dájúdájú",
+      "legacyPath": "yoruba/vocabulary/dajudaju.mp3"
+    },
+    {
+      "level": 27,
+      "type": "vocabulary",
+      "audioId": "yor-l027-v003",
+      "text": "Mo fẹ́ wá gan-an",
+      "legacyPath": "yoruba/vocabulary/mo_fe_wa_ganan.mp3"
+    },
+    {
+      "level": 27,
+      "type": "vocabulary",
+      "audioId": "yor-l027-v004",
+      "text": "Bó bá ṣe é",
+      "legacyPath": "yoruba/vocabulary/bo_ba_se_e.mp3"
+    },
+    {
+      "level": 27,
+      "type": "vocabulary",
+      "audioId": "yor-l027-v005",
+      "text": "Mo máa gbìyànjú",
+      "legacyPath": "yoruba/vocabulary/mo_maa_gbiyanju.mp3"
+    },
+    {
+      "level": 27,
+      "type": "vocabulary",
+      "audioId": "yor-l027-v006",
+      "text": "Kò sí iyèméjì",
+      "legacyPath": "yoruba/vocabulary/ko_si_iyemeji.mp3"
+    },
+    {
+      "level": 27,
+      "type": "vocabulary",
+      "audioId": "yor-l027-v007",
+      "text": "Mi ò ní wà níbẹ̀",
+      "legacyPath": "yoruba/vocabulary/mi_o_ni_wa_nibe.mp3"
+    },
+    {
+      "level": 27,
+      "type": "vocabulary",
+      "audioId": "yor-l027-v008",
+      "text": "Mi ò wà ní ìlú",
+      "legacyPath": "yoruba/vocabulary/mi_o_wa_ni_ilu.mp3"
+    },
+    {
+      "level": 27,
+      "type": "vocabulary",
+      "audioId": "yor-l027-v009",
+      "text": "Mo ní ìdílé mìíràn",
+      "legacyPath": "yoruba/vocabulary/mo_ni_idile_miiran.mp3"
+    },
+    {
+      "level": 27,
+      "type": "vocabulary",
+      "audioId": "yor-l027-v010",
+      "text": "Ẹ jọ̀wọ́, ó ṣeun",
+      "legacyPath": "yoruba/vocabulary/e_jowo_o_seun.mp3"
+    },
+    {
+      "level": 27,
+      "type": "dialogue",
+      "audioId": "yor-l027-d001",
+      "text": "Ṣé o máa wá sí ayẹyẹ mi?",
+      "legacyPath": "yoruba/dialogue/se_o_maa_wa_si_ayeye_mi.mp3"
+    },
+    {
+      "level": 27,
+      "type": "dialogue",
+      "audioId": "yor-l027-d002",
+      "text": "Dájúdájú! Mo fẹ́ wá gan-an. Kí ni ọjọ́?",
+      "legacyPath": "yoruba/dialogue/dajudaju_mo_fe_wa_ganan_ki_ni_ojo.mp3"
+    },
+    {
+      "level": 27,
+      "type": "dialogue",
+      "audioId": "yor-l027-d003",
+      "text": "Ọjọ́ kẹtàlá oṣù kejìlá.",
+      "legacyPath": "yoruba/dialogue/ojo_ketala_osu_kejila.mp3"
+    },
+    {
+      "level": 27,
+      "type": "dialogue",
+      "audioId": "yor-l027-d004",
+      "text": "Adé, mi ò ní wà níbẹ̀, mo ní ìdílé mìíràn.",
+      "legacyPath": "yoruba/dialogue/ade_mi_o_ni_wa_nibe_mo_ni_idile_miiran.mp3"
+    },
+    {
+      "level": 27,
+      "type": "dialogue",
+      "audioId": "yor-l027-d005",
+      "text": "Kò burú, ó ṣeun fún ìdáhùn rẹ.",
+      "legacyPath": "yoruba/dialogue/ko_buru_o_seun_fun_idahun_re.mp3"
+    },
+    {
+      "level": 27,
+      "type": "dialogue",
+      "audioId": "yor-l027-d006",
+      "text": "Bó bá ṣe é, màá gbìyànjú fún ìpàdé mìíràn.",
+      "legacyPath": "yoruba/dialogue/bo_ba_se_e_maa_gbiyanju_fun_ipade_miiran.mp3"
+    },
+    {
+      "level": 28,
+      "type": "vocabulary",
+      "audioId": "yor-l028-v001",
+      "text": "O rẹwà",
+      "legacyPath": "yoruba/vocabulary/o_rewa.mp3"
+    },
+    {
+      "level": 28,
+      "type": "vocabulary",
+      "audioId": "yor-l028-v002",
+      "text": "O ń tàn",
+      "legacyPath": "yoruba/vocabulary/o_n_tan.mp3"
+    },
+    {
+      "level": 28,
+      "type": "vocabulary",
+      "audioId": "yor-l028-v003",
+      "text": "Aṣọ rẹ dára",
+      "legacyPath": "yoruba/vocabulary/aso_re_dara.mp3"
+    },
+    {
+      "level": 28,
+      "type": "vocabulary",
+      "audioId": "yor-l028-v004",
+      "text": "Mo fẹ́ràn ìrísí rẹ",
+      "legacyPath": "yoruba/vocabulary/mo_feran_irisi_re.mp3"
+    },
+    {
+      "level": 28,
+      "type": "vocabulary",
+      "audioId": "yor-l028-v005",
+      "text": "Ọlọ́run á bù kún un",
+      "legacyPath": "yoruba/vocabulary/olorun_a_bu_kun_un.mp3"
+    },
+    {
+      "level": 28,
+      "type": "vocabulary",
+      "audioId": "yor-l028-v006",
+      "text": "Kí Ọlọ́run pa á mọ́",
+      "legacyPath": "yoruba/vocabulary/ki_olorun_pa_a_mo.mp3"
+    },
+    {
+      "level": 28,
+      "type": "vocabulary",
+      "audioId": "yor-l028-v007",
+      "text": "Mo dúpẹ́",
+      "legacyPath": "yoruba/vocabulary/mo_dupe.mp3"
+    },
+    {
+      "level": 28,
+      "type": "vocabulary",
+      "audioId": "yor-l028-v008",
+      "text": "Ọlọ́run ló ṣe é",
+      "legacyPath": "yoruba/vocabulary/olorun_lo_se_e.mp3"
+    },
+    {
+      "level": 28,
+      "type": "vocabulary",
+      "audioId": "yor-l028-v009",
+      "text": "O ṣeun",
+      "legacyPath": "yoruba/vocabulary/o_seun.mp3"
+    },
+    {
+      "level": 28,
+      "type": "vocabulary",
+      "audioId": "yor-l028-v010",
+      "text": "Kò sí ẹni tí ò nífẹ̀ẹ́ rẹ",
+      "legacyPath": "yoruba/vocabulary/ko_si_eni_ti_o_nifee_re.mp3"
+    },
+    {
+      "level": 28,
+      "type": "dialogue",
+      "audioId": "yor-l028-d001",
+      "text": "O rẹwà lónìí! Kí ni o wọ̀?",
+      "legacyPath": "yoruba/dialogue/o_rewa_lonii_ki_ni_o_wo.mp3"
+    },
+    {
+      "level": 28,
+      "type": "dialogue",
+      "audioId": "yor-l028-d002",
+      "text": "Mo dúpẹ́. Aṣọ Ankára tuntun ni.",
+      "legacyPath": "yoruba/dialogue/mo_dupe_aso_ankara_tuntun_ni.mp3"
+    },
+    {
+      "level": 28,
+      "type": "dialogue",
+      "audioId": "yor-l028-d003",
+      "text": "Ó dára gan-an. Ọlọ́run á bù kún un.",
+      "legacyPath": "yoruba/dialogue/o_dara_ganan_olorun_a_bu_kun_un.mp3"
+    },
+    {
+      "level": 28,
+      "type": "dialogue",
+      "audioId": "yor-l028-d004",
+      "text": "Àṣẹ, ẹ ṣé. Ìwọ náà ń tàn lónìí.",
+      "legacyPath": "yoruba/dialogue/ase_e_se_iwo_naa_n_tan_lonii.mp3"
+    },
+    {
+      "level": 28,
+      "type": "dialogue",
+      "audioId": "yor-l028-d005",
+      "text": "Ọlọ́run ló ṣe é.",
+      "legacyPath": "yoruba/dialogue/olorun_lo_se_e.mp3"
+    },
+    {
+      "level": 29,
+      "type": "vocabulary",
+      "audioId": "yor-l029-v001",
+      "text": "Ẹ kú ìnú rere",
+      "legacyPath": "yoruba/vocabulary/e_ku_inu_rere.mp3"
+    },
+    {
+      "level": 29,
+      "type": "vocabulary",
+      "audioId": "yor-l029-v002",
+      "text": "Ẹ kú ọ̀fọ̀",
+      "legacyPath": "yoruba/vocabulary/e_ku_ofo.mp3"
+    },
+    {
+      "level": 29,
+      "type": "vocabulary",
+      "audioId": "yor-l029-v003",
+      "text": "Ẹ máa ṣe",
+      "legacyPath": "yoruba/vocabulary/e_maa_se.mp3"
+    },
+    {
+      "level": 29,
+      "type": "vocabulary",
+      "audioId": "yor-l029-v004",
+      "text": "Ó tó",
+      "legacyPath": "yoruba/vocabulary/o_to.mp3"
+    },
+    {
+      "level": 29,
+      "type": "vocabulary",
+      "audioId": "yor-l029-v005",
+      "text": "Ọlọ́run á tù yín lára",
+      "legacyPath": "yoruba/vocabulary/olorun_a_tu_yin_lara.mp3"
+    },
+    {
+      "level": 29,
+      "type": "vocabulary",
+      "audioId": "yor-l029-v006",
+      "text": "Kí Ọlọ́run gba ọkàn rẹ̀ sí ibi ìsinmi",
+      "legacyPath": "yoruba/vocabulary/ki_olorun_gba_okan_re_si_ibi_isinmi.mp3"
+    },
+    {
+      "level": 29,
+      "type": "vocabulary",
+      "audioId": "yor-l029-v007",
+      "text": "Ẹ jẹ́ kí a gbàdúrà",
+      "legacyPath": "yoruba/vocabulary/e_je_ki_a_gbadura.mp3"
+    },
+    {
+      "level": 29,
+      "type": "vocabulary",
+      "audioId": "yor-l029-v008",
+      "text": "Àlàáfíà ni",
+      "legacyPath": "yoruba/vocabulary/alaafia_ni.mp3"
+    },
+    {
+      "level": 29,
+      "type": "vocabulary",
+      "audioId": "yor-l029-v009",
+      "text": "Ẹ jẹ́ kí a máa báa lọ",
+      "legacyPath": "yoruba/vocabulary/e_je_ki_a_maa_baa_lo.mp3"
+    },
+    {
+      "level": 29,
+      "type": "vocabulary",
+      "audioId": "yor-l029-v010",
+      "text": "Ẹ jẹ́ kí a rántí wọn",
+      "legacyPath": "yoruba/vocabulary/e_je_ki_a_ranti_won.mp3"
+    },
+    {
+      "level": 29,
+      "type": "dialogue",
+      "audioId": "yor-l029-d001",
+      "text": "Mo gbọ́ ìròyìn ẹni tó ṣaláìsí. Ẹ kú ìnú rere.",
+      "legacyPath": "yoruba/dialogue/mo_gbo_iroyin_eni_to_salaisi_e_ku_inu_rere.mp3"
+    },
+    {
+      "level": 29,
+      "type": "dialogue",
+      "audioId": "yor-l029-d002",
+      "text": "Mo dúpẹ́. Ó jẹ́ ìfẹ́ Ọlọ́run.",
+      "legacyPath": "yoruba/dialogue/mo_dupe_o_je_ife_olorun.mp3"
+    },
+    {
+      "level": 29,
+      "type": "dialogue",
+      "audioId": "yor-l029-d003",
+      "text": "Ẹ máa ṣe, ẹ máa gbàdúrà. Ọlọ́run á tù yín lára.",
+      "legacyPath": "yoruba/dialogue/e_maa_se_e_maa_gbadura_olorun_a_tu_yin_lara.mp3"
+    },
+    {
+      "level": 29,
+      "type": "dialogue",
+      "audioId": "yor-l029-d004",
+      "text": "Àṣẹ, a ó gbìyànjú. Ọlọ́run ló ní.",
+      "legacyPath": "yoruba/dialogue/ase_a_o_gbiyanju_olorun_lo_ni.mp3"
+    },
+    {
+      "level": 29,
+      "type": "dialogue",
+      "audioId": "yor-l029-d005",
+      "text": "Kí Ọlọ́run gba ọkàn rẹ̀ sí ibi ìsinmi.",
+      "legacyPath": "yoruba/dialogue/ki_olorun_gba_okan_re_si_ibi_isinmi.mp3"
+    },
+    {
+      "level": 29,
+      "type": "dialogue",
+      "audioId": "yor-l029-d006",
+      "text": "Àṣẹ, ẹ ṣé púpọ̀.",
+      "legacyPath": "yoruba/dialogue/ase_e_se_pupo.mp3"
+    },
+    {
+      "level": 41,
+      "type": "vocabulary",
+      "audioId": "yor-l041-v001",
+      "text": "Ọmọ tó bá fọwọ́ wẹ̀, ó ń bá àgbà jẹun",
+      "legacyPath": "yoruba/vocabulary/omo_to_ba_fowo_we_o_n_ba_agba_jeun.mp3"
+    },
+    {
+      "level": 41,
+      "type": "vocabulary",
+      "audioId": "yor-l041-v002",
+      "text": "Ọ̀rọ̀ tí a bá fi ẹnu sọ, kì í fi apá ṣe é",
+      "legacyPath": "yoruba/vocabulary/oro_ti_a_ba_fi_enu_so_ki_i_fi_apa_se_e.mp3"
+    },
+    {
+      "level": 41,
+      "type": "vocabulary",
+      "audioId": "yor-l041-v003",
+      "text": "Ìgbà tí ọ̀rọ̀ bá ti jáde, kì í padà wá sí ẹnu",
+      "legacyPath": "yoruba/vocabulary/igba_ti_oro_ba_ti_jade_ki_i_pada_wa_si_enu.mp3"
+    },
+    {
+      "level": 41,
+      "type": "vocabulary",
+      "audioId": "yor-l041-v004",
+      "text": "Ilé l'á ń wò kí a tó sọ ọmọ l'órúkọ",
+      "legacyPath": "yoruba/vocabulary/ile_la_n_wo_ki_a_to_so_omo_loruko.mp3"
+    },
+    {
+      "level": 41,
+      "type": "vocabulary",
+      "audioId": "yor-l041-v005",
+      "text": "A kì í fi ẹsẹ̀ kan wo ilé ẹlòmíì, ká fi ẹsẹ̀ méjì wo tiwa",
+      "legacyPath": "yoruba/vocabulary/a_ki_i_fi_ese_kan_wo_ile_elomii_ka_fi_ese_meji_wo_tiwa.mp3"
+    },
+    {
+      "level": 41,
+      "type": "vocabulary",
+      "audioId": "yor-l041-v006",
+      "text": "Bí ẹṣin bá jà, ìyókù kó máa yẹ̀ wọ́n lójú",
+      "legacyPath": "yoruba/vocabulary/bi_esin_ba_ja_iyoku_ko_maa_ye_won_loju.mp3"
+    },
+    {
+      "level": 41,
+      "type": "vocabulary",
+      "audioId": "yor-l041-v007",
+      "text": "Ọlọ́run kì í ṣe é tán, ó máa ń ṣe é kù",
+      "legacyPath": "yoruba/vocabulary/olorun_ki_i_se_e_tan_o_maa_n_se_e_ku.mp3"
+    },
+    {
+      "level": 41,
+      "type": "vocabulary",
+      "audioId": "yor-l041-v008",
+      "text": "Àjànítì láwọ̀, ó ní kí á gbọ́n tán kí á tó sùn",
+      "legacyPath": "yoruba/vocabulary/ajaniti_lawo_o_ni_ki_a_gbon_tan_ki_a_to_sun.mp3"
+    },
+    {
+      "level": 41,
+      "type": "vocabulary",
+      "audioId": "yor-l041-v009",
+      "text": "Ẹnìkan kì í jẹ àkàrà tó gbóná",
+      "legacyPath": "yoruba/vocabulary/enikan_ki_i_je_akara_to_gbona.mp3"
+    },
+    {
+      "level": 41,
+      "type": "vocabulary",
+      "audioId": "yor-l041-v010",
+      "text": "Àkíí yọ́nà ká tó sọ pé ọ̀rẹ́ ni",
+      "legacyPath": "yoruba/vocabulary/akii_yona_ka_to_so_pe_ore_ni.mp3"
+    },
+    {
+      "level": 41,
+      "type": "dialogue",
+      "audioId": "yor-l041-d001",
+      "text": "Ọmọ mi, ṣé o mọ òwe tí ó sọ pé 'Ọmọ tó bá fọwọ́ wẹ̀, ó ń bá àgbà jẹun'?",
+      "legacyPath": "yoruba/dialogue/omo_mi_se_o_mo_owe_ti_o_so_pe_omo_to_ba_fowo_we_o_n_ba_agba_jeun.mp3"
+    },
+    {
+      "level": 41,
+      "type": "dialogue",
+      "audioId": "yor-l041-d002",
+      "text": "Bẹ́ẹ̀ ni, bàbá. Ó túmọ̀ sí pé ó yẹ kí n máa ṣe ohun rere.",
+      "legacyPath": "yoruba/dialogue/bee_ni_baba_o_tumo_si_pe_o_ye_ki_n_maa_se_ohun_rere.mp3"
+    },
+    {
+      "level": 41,
+      "type": "dialogue",
+      "audioId": "yor-l041-d003",
+      "text": "Òótọ́ ni. Tí o bá ń ṣe rere, àwọn àgbà á gbà ọ́.",
+      "legacyPath": "yoruba/dialogue/ooto_ni_ti_o_ba_n_se_rere_awon_agba_a_gba_o.mp3"
+    },
+    {
+      "level": 41,
+      "type": "dialogue",
+      "audioId": "yor-l041-d004",
+      "text": "Bàbá, ẹ kọ́ mi ní òwe mìíràn.",
+      "legacyPath": "yoruba/dialogue/baba_e_ko_mi_ni_owe_miiran.mp3"
+    },
+    {
+      "level": 41,
+      "type": "dialogue",
+      "audioId": "yor-l041-d005",
+      "text": "Ó dára. 'Bí ẹṣin bá jà, ìyókù kó máa yẹ̀ wọ́n lójú.' Kí ló túmọ̀ sí?",
+      "legacyPath": "yoruba/dialogue/o_dara_bi_esin_ba_ja_iyoku_ko_maa_ye_won_loju_ki_lo_tumo_si.mp3"
+    },
+    {
+      "level": 41,
+      "type": "dialogue",
+      "audioId": "yor-l041-d006",
+      "text": "Ó túmọ̀ sí pé tí àwọn ńlá bá ń jà, àwọn kéékèèké ló máa ń jìyà.",
+      "legacyPath": "yoruba/dialogue/o_tumo_si_pe_ti_awon_nla_ba_n_ja_awon_keekeeke_lo_maa_n_jiya.mp3"
+    },
+    {
+      "level": 42,
+      "type": "vocabulary",
+      "audioId": "yor-l042-v001",
+      "text": "Ohun yìí kò tọ́",
+      "legacyPath": "yoruba/vocabulary/ohun_yii_ko_to.mp3"
+    },
+    {
+      "level": 42,
+      "type": "vocabulary",
+      "audioId": "yor-l042-v002",
+      "text": "Mo sanwó, ṣùgbọ́n...",
+      "legacyPath": "yoruba/vocabulary/mo_sanwo_sugbon.mp3"
+    },
+    {
+      "level": 42,
+      "type": "vocabulary",
+      "audioId": "yor-l042-v003",
+      "text": "Kò dára tó",
+      "legacyPath": "yoruba/vocabulary/ko_dara_to.mp3"
+    },
+    {
+      "level": 42,
+      "type": "vocabulary",
+      "audioId": "yor-l042-v004",
+      "text": "Mo ní ìròyìn kan fún yín",
+      "legacyPath": "yoruba/vocabulary/mo_ni_iroyin_kan_fun_yin.mp3"
+    },
+    {
+      "level": 42,
+      "type": "vocabulary",
+      "audioId": "yor-l042-v005",
+      "text": "Ẹ jọ̀wọ́, ẹ ṣe àtúnyẹ̀wò",
+      "legacyPath": "yoruba/vocabulary/e_jowo_e_se_atunyewo.mp3"
+    },
+    {
+      "level": 42,
+      "type": "vocabulary",
+      "audioId": "yor-l042-v006",
+      "text": "Mi ò ní ìtẹ́lọ́rùn",
+      "legacyPath": "yoruba/vocabulary/mi_o_ni_itelorun.mp3"
+    },
+    {
+      "level": 42,
+      "type": "vocabulary",
+      "audioId": "yor-l042-v007",
+      "text": "Mo fẹ́ kí wọ́n ṣe àtúnṣe",
+      "legacyPath": "yoruba/vocabulary/mo_fe_ki_won_se_atunse.mp3"
+    },
+    {
+      "level": 42,
+      "type": "vocabulary",
+      "audioId": "yor-l042-v008",
+      "text": "Ó yẹ kí ó yí pa",
+      "legacyPath": "yoruba/vocabulary/o_ye_ki_o_yi_pa.mp3"
+    },
+    {
+      "level": 42,
+      "type": "vocabulary",
+      "audioId": "yor-l042-v009",
+      "text": "Kò sí èrò tí ó wà",
+      "legacyPath": "yoruba/vocabulary/ko_si_ero_ti_o_wa.mp3"
+    },
+    {
+      "level": 42,
+      "type": "vocabulary",
+      "audioId": "yor-l042-v010",
+      "text": "Mo ní ẹ̀tọ́ láti sọ̀rọ̀",
+      "legacyPath": "yoruba/vocabulary/mo_ni_eto_lati_soro.mp3"
+    },
+    {
+      "level": 42,
+      "type": "dialogue",
+      "audioId": "yor-l042-d001",
+      "text": "Ẹ jọ̀wọ́, mo sanwó fún iṣẹ́ yìí, ṣùgbọ́n kò dára tó.",
+      "legacyPath": "yoruba/dialogue/e_jowo_mo_sanwo_fun_ise_yii_sugbon_ko_dara_to.mp3"
+    },
+    {
+      "level": 42,
+      "type": "dialogue",
+      "audioId": "yor-l042-d002",
+      "text": "Ẹ mà bínú. Kí ni kò dára?",
+      "legacyPath": "yoruba/dialogue/e_ma_binu_ki_ni_ko_dara.mp3"
+    },
+    {
+      "level": 42,
+      "type": "dialogue",
+      "audioId": "yor-l042-d003",
+      "text": "Ohun yìí kò tọ́. Mo fẹ́ kí ẹ ṣe àtúnṣe.",
+      "legacyPath": "yoruba/dialogue/ohun_yii_ko_to_mo_fe_ki_e_se_atunse.mp3"
+    },
+    {
+      "level": 42,
+      "type": "dialogue",
+      "audioId": "yor-l042-d004",
+      "text": "Ó dára, a ó ṣe àtúnṣe. Ẹ jọ̀wọ́ ẹ dúró díẹ̀.",
+      "legacyPath": "yoruba/dialogue/o_dara_a_o_se_atunse_e_jowo_e_duro_die.mp3"
+    },
+    {
+      "level": 42,
+      "type": "dialogue",
+      "audioId": "yor-l042-d005",
+      "text": "Mo dúpẹ́. Ẹ jẹ́ kí ó dára ní àkókò yìí.",
+      "legacyPath": "yoruba/dialogue/mo_dupe_e_je_ki_o_dara_ni_akoko_yii.mp3"
+    },
+    {
+      "level": 42,
+      "type": "dialogue",
+      "audioId": "yor-l042-d006",
+      "text": "Kò ní ṣẹlẹ̀ mọ́. A ó rí i pé ó dára.",
+      "legacyPath": "yoruba/dialogue/ko_ni_sele_mo_a_o_ri_i_pe_o_dara.mp3"
+    },
+    {
+      "level": 43,
+      "type": "vocabulary",
+      "audioId": "yor-l043-v001",
+      "text": "Ajebo",
+      "legacyPath": "yoruba/vocabulary/ajebo.mp3"
+    },
+    {
+      "level": 43,
+      "type": "vocabulary",
+      "audioId": "yor-l043-v002",
+      "text": "Omo",
+      "legacyPath": "yoruba/vocabulary/omo.mp3"
+    },
+    {
+      "level": 43,
+      "type": "vocabulary",
+      "audioId": "yor-l043-v003",
+      "text": "Gbese",
+      "legacyPath": "yoruba/vocabulary/gbese.mp3"
+    },
+    {
+      "level": 43,
+      "type": "vocabulary",
+      "audioId": "yor-l043-v004",
+      "text": "Jaiye",
+      "legacyPath": "yoruba/vocabulary/jaiye.mp3"
+    },
+    {
+      "level": 43,
+      "type": "vocabulary",
+      "audioId": "yor-l043-v005",
+      "text": "Wahala",
+      "legacyPath": "yoruba/vocabulary/wahala.mp3"
+    },
+    {
+      "level": 43,
+      "type": "vocabulary",
+      "audioId": "yor-l043-v006",
+      "text": "Yawa",
+      "legacyPath": "yoruba/vocabulary/yawa.mp3"
+    },
+    {
+      "level": 43,
+      "type": "vocabulary",
+      "audioId": "yor-l043-v007",
+      "text": "Shepeteri",
+      "legacyPath": "yoruba/vocabulary/shepeteri.mp3"
+    },
+    {
+      "level": 43,
+      "type": "vocabulary",
+      "audioId": "yor-l043-v008",
+      "text": "Kpai",
+      "legacyPath": "yoruba/vocabulary/kpai.mp3"
+    },
+    {
+      "level": 43,
+      "type": "vocabulary",
+      "audioId": "yor-l043-v009",
+      "text": "Jand",
+      "legacyPath": "yoruba/vocabulary/jand.mp3"
+    },
+    {
+      "level": 43,
+      "type": "vocabulary",
+      "audioId": "yor-l043-v010",
+      "text": "Àmọ̀tẹ́kùn",
+      "legacyPath": "yoruba/vocabulary/amotekun.mp3"
+    },
+    {
+      "level": 43,
+      "type": "dialogue",
+      "audioId": "yor-l043-d001",
+      "text": "Omo, ṣé o gbọ́ ohun tó ṣẹlẹ̀? Yawa gbá!",
+      "legacyPath": "yoruba/dialogue/omo_se_o_gbo_ohun_to_sele_yawa_gba.mp3"
+    },
+    {
+      "level": 43,
+      "type": "dialogue",
+      "audioId": "yor-l043-d002",
+      "text": "Kí ló ṣẹlẹ̀? Sọ fún mi, má jẹ́ kí n kpai pẹ̀lú ìyàlẹ́nu.",
+      "legacyPath": "yoruba/dialogue/ki_lo_sele_so_fun_mi_ma_je_ki_n_kpai_pelu_iyalenu.mp3"
+    },
+    {
+      "level": 43,
+      "type": "dialogue",
+      "audioId": "yor-l043-d003",
+      "text": "Ajebo tó ń gbé ìlú yẹn, ó gbese, ó sì shepeteri gbogbo nǹkan.",
+      "legacyPath": "yoruba/dialogue/ajebo_to_n_gbe_ilu_yen_o_gbese_o_si_shepeteri_gbogbo_nkan.mp3"
+    },
+    {
+      "level": 43,
+      "type": "dialogue",
+      "audioId": "yor-l043-d004",
+      "text": "Kò burú, ẹ jẹ́ ká jaiye, má fi wahala wọlé.",
+      "legacyPath": "yoruba/dialogue/ko_buru_e_je_ka_jaiye_ma_fi_wahala_wole.mp3"
+    },
+    {
+      "level": 43,
+      "type": "dialogue",
+      "audioId": "yor-l043-d005",
+      "text": "Ó dára, jẹ́ ká lọ jẹun, mo fẹ́ ṣe bí ajebo fúngbà díẹ̀!",
+      "legacyPath": "yoruba/dialogue/o_dara_je_ka_lo_jeun_mo_fe_se_bi_ajebo_fungba_die.mp3"
+    },
+    {
+      "level": 43,
+      "type": "dialogue",
+      "audioId": "yor-l043-d006",
+      "text": "Lọ́jọ́ kan lọ́jọ́ kan, ṣùgbọ́n kí o má ṣe gbàgbé pé ọmọ ìtàkùn ni wá.",
+      "legacyPath": "yoruba/dialogue/lojo_kan_lojo_kan_sugbon_ki_o_ma_se_gbagbe_pe_omo_itakun_ni_wa.mp3"
+    },
+    {
+      "level": 44,
+      "type": "vocabulary",
+      "audioId": "yor-l044-v001",
+      "text": "Àwàdà",
+      "legacyPath": "yoruba/vocabulary/awada.mp3"
+    },
+    {
+      "level": 44,
+      "type": "vocabulary",
+      "audioId": "yor-l044-v002",
+      "text": "Ẹ̀rín",
+      "legacyPath": "yoruba/vocabulary/erin.mp3"
+    },
+    {
+      "level": 44,
+      "type": "vocabulary",
+      "audioId": "yor-l044-v003",
+      "text": "Yọyọ́",
+      "legacyPath": "yoruba/vocabulary/yoyo.mp3"
+    },
+    {
+      "level": 44,
+      "type": "vocabulary",
+      "audioId": "yor-l044-v004",
+      "text": "Fi ara rẹ ṣẹ̀rín",
+      "legacyPath": "yoruba/vocabulary/fi_ara_re_serin.mp3"
+    },
+    {
+      "level": 44,
+      "type": "vocabulary",
+      "audioId": "yor-l044-v005",
+      "text": "Àpèjúwe",
+      "legacyPath": "yoruba/vocabulary/apejuwe.mp3"
+    },
+    {
+      "level": 44,
+      "type": "vocabulary",
+      "audioId": "yor-l044-v006",
+      "text": "Kí ló ṣẹlẹ̀?",
+      "legacyPath": "yoruba/vocabulary/ki_lo_sele.mp3"
+    },
+    {
+      "level": 44,
+      "type": "vocabulary",
+      "audioId": "yor-l044-v007",
+      "text": "Ọ̀gbọ́n",
+      "legacyPath": "yoruba/vocabulary/ogbon.mp3"
+    },
+    {
+      "level": 44,
+      "type": "vocabulary",
+      "audioId": "yor-l044-v008",
+      "text": "Kọ́",
+      "legacyPath": "yoruba/vocabulary/ko.mp3"
+    },
+    {
+      "level": 44,
+      "type": "vocabulary",
+      "audioId": "yor-l044-v009",
+      "text": "Wàhálà",
+      "legacyPath": "yoruba/vocabulary/wahala.mp3"
+    },
+    {
+      "level": 44,
+      "type": "vocabulary",
+      "audioId": "yor-l044-v010",
+      "text": "Ẹ máa rẹ́rìn-ín",
+      "legacyPath": "yoruba/vocabulary/e_maa_rerinin.mp3"
+    },
+    {
+      "level": 44,
+      "type": "dialogue",
+      "audioId": "yor-l044-d001",
+      "text": "Sọ àwàdà kan fún mi.",
+      "legacyPath": "yoruba/dialogue/so_awada_kan_fun_mi.mp3"
+    },
+    {
+      "level": 44,
+      "type": "dialogue",
+      "audioId": "yor-l044-d002",
+      "text": "Ọkùnrin kan wọ ọkọ̀, ó ní 'Ọkọ̀ yìí máa lọ síbì kan?' Awakọ̀ ní 'Bẹ́ẹ̀ ni, ẹ wọ̀.' Lẹ́yìn ìgbà díẹ̀, ọkùnrin náà ní 'Ṣé a ti débẹ̀?' Awakọ̀ ní 'Kò tíì, ṣùgbọ́n a sún mọ́!",
+      "legacyPath": "yoruba/dialogue/okunrin_kan_wo_oko_o_ni_oko_yii_maa_lo_sibi_kan_awako_ni_bee_ni_e_wo_leyin_igba_die_okunrin_naa_ni_se_a_ti_debe_awako_ni_ko_tii_sugbon_a_sun_mo.mp3"
+    },
+    {
+      "level": 44,
+      "type": "dialogue",
+      "audioId": "yor-l044-d003",
+      "text": "Kí ló ṣẹlẹ̀ lẹ́yìn náà?",
+      "legacyPath": "yoruba/dialogue/ki_lo_sele_leyin_naa.mp3"
+    },
+    {
+      "level": 44,
+      "type": "dialogue",
+      "audioId": "yor-l044-d004",
+      "text": "Awakọ̀ ní 'Kò sí tó bẹ́ẹ̀, àmọ́ ọkùnrin náà ti sùn!'",
+      "legacyPath": "yoruba/dialogue/awako_ni_ko_si_to_bee_amo_okunrin_naa_ti_sun.mp3"
+    },
+    {
+      "level": 44,
+      "type": "dialogue",
+      "audioId": "yor-l044-d005",
+      "text": "LOL! Ọ̀rọ̀ rẹ yọyọ́ gan-an.",
+      "legacyPath": "yoruba/dialogue/lol_oro_re_yoyo_ganan.mp3"
+    },
+    {
+      "level": 44,
+      "type": "dialogue",
+      "audioId": "yor-l044-d006",
+      "text": "Ẹ̀rín ní òògùn ìlera.",
+      "legacyPath": "yoruba/dialogue/erin_ni_oogun_ilera.mp3"
+    },
+    {
+      "level": 45,
+      "type": "vocabulary",
+      "audioId": "yor-l045-v001",
+      "text": "Ayẹyẹ",
+      "legacyPath": "yoruba/vocabulary/ayeye.mp3"
+    },
+    {
+      "level": 45,
+      "type": "vocabulary",
+      "audioId": "yor-l045-v002",
+      "text": "Ìgbéyẹ́wó",
+      "legacyPath": "yoruba/vocabulary/igbeyewo.mp3"
+    },
+    {
+      "level": 45,
+      "type": "vocabulary",
+      "audioId": "yor-l045-v003",
+      "text": "Ìsọmọlórúkọ",
+      "legacyPath": "yoruba/vocabulary/isomoloruko.mp3"
+    },
+    {
+      "level": 45,
+      "type": "vocabulary",
+      "audioId": "yor-l045-v004",
+      "text": "Ìjóyè",
+      "legacyPath": "yoruba/vocabulary/ijoye.mp3"
+    },
+    {
+      "level": 45,
+      "type": "vocabulary",
+      "audioId": "yor-l045-v005",
+      "text": "Mo mú lafun wá",
+      "legacyPath": "yoruba/vocabulary/mo_mu_lafun_wa.mp3"
+    },
+    {
+      "level": 45,
+      "type": "vocabulary",
+      "audioId": "yor-l045-v006",
+      "text": "Dá owó sí i",
+      "legacyPath": "yoruba/vocabulary/da_owo_si_i.mp3"
+    },
+    {
+      "level": 45,
+      "type": "vocabulary",
+      "audioId": "yor-l045-v007",
+      "text": "Màmá, jó!",
+      "legacyPath": "yoruba/vocabulary/mama_jo.mp3"
+    },
+    {
+      "level": 45,
+      "type": "vocabulary",
+      "audioId": "yor-l045-v008",
+      "text": "Àlùjó",
+      "legacyPath": "yoruba/vocabulary/alujo.mp3"
+    },
+    {
+      "level": 45,
+      "type": "vocabulary",
+      "audioId": "yor-l045-v009",
+      "text": "Ẹ̀bùn",
+      "legacyPath": "yoruba/vocabulary/ebun.mp3"
+    },
+    {
+      "level": 45,
+      "type": "vocabulary",
+      "audioId": "yor-l045-v010",
+      "text": "Ìbùkún",
+      "legacyPath": "yoruba/vocabulary/ibukun.mp3"
+    },
+    {
+      "level": 45,
+      "type": "dialogue",
+      "audioId": "yor-l045-d001",
+      "text": "Ayẹyẹ yìí dára gan-an! Ẹ jọ̀wọ́, ẹ jẹ́ kí n dá owó sí i fún ìyàwó.",
+      "legacyPath": "yoruba/dialogue/ayeye_yii_dara_ganan_e_jowo_e_je_ki_n_da_owo_si_i_fun_iyawo.mp3"
+    },
+    {
+      "level": 45,
+      "type": "dialogue",
+      "audioId": "yor-l045-d002",
+      "text": "Ẹ ṣé, ẹ wá! Ẹ wá fi ọwọ́ yín ṣe.",
+      "legacyPath": "yoruba/dialogue/e_se_e_wa_e_wa_fi_owo_yin_se.mp3"
+    },
+    {
+      "level": 45,
+      "type": "dialogue",
+      "audioId": "yor-l045-d003",
+      "text": "Màmá ìyàwó, ẹ wá jó pẹ̀lú wa!",
+      "legacyPath": "yoruba/dialogue/mama_iyawo_e_wa_jo_pelu_wa.mp3"
+    },
+    {
+      "level": 45,
+      "type": "dialogue",
+      "audioId": "yor-l045-d004",
+      "text": "Mo ń bọ̀, mo ń bọ̀! Ẹ jẹ́ kí n gba ìbùkún lẹ́ẹ̀kọ̀ọ́kan.",
+      "legacyPath": "yoruba/dialogue/mo_n_bo_mo_n_bo_e_je_ki_n_gba_ibukun_leekookan.mp3"
+    },
+    {
+      "level": 45,
+      "type": "dialogue",
+      "audioId": "yor-l045-d005",
+      "text": "Mo mú lafun wá fún yín, gbà á.",
+      "legacyPath": "yoruba/dialogue/mo_mu_lafun_wa_fun_yin_gba_a.mp3"
+    },
+    {
+      "level": 45,
+      "type": "dialogue",
+      "audioId": "yor-l045-d006",
+      "text": "Ọlọ́run á bù kún un yín. Ẹ ṣé púpọ̀.",
+      "legacyPath": "yoruba/dialogue/olorun_a_bu_kun_un_yin_e_se_pupo.mp3"
+    },
+    {
+      "level": 46,
+      "type": "vocabulary",
+      "audioId": "yor-l046-v001",
+      "text": "Ṣáájú",
+      "legacyPath": "yoruba/vocabulary/saaju.mp3"
+    },
+    {
+      "level": 46,
+      "type": "vocabulary",
+      "audioId": "yor-l046-v002",
+      "text": "Nísìnyí",
+      "legacyPath": "yoruba/vocabulary/nisinyi.mp3"
+    },
+    {
+      "level": 46,
+      "type": "vocabulary",
+      "audioId": "yor-l046-v003",
+      "text": "Àṣà",
+      "legacyPath": "yoruba/vocabulary/asa.mp3"
+    },
+    {
+      "level": 46,
+      "type": "vocabulary",
+      "audioId": "yor-l046-v004",
+      "text": "Ìṣe",
+      "legacyPath": "yoruba/vocabulary/ise.mp3"
+    },
+    {
+      "level": 46,
+      "type": "vocabulary",
+      "audioId": "yor-l046-v005",
+      "text": "Àtijọ́",
+      "legacyPath": "yoruba/vocabulary/atijo.mp3"
+    },
+    {
+      "level": 46,
+      "type": "vocabulary",
+      "audioId": "yor-l046-v006",
+      "text": "Òde-òní",
+      "legacyPath": "yoruba/vocabulary/odeoni.mp3"
+    },
+    {
+      "level": 46,
+      "type": "vocabulary",
+      "audioId": "yor-l046-v007",
+      "text": "Yí pa",
+      "legacyPath": "yoruba/vocabulary/yi_pa.mp3"
+    },
+    {
+      "level": 46,
+      "type": "vocabulary",
+      "audioId": "yor-l046-v008",
+      "text": "Bàbá ńlá",
+      "legacyPath": "yoruba/vocabulary/baba_nla.mp3"
+    },
+    {
+      "level": 46,
+      "type": "vocabulary",
+      "audioId": "yor-l046-v009",
+      "text": "Ẹ̀kọ́ ìbílẹ̀",
+      "legacyPath": "yoruba/vocabulary/eko_ibile.mp3"
+    },
+    {
+      "level": 46,
+      "type": "vocabulary",
+      "audioId": "yor-l046-v010",
+      "text": "Ìgbàgbọ́",
+      "legacyPath": "yoruba/vocabulary/igbagbo.mp3"
+    },
+    {
+      "level": 46,
+      "type": "dialogue",
+      "audioId": "yor-l046-d001",
+      "text": "Ṣáájú, àwọn ọmọ máa ń tẹríba fún àgbà.",
+      "legacyPath": "yoruba/dialogue/saaju_awon_omo_maa_n_teriba_fun_agba.mp3"
+    },
+    {
+      "level": 46,
+      "type": "dialogue",
+      "audioId": "yor-l046-d002",
+      "text": "Nísìnyí, wọ́n ṣì ń ṣe bẹ́ẹ̀ ní díẹ̀, ṣùgbọ́n kò pọ̀ mọ́.",
+      "legacyPath": "yoruba/dialogue/nisinyi_won_si_n_se_bee_ni_die_sugbon_ko_po_mo.mp3"
+    },
+    {
+      "level": 46,
+      "type": "dialogue",
+      "audioId": "yor-l046-d003",
+      "text": "Àtijọ́, a kì í jẹun láì fi ọwọ́ wẹ̀. Nísìnyí, wọ́n ti gbàgbé.",
+      "legacyPath": "yoruba/dialogue/atijo_a_ki_i_jeun_lai_fi_owo_we_nisinyi_won_ti_gbagbe.mp3"
+    },
+    {
+      "level": 46,
+      "type": "dialogue",
+      "audioId": "yor-l046-d004",
+      "text": "Òótọ́ ni, ṣùgbọ́n ẹ̀kọ́ ìbílẹ̀ ṣì wà lọ́wọ́.",
+      "legacyPath": "yoruba/dialogue/ooto_ni_sugbon_eko_ibile_si_wa_lowo.mp3"
+    },
+    {
+      "level": 46,
+      "type": "dialogue",
+      "audioId": "yor-l046-d005",
+      "text": "Bẹ́ẹ̀ ni, a gbọ́dọ̀ máa tọ́jú àṣà wa.",
+      "legacyPath": "yoruba/dialogue/bee_ni_a_gbodo_maa_toju_asa_wa.mp3"
+    },
+    {
+      "level": 46,
+      "type": "dialogue",
+      "audioId": "yor-l046-d006",
+      "text": "A ó gbìyànjú, ẹ̀gbọ́n.",
+      "legacyPath": "yoruba/dialogue/a_o_gbiyanju_egbon.mp3"
+    },
+    {
+      "level": 47,
+      "type": "vocabulary",
+      "audioId": "yor-l047-v001",
+      "text": "Hello?",
+      "legacyPath": "yoruba/vocabulary/hello.mp3"
+    },
+    {
+      "level": 47,
+      "type": "vocabulary",
+      "audioId": "yor-l047-v002",
+      "text": "Ṣé o gbọ́ mi?",
+      "legacyPath": "yoruba/vocabulary/se_o_gbo_mi.mp3"
+    },
+    {
+      "level": 47,
+      "type": "vocabulary",
+      "audioId": "yor-l047-v003",
+      "text": "Kọ́ kọ́lì, kí o sì tún pè mí",
+      "legacyPath": "yoruba/vocabulary/ko_koli_ki_o_si_tun_pe_mi.mp3"
+    },
+    {
+      "level": 47,
+      "type": "vocabulary",
+      "audioId": "yor-l047-v004",
+      "text": "Mo wà lórí ẹ̀rọ",
+      "legacyPath": "yoruba/vocabulary/mo_wa_lori_ero.mp3"
+    },
+    {
+      "level": 47,
+      "type": "vocabulary",
+      "audioId": "yor-l047-v005",
+      "text": "Nẹ́tíwọọkì",
+      "legacyPath": "yoruba/vocabulary/netiwooki.mp3"
+    },
+    {
+      "level": 47,
+      "type": "vocabulary",
+      "audioId": "yor-l047-v006",
+      "text": "Ó kú",
+      "legacyPath": "yoruba/vocabulary/o_ku.mp3"
+    },
+    {
+      "level": 47,
+      "type": "vocabulary",
+      "audioId": "yor-l047-v007",
+      "text": "Túndún pè mí",
+      "legacyPath": "yoruba/vocabulary/tundun_pe_mi.mp3"
+    },
+    {
+      "level": 47,
+      "type": "vocabulary",
+      "audioId": "yor-l047-v008",
+      "text": "Kí ni nọ́ḿbà rẹ?",
+      "legacyPath": "yoruba/vocabulary/ki_ni_nomba_re.mp3"
+    },
+    {
+      "level": 47,
+      "type": "vocabulary",
+      "audioId": "yor-l047-v009",
+      "text": "Mo máa fi ọ́ sílẹ̀",
+      "legacyPath": "yoruba/vocabulary/mo_maa_fi_o_sile.mp3"
+    },
+    {
+      "level": 47,
+      "type": "vocabulary",
+      "audioId": "yor-l047-v010",
+      "text": "Ṣé o lè fífi sọ́ǹ",
+      "legacyPath": "yoruba/vocabulary/se_o_le_fifi_son.mp3"
+    },
+    {
+      "level": 47,
+      "type": "dialogue",
+      "audioId": "yor-l047-d001",
+      "text": "Hello? Adé ló ń pè.",
+      "legacyPath": "yoruba/dialogue/hello_ade_lo_n_pe.mp3"
+    },
+    {
+      "level": 47,
+      "type": "dialogue",
+      "audioId": "yor-l047-d002",
+      "text": "Bísí ni. Báwo ni? Ṣé o gbọ́ mi?",
+      "legacyPath": "yoruba/dialogue/bisi_ni_bawo_ni_se_o_gbo_mi.mp3"
+    },
+    {
+      "level": 47,
+      "type": "dialogue",
+      "audioId": "yor-l047-d003",
+      "text": "Kò yé mi, nẹ́tíwọọkì kò dára. Jọ̀wọ́, túndún pè mí.",
+      "legacyPath": "yoruba/dialogue/ko_ye_mi_netiwooki_ko_dara_jowo_tundun_pe_mi.mp3"
+    },
+    {
+      "level": 47,
+      "type": "dialogue",
+      "audioId": "yor-l047-d004",
+      "text": "Ó dára, màá kọ́ kọ́lì, kí n sì tún pè ọ́.",
+      "legacyPath": "yoruba/dialogue/o_dara_maa_ko_koli_ki_n_si_tun_pe_o.mp3"
+    },
+    {
+      "level": 47,
+      "type": "dialogue",
+      "audioId": "yor-l047-d005",
+      "text": "Ẹ ṣé. Ó dàbọ̀ fún ìṣẹ́jú kan.",
+      "legacyPath": "yoruba/dialogue/e_se_o_dabo_fun_iseju_kan.mp3"
+    },
+    {
+      "level": 47,
+      "type": "dialogue",
+      "audioId": "yor-l047-d006",
+      "text": "Ó dàbọ̀.",
+      "legacyPath": "yoruba/dialogue/o_dabo.mp3"
+    },
+    {
+      "level": 48,
+      "type": "vocabulary",
+      "audioId": "yor-l048-v001",
+      "text": "Ní tèmi",
+      "legacyPath": "yoruba/vocabulary/ni_temi.mp3"
+    },
+    {
+      "level": 48,
+      "type": "vocabulary",
+      "audioId": "yor-l048-v002",
+      "text": "Mo rò pé",
+      "legacyPath": "yoruba/vocabulary/mo_ro_pe.mp3"
+    },
+    {
+      "level": 48,
+      "type": "vocabulary",
+      "audioId": "yor-l048-v003",
+      "text": "Ó ṣeé ṣe kí",
+      "legacyPath": "yoruba/vocabulary/o_see_se_ki.mp3"
+    },
+    {
+      "level": 48,
+      "type": "vocabulary",
+      "audioId": "yor-l048-v004",
+      "text": "Mo gbà pé",
+      "legacyPath": "yoruba/vocabulary/mo_gba_pe.mp3"
+    },
+    {
+      "level": 48,
+      "type": "vocabulary",
+      "audioId": "yor-l048-v005",
+      "text": "Mo yàtọ̀",
+      "legacyPath": "yoruba/vocabulary/mo_yato.mp3"
+    },
+    {
+      "level": 48,
+      "type": "vocabulary",
+      "audioId": "yor-l048-v006",
+      "text": "Pẹ̀lú ọ̀wọ̀, mo rò pé",
+      "legacyPath": "yoruba/vocabulary/pelu_owo_mo_ro_pe.mp3"
+    },
+    {
+      "level": 48,
+      "type": "vocabulary",
+      "audioId": "yor-l048-v007",
+      "text": "Ǹjẹ́ o rí i bí?",
+      "legacyPath": "yoruba/vocabulary/je_o_ri_i_bi.mp3"
+    },
+    {
+      "level": 48,
+      "type": "vocabulary",
+      "audioId": "yor-l048-v008",
+      "text": "Kò yẹ kí á gbàgbé pé",
+      "legacyPath": "yoruba/vocabulary/ko_ye_ki_a_gbagbe_pe.mp3"
+    },
+    {
+      "level": 48,
+      "type": "vocabulary",
+      "audioId": "yor-l048-v009",
+      "text": "Lójú mi",
+      "legacyPath": "yoruba/vocabulary/loju_mi.mp3"
+    },
+    {
+      "level": 48,
+      "type": "vocabulary",
+      "audioId": "yor-l048-v010",
+      "text": "Bó ṣe wù",
+      "legacyPath": "yoruba/vocabulary/bo_se_wu.mp3"
+    },
+    {
+      "level": 48,
+      "type": "dialogue",
+      "audioId": "yor-l048-d001",
+      "text": "Mo rò pé ó yẹ ká lo owó yìí fún iṣẹ́ tuntun.",
+      "legacyPath": "yoruba/dialogue/mo_ro_pe_o_ye_ka_lo_owo_yii_fun_ise_tuntun.mp3"
+    },
+    {
+      "level": 48,
+      "type": "dialogue",
+      "audioId": "yor-l048-d002",
+      "text": "Ní tèmi, ó dára ká kọ́kọ́ san gbèsè.",
+      "legacyPath": "yoruba/dialogue/ni_temi_o_dara_ka_koko_san_gbese.mp3"
+    },
+    {
+      "level": 48,
+      "type": "dialogue",
+      "audioId": "yor-l048-d003",
+      "text": "Mo gbọ́ ohun tó o ń sọ, ṣùgbọ́n pẹ̀lú ọ̀wọ̀, mo rò pé ìdókòwó yìí máa ràn wá lọ́wọ́.",
+      "legacyPath": "yoruba/dialogue/mo_gbo_ohun_to_o_n_so_sugbon_pelu_owo_mo_ro_pe_idokowo_yii_maa_ran_wa_lowo.mp3"
+    },
+    {
+      "level": 48,
+      "type": "dialogue",
+      "audioId": "yor-l048-d004",
+      "text": "Ó ṣeé ṣe kí o jẹ́ òótọ́. Ká wá ọ̀nà àárín?",
+      "legacyPath": "yoruba/dialogue/o_see_se_ki_o_je_ooto_ka_wa_ona_aarin.mp3"
+    },
+    {
+      "level": 48,
+      "type": "dialogue",
+      "audioId": "yor-l048-d005",
+      "text": "Mo gbà pẹ̀lú ọ́. Ká fi ìdajì ṣe iṣẹ́, ká fi ìdajì san gbèsè.",
+      "legacyPath": "yoruba/dialogue/mo_gba_pelu_o_ka_fi_idaji_se_ise_ka_fi_idaji_san_gbese.mp3"
+    },
+    {
+      "level": 48,
+      "type": "dialogue",
+      "audioId": "yor-l048-d006",
+      "text": "Ó dára. Bó ṣe wù, ká ṣe bẹ́ẹ̀.",
+      "legacyPath": "yoruba/dialogue/o_dara_bo_se_wu_ka_se_bee.mp3"
+    },
+    {
+      "level": 49,
+      "type": "vocabulary",
+      "audioId": "yor-l049-v001",
+      "text": "Jẹ́ kí n sọ ìtàn kan fún yín",
+      "legacyPath": "yoruba/vocabulary/je_ki_n_so_itan_kan_fun_yin.mp3"
+    },
+    {
+      "level": 49,
+      "type": "vocabulary",
+      "audioId": "yor-l049-v002",
+      "text": "Ní ọjọ́ kan",
+      "legacyPath": "yoruba/vocabulary/ni_ojo_kan.mp3"
+    },
+    {
+      "level": 49,
+      "type": "vocabulary",
+      "audioId": "yor-l049-v003",
+      "text": "Lóòótọ́ lọ́nà",
+      "legacyPath": "yoruba/vocabulary/loooto_lona.mp3"
+    },
+    {
+      "level": 49,
+      "type": "vocabulary",
+      "audioId": "yor-l049-v004",
+      "text": "Ìṣòro",
+      "legacyPath": "yoruba/vocabulary/isoro.mp3"
+    },
+    {
+      "level": 49,
+      "type": "vocabulary",
+      "audioId": "yor-l049-v005",
+      "text": "Ìparí",
+      "legacyPath": "yoruba/vocabulary/ipari.mp3"
+    },
+    {
+      "level": 49,
+      "type": "vocabulary",
+      "audioId": "yor-l049-v006",
+      "text": "Lẹ́yìn náà",
+      "legacyPath": "yoruba/vocabulary/leyin_naa.mp3"
+    },
+    {
+      "level": 49,
+      "type": "vocabulary",
+      "audioId": "yor-l049-v007",
+      "text": "Nígbà tí",
+      "legacyPath": "yoruba/vocabulary/nigba_ti.mp3"
+    },
+    {
+      "level": 49,
+      "type": "vocabulary",
+      "audioId": "yor-l049-v008",
+      "text": "Ó ṣẹlẹ̀ pé",
+      "legacyPath": "yoruba/vocabulary/o_sele_pe.mp3"
+    },
+    {
+      "level": 49,
+      "type": "vocabulary",
+      "audioId": "yor-l049-v009",
+      "text": "Nítorí náà",
+      "legacyPath": "yoruba/vocabulary/nitori_naa.mp3"
+    },
+    {
+      "level": 49,
+      "type": "vocabulary",
+      "audioId": "yor-l049-v010",
+      "text": "Ìtàn náà kún fún ẹ̀kọ́",
+      "legacyPath": "yoruba/vocabulary/itan_naa_kun_fun_eko.mp3"
+    },
+    {
+      "level": 49,
+      "type": "dialogue",
+      "audioId": "yor-l049-d001",
+      "text": "Ẹ jọ́kòó, ẹ jẹ́ kí n sọ ìtàn kan fún yín.",
+      "legacyPath": "yoruba/dialogue/e_jokoo_e_je_ki_n_so_itan_kan_fun_yin.mp3"
+    },
+    {
+      "level": 49,
+      "type": "dialogue",
+      "audioId": "yor-l049-d002",
+      "text": "Bẹ́ẹ̀ ni, bàbá! Sọ ọ́ fún wa.",
+      "legacyPath": "yoruba/dialogue/bee_ni_baba_so_o_fun_wa.mp3"
+    },
+    {
+      "level": 49,
+      "type": "dialogue",
+      "audioId": "yor-l049-d003",
+      "text": "Ní ọjọ́ kan, ọkùnrin kan ń lọ sí ọjà. Lójú ọ̀nà, ó pàdé ajá kan tí ń sọ̀rọ̀!",
+      "legacyPath": "yoruba/dialogue/ni_ojo_kan_okunrin_kan_n_lo_si_oja_loju_ona_o_pade_aja_kan_ti_n_soro.mp3"
+    },
+    {
+      "level": 49,
+      "type": "dialogue",
+      "audioId": "yor-l049-d004",
+      "text": "Ajá ń sọ̀rọ̀? Kí ló ṣẹlẹ̀ lẹ́yìn náà?",
+      "legacyPath": "yoruba/dialogue/aja_n_soro_ki_lo_sele_leyin_naa.mp3"
+    },
+    {
+      "level": 49,
+      "type": "dialogue",
+      "audioId": "yor-l049-d005",
+      "text": "Ajá náà ní kí ọkùnrin náà tọ̀ ọ́ lọ. Nígbà tí wọ́n débẹ̀, wọ́n rí àpótí owó!",
+      "legacyPath": "yoruba/dialogue/aja_naa_ni_ki_okunrin_naa_to_o_lo_nigba_ti_won_debe_won_ri_apoti_owo.mp3"
+    },
+    {
+      "level": 49,
+      "type": "dialogue",
+      "audioId": "yor-l049-d006",
+      "text": "Wàhálà! Kí ni wọ́n ṣe pẹ̀lú rẹ̀?",
+      "legacyPath": "yoruba/dialogue/wahala_ki_ni_won_se_pelu_re.mp3"
+    },
+    {
+      "level": 49,
+      "type": "dialogue",
+      "audioId": "yor-l049-d007",
+      "text": "Wọ́n pín in. Ìtàn náà kọ́ wa pé ká máa ṣeun sí àwọn ẹlòmíì, torí a kì í mọ ohun tí ọ̀la ń fún wa.",
+      "legacyPath": "yoruba/dialogue/won_pin_in_itan_naa_ko_wa_pe_ka_maa_seun_si_awon_elomii_tori_a_ki_i_mo_ohun_ti_ola_n_fun_wa.mp3"
+    }
+  ]
+}
