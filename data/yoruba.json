@@ -7921,2471 +7921,2481 @@
       ]
     },
     {
-      "level": 21,
-      "topic": "Health",
-      "subTopic": "Asking About Health",
-      "title": "Level 21: Health",
-      "description": "Asking after someone’s health: 'How is your body?' 'I am tired,' 'I am coughing.' Empathy: 'Sorry for the pain.'",
+      "level": 31,
+      "topic": "Travel and Transport",
+      "subTopic": "Getting Around",
+      "title": "Level 31: Travel and Transport",
+      "description": "Talk about journeys, transport, routes and arriving at destinations.",
       "learningObjectives": [
-        "Ask about someone's health and well‑being",
-        "Describe common health issues",
-        "Express sympathy for pain or illness"
+        "Name common forms of transport",
+        "Ask and answer simple travel questions",
+        "Describe where a journey begins and ends"
       ],
       "vocabulary": [
         {
-          "word": "Báwo ni ara rẹ?",
-          "translation": "How is your body? / How are you feeling?",
-          "pronunciation": "bah-woh nee ah-rah reh",
-          "example": "Báwo ni ara rẹ? – Ara mi ò yá.",
-          "culturalNote": "A common way to ask about someone's health, especially if they've been unwell.",
-          "audioId": "yor-l021-v001"
+          "word": "ọkọ̀",
+          "translation": "vehicle",
+          "pronunciation": "oh-kaw",
+          "example": "Ọkọ̀ náà dé.",
+          "exampleTranslation": "The vehicle has arrived.",
+          "culturalNote": "Useful in everyday conversations about travel and transport.",
+          "audioId": "yor-l031-v001"
         },
         {
-          "word": "Ó rẹ̀ mí",
-          "translation": "I am tired",
-          "pronunciation": "oh reh mee",
-          "example": "Lẹ́yìn iṣẹ́ lónìí, ó rẹ̀ mí.",
-          "culturalNote": "Expressing fatigue after work.",
-          "audioId": "yor-l021-v002"
+          "word": "ọkọ̀ ayọ́kẹ́lẹ́",
+          "translation": "car",
+          "pronunciation": "oh-kaw ah-yaw-keh-leh",
+          "example": "Ọkọ̀ ayọ́kẹ́lẹ́ mi wà níta.",
+          "exampleTranslation": "My car is outside.",
+          "culturalNote": "Useful in everyday conversations about travel and transport.",
+          "audioId": "yor-l031-v002"
         },
         {
-          "word": "Mo ń wú kọ́ọ́",
-          "translation": "I am coughing",
-          "pronunciation": "moh n woo koh-oh",
-          "example": "Mo ń wú kọ́ọ́ nítorí efúùfú.",
-          "culturalNote": "Coughing is common during Harmattan.",
-          "audioId": "yor-l021-v003"
+          "word": "ọkọ̀ akérò",
+          "translation": "passenger vehicle",
+          "pronunciation": "oh-kaw ah-keh-raw",
+          "example": "Ọkọ̀ akérò náà kún.",
+          "exampleTranslation": "The passenger vehicle is full.",
+          "culturalNote": "Useful in everyday conversations about travel and transport.",
+          "audioId": "yor-l031-v003"
         },
         {
-          "word": "Ó ń dùn mí",
-          "translation": "It hurts me / I am in pain",
-          "pronunciation": "oh n doon mee",
-          "example": "Orí mi ń dùn mí.",
-          "culturalNote": "General expression for pain.",
-          "audioId": "yor-l021-v004"
+          "word": "báálù?",
+          "translation": "",
+          "pronunciation": "",
+          "example": "",
+          "exampleTranslation": "",
+          "culturalNote": "Useful in everyday conversations about travel and transport.",
+          "audioId": "yor-l031-v004"
         },
         {
-          "word": "Mo ní ibà",
-          "translation": "I have malaria/fever",
-          "pronunciation": "moh nee ee-bah",
-          "example": "Mo ní ibà, mo ń wárìwì.",
-          "culturalNote": "Malaria is very common; 'ibà' is fever/malaria.",
-          "audioId": "yor-l021-v005"
+          "word": "awakọ̀",
+          "translation": "driver",
+          "pronunciation": "ah-wah-kaw",
+          "example": "Awakọ̀ náà dúró síbí.",
+          "exampleTranslation": "The driver stopped here.",
+          "culturalNote": "Useful in everyday conversations about travel and transport.",
+          "audioId": "yor-l031-v005"
         },
         {
-          "word": "Ẹ kú ìrora",
-          "translation": "Sorry for the pain (sympathy)",
-          "pronunciation": "eh koo ee-roh-rah",
-          "example": "Ẹ kú ìrora, ẹ máa yára gbàdúrà.",
-          "culturalNote": "Said to someone suffering from pain or illness.",
-          "audioId": "yor-l021-v006"
+          "word": "arìnrìn-àjò",
+          "translation": "traveller",
+          "pronunciation": "ah-reen-reen ah-jaw",
+          "example": "Arìnrìn-àjò náà ń lọ sí Èkó.",
+          "exampleTranslation": "The traveller is going to Lagos.",
+          "culturalNote": "Useful in everyday conversations about travel and transport.",
+          "audioId": "yor-l031-v006"
         },
         {
-          "word": "Ó dára báyìí",
-          "translation": "I'm okay / I'm fine",
-          "pronunciation": "oh dah-rah bah-yee",
-          "example": "Mo dúpẹ́, ó dára báyìí.",
-          "culturalNote": "A common response when asked about health.",
-          "audioId": "yor-l021-v007"
+          "word": "ibùdó",
+          "translation": "station / stop",
+          "pronunciation": "ee-boo-daw",
+          "example": "A ó pàdé ní ibùdó.",
+          "exampleTranslation": "We will meet at the stop.",
+          "culturalNote": "Useful in everyday conversations about travel and transport.",
+          "audioId": "yor-l031-v007"
         },
         {
-          "word": "Ara kò yá",
-          "translation": "Body is not well / Unwell",
-          "pronunciation": "ah-rah koh yah",
-          "example": "Ara kò yá, ì bá sinmi.",
-          "culturalNote": "Often used to explain absence or low energy.",
-          "audioId": "yor-l021-v008"
+          "word": "ọ̀nà",
+          "translation": "road / way",
+          "pronunciation": "aw-nah",
+          "example": "Ọ̀nà yìí gùn.",
+          "exampleTranslation": "This road is long.",
+          "culturalNote": "Useful in everyday conversations about travel and transport.",
+          "audioId": "yor-l031-v008"
         },
         {
-          "word": "Ó ń gbóná",
-          "translation": "He/She has a fever (lit. it is hot)",
-          "pronunciation": "oh n gboh-nah",
-          "example": "Ọmọ náà ń gbóná, ó ní ibà.",
-          "culturalNote": "Describing a feverish person.",
-          "audioId": "yor-l021-v009"
+          "word": "ìrìnàjò",
+          "translation": "journey",
+          "pronunciation": "ee-reen-ah-jaw",
+          "example": "Ìrìnàjò náà dára.",
+          "exampleTranslation": "The journey is good.",
+          "culturalNote": "Useful in everyday conversations about travel and transport.",
+          "audioId": "yor-l031-v009"
         },
         {
-          "word": "Mú oògùn",
-          "translation": "Take medicine",
-          "pronunciation": "moo oh-oh-goon",
-          "example": "Mú oògùn yìí, ì á sàn.",
-          "culturalNote": "Often accompanied by prayers.",
-          "audioId": "yor-l021-v010"
+          "word": "dé",
+          "translation": "to arrive",
+          "pronunciation": "deh",
+          "example": "A dé ní àkókò.",
+          "exampleTranslation": "We arrived on time.",
+          "culturalNote": "Useful in everyday conversations about travel and transport.",
+          "audioId": "yor-l031-v010"
         }
       ],
       "grammarPoints": [
         {
-          "concept": "Expressing States with 'ní' and 'ń'",
-          "explanation": "'Mo ní' means 'I have' (illness, thing). 'Mo ń' + verb indicates ongoing action.",
+          "concept": "Using 'sí' for movement toward a place",
+          "explanation": "Use 'lọ sí' for going to a place and 'dé' for arriving. The destination follows 'sí'.",
           "examples": [
-            "Mo ní ibà – I have malaria.",
-            "Mo ń wú kọ́ọ́ – I am coughing."
+            "Mo ń lọ sí Ìbàdàn. — I am going to Ibadan.",
+            "A dé sílé ní alẹ́. — We arrived home in the evening."
           ],
-          "pattern": "Subject + ní + noun / Subject + ń + verb"
+          "pattern": "lọ + sí + destination"
         },
         {
-          "concept": "Empathy Expressions with 'kú'",
-          "explanation": "Use 'ẹ kú' + condition to express sympathy or acknowledge a state.",
+          "concept": "Talking about transport and journeys",
+          "explanation": "Use 'ń lọ' to describe movement in progress; add the destination or means of transport to give more detail.",
           "examples": [
-            "Ẹ kú ìrora – Sorry for your pain.",
-            "Ẹ kú iṣẹ́ – Well done (acknowledging work)."
+            "Ó ń lọ sí ọjà. — He or she is going to the market.",
+            "Wọ́n wọ ọkọ̀ akérò. — They boarded the passenger vehicle."
           ],
-          "pattern": "Ẹ kú + [condition]"
+          "pattern": "subject + ń + verb phrase"
         }
       ],
       "dialogue": [
         {
-          "speaker": "Kúnlé",
-          "text": "Báwo ni ara rẹ? Mo gbọ́ pé o ń ṣàìsàn.",
-          "translation": "How is your body? I heard you are ill.",
-          "audioContext": "Friend asking about health",
-          "audioId": "yor-l021-d001"
+          "speaker": "Arákùnrin",
+          "text": "Ẹ káàsán. Ṣé ọkọ̀ akérò sí Ìbàdàn ti lọ?",
+          "translation": "Good afternoon. Has the passenger vehicle to Ibadan left?",
+          "audioContext": "Asking about a journey",
+          "audioId": "yor-l031-d001"
         },
         {
-          "speaker": "Fúnmi",
-          "text": "Kò yá rárá. Mo ní ibà, ó sì ń dùn mí.",
-          "translation": "Not well at all. I have malaria and it hurts.",
-          "audioContext": "Describing illness",
-          "audioId": "yor-l021-d002"
+          "speaker": "Olùtajà",
+          "text": "Bẹ́ẹ̀ ni, ṣùgbọ́n òmíràn yóò dé láìpẹ́.",
+          "translation": "Yes, but another one will arrive soon.",
+          "audioContext": "Explaining departure",
+          "audioId": "yor-l031-d002"
         },
         {
-          "speaker": "Kúnlé",
-          "text": "Ẹ kú ìrora. Ṣé o ti lọ sí ilé ìwòsàn?",
-          "translation": "Sorry for your pain. Have you gone to the hospital?",
-          "audioContext": "Offering sympathy and advice",
-          "audioId": "yor-l021-d003"
+          "speaker": "Arákùnrin",
+          "text": "Níbo ni ibùdó rẹ̀ wà?",
+          "translation": "Where is its stop?",
+          "audioContext": "Asking for location",
+          "audioId": "yor-l031-d003"
         },
         {
-          "speaker": "Fúnmi",
-          "text": "Bẹ́ẹ̀ ni, mo gba oògùn. Mo ní láti sinmi.",
-          "translation": "Yes, I got medicine. I need to rest.",
-          "audioContext": "Explaining treatment",
-          "audioId": "yor-l021-d004"
+          "speaker": "Olùtajà",
+          "text": "Ó wà lẹ́gbẹ̀ẹ́ ọjà.",
+          "translation": "It is beside the market.",
+          "audioContext": "Giving directions",
+          "audioId": "yor-l031-d004"
         },
         {
-          "speaker": "Kúnlé",
-          "text": "Sinmi dáadáa, kí o yára sàn.",
-          "translation": "Rest well, so you recover quickly.",
-          "audioContext": "Well wishes",
-          "audioId": "yor-l021-d005"
+          "speaker": "Arákùnrin",
+          "text": "Ẹ ṣé. Màá dúró de e níbẹ̀.",
+          "translation": "Thank you. I will wait for it there.",
+          "audioContext": "Confirming plan",
+          "audioId": "yor-l031-d005"
         }
       ],
       "culturalNotes": [
         {
-          "title": "Health and Community",
-          "content": "In Yoruba culture, illness is a community concern. People will visit, call, or send messages to check on the sick. It's important to acknowledge their concern with gratitude."
-        },
-        {
-          "title": "Traditional vs. Modern Medicine",
-          "content": "Many Yoruba people use both traditional herbs (àgbo) and modern medicine. It's common to hear 'oògùn àbáláyé' (traditional medicine) alongside hospital prescriptions."
+          "title": "Travel etiquette",
+          "content": "At a motor park, it is useful to confirm the destination, fare and departure point before boarding. Terms for vehicles can vary by region."
         }
       ],
       "practiceExercises": [
         {
           "type": "multipleChoice",
-          "question": "How do you ask 'How is your body?' in Yoruba?",
+          "question": "What does 'ọkọ̀' mean?",
           "options": [
-            "Báwo ni orí rẹ?",
-            "Báwo ni ara rẹ?",
-            "Báwo ni ilé rẹ?",
-            "Báwo ni iṣẹ́ rẹ?"
-          ],
-          "correctAnswer": 1,
-          "explanation": "'Báwo ni ara rẹ?' directly asks about physical well‑being."
-        },
-        {
-          "type": "multipleChoice",
-          "question": "What does 'Mo ní ibà' mean?",
-          "options": [
-            "I have a headache",
-            "I have malaria",
-            "I am tired",
-            "I am coughing"
-          ],
-          "correctAnswer": 1,
-          "explanation": "'Ibà' means malaria/fever."
-        },
-        {
-          "type": "multipleChoice",
-          "question": "How do you say 'I am tired'?",
-          "options": [
-            "Ó rẹ̀ mí",
-            "Mo ń wú kọ́ọ́",
-            "Ó ń dùn mí",
-            "Mo ní ibà"
+            "vehicle",
+            "car",
+            "passenger vehicle",
+            ""
           ],
           "correctAnswer": 0,
-          "explanation": "'Ó rẹ̀ mí' expresses tiredness."
+          "explanation": "'ọkọ̀' means vehicle."
         },
         {
           "type": "multipleChoice",
-          "question": "Which phrase expresses sympathy for someone in pain?",
+          "question": "Which word means 'driver'?",
           "options": [
-            "Ẹ kú iṣẹ́",
-            "Ẹ kú ìrora",
-            "Ẹ káàárọ̀",
-            "Ẹ kú ojúmọ́"
+            "ọkọ̀ ayọ́kẹ́lẹ́",
+            "awakọ̀",
+            "ibùdó",
+            "ìrìnàjò"
           ],
           "correctAnswer": 1,
-          "explanation": "'Ẹ kú ìrora' is specifically for pain."
+          "explanation": "'awakọ̀' means driver."
         },
         {
           "type": "multipleChoice",
-          "question": "If someone says 'Ara mi ò yá', what do they mean?",
+          "question": "What does 'Ẹ káàsán. Ṣé ọkọ̀ akérò sí Ìbàdàn ti lọ?' mean?",
           "options": [
-            "I am fine",
-            "I am not well",
-            "I am happy",
-            "I am tired"
+            "Good afternoon. Has the passenger vehicle to Ibadan left?",
+            "Yes, but another one will arrive soon.",
+            "Where is its stop?",
+            "It is beside the market."
+          ],
+          "correctAnswer": 0,
+          "explanation": "This is the opening line of the dialogue."
+        },
+        {
+          "type": "multipleChoice",
+          "question": "Which expression is used in this lesson's grammar pattern: Using 'sí' for movement toward a place?",
+          "options": [
+            "lọ + sí + destination",
+            "subject + ń + verb phrase",
+            "noun + noun",
+            "verb + subject"
+          ],
+          "correctAnswer": 0,
+          "explanation": "Use 'lọ sí' for going to a place and 'dé' for arriving. The destination follows 'sí'."
+        },
+        {
+          "type": "multipleChoice",
+          "question": "Choose the correct meaning of 'dé'.",
+          "options": [
+            "journey",
+            "to arrive",
+            "road / way",
+            "station / stop"
           ],
           "correctAnswer": 1,
-          "explanation": "'Ara mi ò yá' means 'my body is not well'."
+          "explanation": "'dé' means to arrive."
         }
       ],
       "segmentCustomizations": {
         "parent": {
           "tips": [
-            "When your child is ill, use 'Báwo ni ara rẹ?' to check on them and teach these phrases."
+            "Practise the travel and transport words together in everyday situations."
           ]
         },
         "young": {
           "tips": [
-            "If a friend is sick, send a message with 'Ẹ kú ìrora' – it shows you care."
+            "Use the travel and transport expressions in a short conversation."
           ]
         },
         "pro": {
           "tips": [
-            "In a professional setting, if a colleague is unwell, a polite 'Báwo ni ara rẹ?' is appropriate."
+            "Practise using this vocabulary in clear, polite conversations."
           ]
         },
         "marriage": {
           "tips": [
-            "When your spouse is ill, these phrases help you express concern and care."
+            "Practise these expressions together during everyday activities."
           ]
         },
         "nigeria": {
           "tips": [
-            "Knowing health phrases is vital when seeking medical help in Nigeria."
+            "Listen for regional variations when speaking with Yoruba speakers."
           ]
         }
       },
       "tips": [
-        "Combine health phrases with prayers: 'Ọlọ́run á sàn ọ́' (God heal you).",
-        "If you have a cough, you might say 'kọ́ọ́ ń mí' (cough is troubling me)."
+        "Say each new word aloud and pay attention to its tone marks.",
+        "Use the dialogue as a model, then change the details to make it your own.",
+        "Review the grammar pattern before attempting the practice questions."
       ],
       "prerequisites": [
-        "Complete Level 20: Test 2"
+        "Complete Level 30"
       ],
       "unlocks": [
-        "Access to Level 22: Questions"
+        "Access to Level 32"
       ],
       "estimatedTime": "15-20 minutes",
-      "xpReward": 25,
+      "xpReward": 30,
       "difficulty": "Intermediate",
       "tags": [
-        "health",
-        "sympathy",
-        "level-21"
+        "travel-and-transport",
+        "level-31"
       ]
     },
     {
-      "level": 22,
-      "topic": "Questions",
-      "subTopic": "Personal Questions",
-      "title": "Level 22: Questions",
-      "description": "Answering personal questions ('Are you married?' 'How many children?' 'Why are you not fat?'). Polite deflections and humour.",
+      "level": 32,
+      "topic": "School and Learning",
+      "subTopic": "In the Classroom",
+      "title": "Level 32: School and Learning",
+      "description": "Discuss school, lessons, reading, writing and asking questions.",
       "learningObjectives": [
-        "Understand and respond to common personal questions",
-        "Use polite deflections",
-        "Employ humour to avoid answering"
+        "Name people and things in a classroom",
+        "Describe basic learning activities",
+        "Ask and answer questions about a lesson"
       ],
       "vocabulary": [
         {
-          "word": "Ṣé o ti ní ìyàwó?",
-          "translation": "Are you married? (lit. Do you have a wife?)",
-          "pronunciation": "shay oh tee nee ee-yah-woh",
-          "example": "Ṣé o ti ní ìyàwó? – Rárá, ò tíì tó.",
-          "culturalNote": "Direct question; it's common for elders to ask.",
-          "audioId": "yor-l022-v001"
+          "word": "ilé-ẹ̀kọ́",
+          "translation": "school",
+          "pronunciation": "ee-leh eh-kaw",
+          "example": "Mo ń lọ sí ilé-ẹ̀kọ́.",
+          "exampleTranslation": "I am going to school.",
+          "culturalNote": "Useful in everyday conversations about school and learning.",
+          "audioId": "yor-l032-v001"
         },
         {
-          "word": "Mélòó ní ọmọ?",
-          "translation": "How many children do you have?",
-          "pronunciation": "meh-loh-oh nee oh-moh",
-          "example": "Mélòó ní ọmọ? – Mo ní mẹ́ta.",
-          "culturalNote": "Having children is highly valued.",
-          "audioId": "yor-l022-v002"
+          "word": "akẹ́kọ̀ọ́",
+          "translation": "student",
+          "pronunciation": "ah-keh-kaw-aw",
+          "example": "Akẹ́kọ̀ọ́ náà ń kàwé.",
+          "exampleTranslation": "The student is reading.",
+          "culturalNote": "Useful in everyday conversations about school and learning.",
+          "audioId": "yor-l032-v002"
         },
         {
-          "word": "Kí ló dé tí o ò fi sanra?",
-          "translation": "Why are you not fat?",
-          "pronunciation": "kee loh deh tee oh oh fee sahn-rah",
-          "example": "Kí ló dé tí o ò fi sanra? – Àkúnlẹ̀bù mi ni.",
-          "culturalNote": "In some cultures, being fat is seen as a sign of wealth/health, so this question is common, though it can be sensitive.",
-          "audioId": "yor-l022-v003"
+          "word": "olùkọ́",
+          "translation": "teacher",
+          "pronunciation": "oh-loo-kaw",
+          "example": "Olùkọ́ wa dé.",
+          "exampleTranslation": "Our teacher has arrived.",
+          "culturalNote": "Useful in everyday conversations about school and learning.",
+          "audioId": "yor-l032-v003"
         },
         {
-          "word": "Ọlọ́run ló mọ̀",
-          "translation": "God knows (used to deflect)",
-          "pronunciation": "oh-loh-roon loh moh",
-          "example": "Ṣé o fẹ́ fẹ́? – Ọlọ́run ló mọ̀.",
-          "culturalNote": "A humble way to avoid answering directly.",
-          "audioId": "yor-l022-v004"
+          "word": "kíláàsì",
+          "translation": "class",
+          "pronunciation": "kee-lah-see",
+          "example": "Kíláàsì wa bẹ̀rẹ̀ ní mẹ́sàn-án.",
+          "exampleTranslation": "Our class starts at nine.",
+          "culturalNote": "Useful in everyday conversations about school and learning.",
+          "audioId": "yor-l032-v004"
         },
         {
-          "word": "Bó bá ṣe é",
-          "translation": "If it happens / God willing",
-          "pronunciation": "boh bah sheh ay",
-          "example": "Ṣé o máa ní ọmọ? – Bó bá ṣe é.",
-          "culturalNote": "Leaving things to fate/God.",
-          "audioId": "yor-l022-v005"
+          "word": "ẹ̀kọ́",
+          "translation": "lesson / education",
+          "pronunciation": "eh-kaw",
+          "example": "Ẹ̀kọ́ yìí ṣe pàtàkì.",
+          "exampleTranslation": "This lesson is important.",
+          "culturalNote": "Useful in everyday conversations about school and learning.",
+          "audioId": "yor-l032-v005"
         },
         {
-          "word": "Mo ṣì ń rò ó",
-          "translation": "I'm still thinking about it",
-          "pronunciation": "moh shin n roh oh",
-          "example": "Ṣé o fẹ́ fẹ́ ẹ? – Mo ṣì ń rò ó.",
-          "culturalNote": "A polite non‑answer.",
-          "audioId": "yor-l022-v006"
+          "word": "ìwé",
+          "translation": "book",
+          "pronunciation": "ee-weh",
+          "example": "Mo rà ìwé tuntun.",
+          "exampleTranslation": "I bought a new book.",
+          "culturalNote": "Useful in everyday conversations about school and learning.",
+          "audioId": "yor-l032-v006"
         },
         {
-          "word": "Ẹ̀yin ló dára",
-          "translation": "You are the one (flattering deflection)",
-          "pronunciation": "eh-yin loh dah-rah",
-          "example": "Kí ló dé tí o rí báyìí? – Ẹ̀yin ló dára!",
-          "culturalNote": "Turn the question back as a compliment.",
-          "audioId": "yor-l022-v007"
+          "word": "kàwé",
+          "translation": "to read",
+          "pronunciation": "kah-weh",
+          "example": "Ó fẹ́ kàwé.",
+          "exampleTranslation": "He or she wants to read.",
+          "culturalNote": "Useful in everyday conversations about school and learning.",
+          "audioId": "yor-l032-v007"
         },
         {
-          "word": "Àkúnlẹ̀bù",
-          "translation": "Destiny / Portion",
-          "pronunciation": "ah-koon-leh-boo",
-          "example": "Ìrísí mi jẹ́ àkúnlẹ̀bù mi.",
-          "culturalNote": "Used to explain one's lot in life.",
-          "audioId": "yor-l022-v008"
+          "word": "kọ",
+          "translation": "to write",
+          "pronunciation": "kaw",
+          "example": "Kọ orúkọ rẹ síbí.",
+          "exampleTranslation": "Write your name here.",
+          "culturalNote": "Useful in everyday conversations about school and learning.",
+          "audioId": "yor-l032-v008"
         },
         {
-          "word": "Kò sí ìdí",
-          "translation": "There's no reason / No particular reason",
-          "pronunciation": "koh see ee-dee",
-          "example": "Kí ló dé tí o kọ́? – Kò sí ìdí.",
-          "culturalNote": "A way to avoid explanation.",
-          "audioId": "yor-l022-v009"
+          "word": "béèrè",
+          "translation": "to ask",
+          "pronunciation": "beh-eh-reh",
+          "example": "Mo fẹ́ béèrè ìbéèrè kan.",
+          "exampleTranslation": "I want to ask a question.",
+          "culturalNote": "Useful in everyday conversations about school and learning.",
+          "audioId": "yor-l032-v009"
         },
         {
-          "word": "Rárá o, ò tíì tó",
-          "translation": "No, it's not yet time",
-          "pronunciation": "rah-rah oh, oh tee-ee toh",
-          "example": "Ṣé o fẹ́ fẹ́? – Rárá o, ò tíì tó.",
-          "culturalNote": "Common response to marriage questions.",
-          "audioId": "yor-l022-v010"
+          "word": "dáhùn",
+          "translation": "to answer",
+          "pronunciation": "dah-hoon",
+          "example": "Jọ̀wọ́, dáhùn ìbéèrè náà.",
+          "exampleTranslation": "Please answer the question.",
+          "culturalNote": "Useful in everyday conversations about school and learning.",
+          "audioId": "yor-l032-v010"
         }
       ],
       "grammarPoints": [
         {
-          "concept": "Yes/No Questions with 'Ṣé'",
-          "explanation": "Use 'Ṣé' at the beginning to form yes/no questions.",
+          "concept": "Noun phrases for school",
+          "explanation": "A noun can be followed by another noun or descriptive phrase to specify its type or purpose.",
           "examples": [
-            "Ṣé o ti ní ọmọ? – Do you already have children?",
-            "Ṣé o lọ sí ìgbéyẹ́wó? – Did you go to the wedding?"
+            "ilé-ẹ̀kọ́ — school",
+            "ìwé ẹ̀kọ́ — textbook / learning book"
           ],
-          "pattern": "Ṣé + statement?"
+          "pattern": "noun + qualifying noun"
         },
         {
-          "concept": "Deflection Strategies",
-          "explanation": "Use phrases like 'Ọlọ́run ló mọ̀' or 'Bó bá ṣe é' to politely avoid answering personal questions.",
+          "concept": "Imperatives for classroom instructions",
+          "explanation": "Use the verb directly to give a simple instruction; add 'jọ̀wọ́' to make it more polite.",
           "examples": [
-            "Ṣé o máa fẹ́? – Ọlọ́run ló mọ̀.",
-            "Mélòó ní ọmọ? – Bó bá ṣe é."
+            "Jọ̀wọ́, ṣí ìwé rẹ. — Please open your book.",
+            "Dáhùn ìbéèrè náà. — Answer the question."
           ],
-          "pattern": "Question – deflection phrase"
+          "pattern": "jọ̀wọ́ + verb phrase"
         }
       ],
       "dialogue": [
         {
-          "speaker": "Ìyá àgbà (Elderly woman)",
-          "text": "Ọmọ mi, ṣé o ti ní ìyàwó?",
-          "translation": "My child, are you married?",
-          "audioContext": "Elder asking personal question",
-          "audioId": "yor-l022-d001"
+          "speaker": "Akẹ́kọ̀ọ́",
+          "text": "Ẹ káàárọ̀, olùkọ́. Ṣé a lè béèrè ìbéèrè?",
+          "translation": "Good morning, teacher. May we ask a question?",
+          "audioContext": "Student asks permission",
+          "audioId": "yor-l032-d001"
         },
         {
-          "speaker": "Ọmọ (Young person)",
-          "text": "Rárá o, ò tíì tó. Mo ṣì ń kọ́ iṣẹ́.",
-          "translation": "No, it's not yet time. I'm still learning a trade.",
-          "audioContext": "Polite deflection",
-          "audioId": "yor-l022-d002"
+          "speaker": "Olùkọ́",
+          "text": "Bẹ́ẹ̀ ni. Kí ni ẹ fẹ́ mọ̀?",
+          "translation": "Yes. What do you want to know?",
+          "audioContext": "Teacher invites question",
+          "audioId": "yor-l032-d002"
         },
         {
-          "speaker": "Ìyá àgbà",
-          "text": "Ṣé o fẹ́ ọmọ? Mélòó?",
-          "translation": "Do you want children? How many?",
-          "audioContext": "Pressing further",
-          "audioId": "yor-l022-d003"
+          "speaker": "Akẹ́kọ̀ọ́",
+          "text": "Báwo la ṣe kọ ọ̀rọ̀ yìí?",
+          "translation": "How do we write this word?",
+          "audioContext": "Asking about spelling",
+          "audioId": "yor-l032-d003"
+        },
+        {
+          "speaker": "Olùkọ́",
+          "text": "Ẹ kọ́ ọ sí inú ìwé yín.",
+          "translation": "Write it in your books.",
+          "audioContext": "Giving instruction",
+          "audioId": "yor-l032-d004"
+        },
+        {
+          "speaker": "Akẹ́kọ̀ọ́",
+          "text": "A ti lóye rẹ̀. Ẹ ṣé.",
+          "translation": "We understand it now. Thank you.",
+          "audioContext": "Acknowledging explanation",
+          "audioId": "yor-l032-d005"
+        }
+      ],
+      "culturalNotes": [
+        {
+          "title": "Learning in Yoruba",
+          "content": "In class, respectful forms such as 'ẹ' are commonly used when addressing a teacher. Classroom vocabulary also appears in everyday conversations about study."
+        }
+      ],
+      "practiceExercises": [
+        {
+          "type": "multipleChoice",
+          "question": "What does 'ilé-ẹ̀kọ́' mean?",
+          "options": [
+            "school",
+            "student",
+            "teacher",
+            "class"
+          ],
+          "correctAnswer": 0,
+          "explanation": "'ilé-ẹ̀kọ́' means school."
+        },
+        {
+          "type": "multipleChoice",
+          "question": "Which word means 'lesson / education'?",
+          "options": [
+            "akẹ́kọ̀ọ́",
+            "ẹ̀kọ́",
+            "kàwé",
+            "béèrè"
+          ],
+          "correctAnswer": 1,
+          "explanation": "'ẹ̀kọ́' means lesson / education."
+        },
+        {
+          "type": "multipleChoice",
+          "question": "What does 'Ẹ káàárọ̀, olùkọ́. Ṣé a lè béèrè ìbéèrè?' mean?",
+          "options": [
+            "Good morning, teacher. May we ask a question?",
+            "Yes. What do you want to know?",
+            "How do we write this word?",
+            "Write it in your books."
+          ],
+          "correctAnswer": 0,
+          "explanation": "This is the opening line of the dialogue."
+        },
+        {
+          "type": "multipleChoice",
+          "question": "Which expression is used in this lesson's grammar pattern: Noun phrases for school?",
+          "options": [
+            "noun + qualifying noun",
+            "jọ̀wọ́ + verb phrase",
+            "noun + noun",
+            "verb + subject"
+          ],
+          "correctAnswer": 0,
+          "explanation": "A noun can be followed by another noun or descriptive phrase to specify its type or purpose."
+        },
+        {
+          "type": "multipleChoice",
+          "question": "Choose the correct meaning of 'dáhùn'.",
+          "options": [
+            "to ask",
+            "to answer",
+            "to write",
+            "to read"
+          ],
+          "correctAnswer": 1,
+          "explanation": "'dáhùn' means to answer."
+        }
+      ],
+      "segmentCustomizations": {
+        "parent": {
+          "tips": [
+            "Practise the school and learning words together in everyday situations."
+          ]
+        },
+        "young": {
+          "tips": [
+            "Use the school and learning expressions in a short conversation."
+          ]
+        },
+        "pro": {
+          "tips": [
+            "Practise using this vocabulary in clear, polite conversations."
+          ]
+        },
+        "marriage": {
+          "tips": [
+            "Practise these expressions together during everyday activities."
+          ]
+        },
+        "nigeria": {
+          "tips": [
+            "Listen for regional variations when speaking with Yoruba speakers."
+          ]
+        }
+      },
+      "tips": [
+        "Say each new word aloud and pay attention to its tone marks.",
+        "Use the dialogue as a model, then change the details to make it your own.",
+        "Review the grammar pattern before attempting the practice questions."
+      ],
+      "prerequisites": [
+        "Complete Level 31"
+      ],
+      "unlocks": [
+        "Access to Level 33"
+      ],
+      "estimatedTime": "15-20 minutes",
+      "xpReward": 30,
+      "difficulty": "Intermediate",
+      "tags": [
+        "school-and-learning",
+        "level-32"
+      ]
+    },
+    {
+      "level": 33,
+      "topic": "Clothing and Appearance",
+      "subTopic": "Choosing What to Wear",
+      "title": "Level 33: Clothing and Appearance",
+      "description": "Talk about clothes, sizes, colours and choosing what to wear.",
+      "learningObjectives": [
+        "Name common clothes and accessories",
+        "Describe clothing and size",
+        "Ask for and choose an item of clothing"
+      ],
+      "vocabulary": [
+        {
+          "word": "aṣọ",
+          "translation": "clothes / fabric",
+          "pronunciation": "ah-shaw",
+          "example": "Aṣọ yìí lẹ́wà.",
+          "exampleTranslation": "These clothes are beautiful.",
+          "culturalNote": "Useful in everyday conversations about clothing and appearance.",
+          "audioId": "yor-l033-v001"
+        },
+        {
+          "word": "bàtà",
+          "translation": "shoes",
+          "pronunciation": "bah-tah",
+          "example": "Mo nílò bàtà tuntun.",
+          "exampleTranslation": "I need new shoes.",
+          "culturalNote": "Useful in everyday conversations about clothing and appearance.",
+          "audioId": "yor-l033-v002"
+        },
+        {
+          "word": "fìlà",
+          "translation": "cap / hat",
+          "pronunciation": "fee-lah",
+          "example": "Fìlà rẹ wà lórí tábìlì.",
+          "exampleTranslation": "Your cap is on the table.",
+          "culturalNote": "Useful in everyday conversations about clothing and appearance.",
+          "audioId": "yor-l033-v003"
+        },
+        {
+          "word": "aṣọ òkè",
+          "translation": "traditional woven cloth",
+          "pronunciation": "ah-shaw aw-keh",
+          "example": "Ó wọ aṣọ òkè sí ayẹyẹ.",
+          "exampleTranslation": "He or she wore aṣọ òkè to the celebration.",
+          "culturalNote": "Useful in everyday conversations about clothing and appearance.",
+          "audioId": "yor-l033-v004"
+        },
+        {
+          "word": "wọ̀",
+          "translation": "to wear",
+          "pronunciation": "waw",
+          "example": "Mo máa wọ aṣọ funfun.",
+          "exampleTranslation": "I will wear white clothes.",
+          "culturalNote": "Useful in everyday conversations about clothing and appearance.",
+          "audioId": "yor-l033-v005"
+        },
+        {
+          "word": "rà",
+          "translation": "to buy",
+          "pronunciation": "rah",
+          "example": "Mo fẹ́ rà bàtà.",
+          "exampleTranslation": "I want to buy shoes.",
+          "culturalNote": "Useful in everyday conversations about clothing and appearance.",
+          "audioId": "yor-l033-v006"
+        },
+        {
+          "word": "tóbi",
+          "translation": "big / large",
+          "pronunciation": "taw-bee",
+          "example": "Aṣọ yìí tóbi fún mi.",
+          "exampleTranslation": "These clothes are too big for me.",
+          "culturalNote": "Useful in everyday conversations about clothing and appearance.",
+          "audioId": "yor-l033-v007"
+        },
+        {
+          "word": "kékeré",
+          "translation": "small / little",
+          "pronunciation": "keh-keh-reh",
+          "example": "Bàtà náà kéré.",
+          "exampleTranslation": "The shoes are small.",
+          "culturalNote": "Useful in everyday conversations about clothing and appearance.",
+          "audioId": "yor-l033-v008"
+        },
+        {
+          "word": "tuntun",
+          "translation": "new",
+          "pronunciation": "toon-toon",
+          "example": "Mo ní aṣọ tuntun.",
+          "exampleTranslation": "I have new clothes.",
+          "culturalNote": "Useful in everyday conversations about clothing and appearance.",
+          "audioId": "yor-l033-v009"
+        },
+        {
+          "word": "àtijọ́",
+          "translation": "old / former",
+          "pronunciation": "ah-tee-jaw",
+          "example": "Aṣọ àtijọ́ ni èyí.",
+          "exampleTranslation": "This is old clothing.",
+          "culturalNote": "Useful in everyday conversations about clothing and appearance.",
+          "audioId": "yor-l033-v010"
+        }
+      ],
+      "grammarPoints": [
+        {
+          "concept": "Adjectives after nouns",
+          "explanation": "In common Yoruba noun phrases, the descriptive word follows the noun.",
+          "examples": [
+            "aṣọ tuntun — new clothes",
+            "bàtà kékeré — small shoes"
+          ],
+          "pattern": "noun + adjective"
+        },
+        {
+          "concept": "Using 'fún mi' to express fit or suitability",
+          "explanation": "Use 'fún mi' after a description to indicate that something is or is not suitable for you.",
+          "examples": [
+            "Aṣọ yìí tóbi fún mi. — These clothes are too big for me.",
+            "Bàtà náà dára fún mi. — Those shoes suit me."
+          ],
+          "pattern": "description + fún + person"
+        }
+      ],
+      "dialogue": [
+        {
+          "speaker": "Oníbàárà",
+          "text": "Ẹ káàsán. Mo fẹ́ rà aṣọ.",
+          "translation": "Good afternoon. I want to buy clothes.",
+          "audioContext": "Shopping",
+          "audioId": "yor-l033-d001"
+        },
+        {
+          "speaker": "Olùtajà",
+          "text": "Irú aṣọ wo ni ẹ fẹ́?",
+          "translation": "What kind of clothes do you want?",
+          "audioContext": "Asking preference",
+          "audioId": "yor-l033-d002"
+        },
+        {
+          "speaker": "Oníbàárà",
+          "text": "Mo fẹ́ aṣọ tuntun tó bá mi mu.",
+          "translation": "I want new clothes that fit me.",
+          "audioContext": "Describing requirement",
+          "audioId": "yor-l033-d003"
+        },
+        {
+          "speaker": "Olùtajà",
+          "text": "Ẹ wo èyí. Ṣé ó tóbi jù fún yín?",
+          "translation": "Look at this one. Is it too big for you?",
+          "audioContext": "Offering an item",
+          "audioId": "yor-l033-d004"
+        },
+        {
+          "speaker": "Oníbàárà",
+          "text": "Rárá, ó dára fún mi. Èló ni?",
+          "translation": "No, it fits me. How much is it?",
+          "audioContext": "Choosing and asking price",
+          "audioId": "yor-l033-d005"
+        }
+      ],
+      "culturalNotes": [
+        {
+          "title": "Clothing and occasions",
+          "content": "Clothing choices may reflect the occasion. 'Aṣọ òkè' refers to a traditional hand-woven cloth; everyday clothing terms are used across many settings."
+        }
+      ],
+      "practiceExercises": [
+        {
+          "type": "multipleChoice",
+          "question": "What does 'aṣọ' mean?",
+          "options": [
+            "clothes / fabric",
+            "shoes",
+            "cap / hat",
+            "traditional woven cloth"
+          ],
+          "correctAnswer": 0,
+          "explanation": "'aṣọ' means clothes / fabric."
+        },
+        {
+          "type": "multipleChoice",
+          "question": "Which word means 'to wear'?",
+          "options": [
+            "bàtà",
+            "wọ̀",
+            "tóbi",
+            "tuntun"
+          ],
+          "correctAnswer": 1,
+          "explanation": "'wọ̀' means to wear."
+        },
+        {
+          "type": "multipleChoice",
+          "question": "What does 'Ẹ káàsán. Mo fẹ́ rà aṣọ.' mean?",
+          "options": [
+            "Good afternoon. I want to buy clothes.",
+            "What kind of clothes do you want?",
+            "I want new clothes that fit me.",
+            "Look at this one. Is it too big for you?"
+          ],
+          "correctAnswer": 0,
+          "explanation": "This is the opening line of the dialogue."
+        },
+        {
+          "type": "multipleChoice",
+          "question": "Which expression is used in this lesson's grammar pattern: Adjectives after nouns?",
+          "options": [
+            "noun + adjective",
+            "description + fún + person",
+            "noun + noun",
+            "verb + subject"
+          ],
+          "correctAnswer": 0,
+          "explanation": "In common Yoruba noun phrases, the descriptive word follows the noun."
+        },
+        {
+          "type": "multipleChoice",
+          "question": "Choose the correct meaning of 'àtijọ́'.",
+          "options": [
+            "new",
+            "old / former",
+            "small / little",
+            "big / large"
+          ],
+          "correctAnswer": 1,
+          "explanation": "'àtijọ́' means old / former."
+        }
+      ],
+      "segmentCustomizations": {
+        "parent": {
+          "tips": [
+            "Practise the clothing and appearance words together in everyday situations."
+          ]
+        },
+        "young": {
+          "tips": [
+            "Use the clothing and appearance expressions in a short conversation."
+          ]
+        },
+        "pro": {
+          "tips": [
+            "Practise using this vocabulary in clear, polite conversations."
+          ]
+        },
+        "marriage": {
+          "tips": [
+            "Practise these expressions together during everyday activities."
+          ]
+        },
+        "nigeria": {
+          "tips": [
+            "Listen for regional variations when speaking with Yoruba speakers."
+          ]
+        }
+      },
+      "tips": [
+        "Say each new word aloud and pay attention to its tone marks.",
+        "Use the dialogue as a model, then change the details to make it your own.",
+        "Review the grammar pattern before attempting the practice questions."
+      ],
+      "prerequisites": [
+        "Complete Level 32"
+      ],
+      "unlocks": [
+        "Access to Level 34"
+      ],
+      "estimatedTime": "15-20 minutes",
+      "xpReward": 30,
+      "difficulty": "Intermediate",
+      "tags": [
+        "clothing-and-appearance",
+        "level-33"
+      ]
+    },
+    {
+      "level": 34,
+      "topic": "Cooking and Meals",
+      "subTopic": "Preparing Food",
+      "title": "Level 34: Cooking and Meals",
+      "description": "Name common ingredients and describe simple cooking and eating activities.",
+      "learningObjectives": [
+        "Name common foods and ingredients",
+        "Talk about preparing a meal",
+        "Use simple verbs for cooking and eating"
+      ],
+      "vocabulary": [
+        {
+          "word": "ìdáná",
+          "translation": "cooking",
+          "pronunciation": "ee-dah-nah",
+          "example": "Ìdáná ti bẹ̀rẹ̀.",
+          "exampleTranslation": "The cooking has started.",
+          "culturalNote": "Useful in everyday conversations about cooking and meals.",
+          "audioId": "yor-l034-v001"
+        },
+        {
+          "word": "oúnjẹ",
+          "translation": "food / meal",
+          "pronunciation": "oh-oon-jeh",
+          "example": "Oúnjẹ ti ṣetán.",
+          "exampleTranslation": "The food is ready.",
+          "culturalNote": "Useful in everyday conversations about cooking and meals.",
+          "audioId": "yor-l034-v002"
+        },
+        {
+          "word": "ìrẹsì",
+          "translation": "rice",
+          "pronunciation": "ee-reh-see",
+          "example": "A sè ìrẹsì fún oúnjẹ.",
+          "exampleTranslation": "We cooked rice for the meal.",
+          "culturalNote": "Useful in everyday conversations about cooking and meals.",
+          "audioId": "yor-l034-v003"
+        },
+        {
+          "word": "ẹ̀wà",
+          "translation": "beans",
+          "pronunciation": "eh-wah",
+          "example": "Mo fẹ́ jẹ ẹ̀wà.",
+          "exampleTranslation": "I want to eat beans.",
+          "culturalNote": "Useful in everyday conversations about cooking and meals.",
+          "audioId": "yor-l034-v004"
+        },
+        {
+          "word": "ẹran",
+          "translation": "meat",
+          "pronunciation": "eh-rahn",
+          "example": "Ẹran náà ti sè.",
+          "exampleTranslation": "The meat is cooked.",
+          "culturalNote": "Useful in everyday conversations about cooking and meals.",
+          "audioId": "yor-l034-v005"
+        },
+        {
+          "word": "ẹja",
+          "translation": "fish",
+          "pronunciation": "eh-jah",
+          "example": "Ẹja wà nínú ìkòkò.",
+          "exampleTranslation": "There is fish in the pot.",
+          "culturalNote": "Useful in everyday conversations about cooking and meals.",
+          "audioId": "yor-l034-v006"
+        },
+        {
+          "word": "iyọ̀",
+          "translation": "salt",
+          "pronunciation": "ee-yaw",
+          "example": "Fi iyọ̀ díẹ̀ sí i.",
+          "exampleTranslation": "Add a little salt to it.",
+          "culturalNote": "Useful in everyday conversations about cooking and meals.",
+          "audioId": "yor-l034-v007"
+        },
+        {
+          "word": "epo",
+          "translation": "oil",
+          "pronunciation": "eh-paw",
+          "example": "A nílò epo fún ìdáná.",
+          "exampleTranslation": "We need oil for cooking.",
+          "culturalNote": "Useful in everyday conversations about cooking and meals.",
+          "audioId": "yor-l034-v008"
+        },
+        {
+          "word": "sè",
+          "translation": "to cook",
+          "pronunciation": "seh",
+          "example": "Ìyá ń sè oúnjẹ.",
+          "exampleTranslation": "Mother is cooking food.",
+          "culturalNote": "Useful in everyday conversations about cooking and meals.",
+          "audioId": "yor-l034-v009"
+        },
+        {
+          "word": "jẹ",
+          "translation": "to eat",
+          "pronunciation": "jeh",
+          "example": "Ẹ jẹun, ẹ jọ̀ọ́.",
+          "exampleTranslation": "Please eat.",
+          "culturalNote": "Useful in everyday conversations about cooking and meals.",
+          "audioId": "yor-l034-v010"
+        }
+      ],
+      "grammarPoints": [
+        {
+          "concept": "Using verbs for cooking and eating",
+          "explanation": "The verb usually comes before the object in a simple action sentence.",
+          "examples": [
+            "Mo sè ìrẹsì. — I cooked rice.",
+            "Wọ́n jẹ ẹja. — They ate fish."
+          ],
+          "pattern": "subject + verb + object"
+        },
+        {
+          "concept": "Giving simple instructions with 'fi'",
+          "explanation": "Use 'fi' to instruct someone to put or add something somewhere; the place or recipient follows the object.",
+          "examples": [
+            "Fi iyọ̀ sí i. — Add salt to it.",
+            "Fi epo sínú ìkòkò. — Put oil into the pot."
+          ],
+          "pattern": "fi + object + place / destination"
+        }
+      ],
+      "dialogue": [
+        {
+          "speaker": "Ìyá",
+          "text": "Jọ̀wọ́, mú ìrẹsì wá síbí.",
+          "translation": "Please bring the rice here.",
+          "audioContext": "Kitchen instruction",
+          "audioId": "yor-l034-d001"
         },
         {
           "speaker": "Ọmọ",
-          "text": "Ọlọ́run ló mọ̀. Bó bá ṣe é ni.",
-          "translation": "God knows. Whatever happens.",
-          "audioContext": "Leaving it to God",
-          "audioId": "yor-l022-d004"
+          "text": "Èmi yóò mú un wá. Ṣé a nílò ẹja?",
+          "translation": "I will bring it. Do we need fish?",
+          "audioContext": "Checking ingredients",
+          "audioId": "yor-l034-d002"
         },
         {
-          "speaker": "Ìyá àgbà",
-          "text": "Kí ló dé tí o ò fi sanra? O ń jẹun dáadáa bí?",
-          "translation": "Why are you not fat? Do you eat well?",
-          "audioContext": "Another personal question",
-          "audioId": "yor-l022-d005"
+          "speaker": "Ìyá",
+          "text": "Bẹ́ẹ̀ ni. Fi iyọ̀ díẹ̀ sínú rẹ̀ náà.",
+          "translation": "Yes. Put a little salt in it too.",
+          "audioContext": "Giving cooking instruction",
+          "audioId": "yor-l034-d003"
         },
         {
           "speaker": "Ọmọ",
-          "text": "Ẹ̀yin ló dára! Èmi kì í sanra rárá.",
-          "translation": "You are the one! I never get fat.",
-          "audioContext": "Humorous deflection",
-          "audioId": "yor-l022-d006"
+          "text": "Ṣé epo ti tó?",
+          "translation": "Is there enough oil?",
+          "audioContext": "Checking quantity",
+          "audioId": "yor-l034-d004"
+        },
+        {
+          "speaker": "Ìyá",
+          "text": "Ó tó. Oúnjẹ náà yóò tètè ṣe tán.",
+          "translation": "It is enough. The food will soon be ready.",
+          "audioContext": "Answering",
+          "audioId": "yor-l034-d005"
         }
       ],
       "culturalNotes": [
         {
-          "title": "Personal Questions as Interest",
-          "content": "In Yoruba culture, asking personal questions like 'Are you married?' or 'Why are you not fat?' is often a sign of genuine interest and care, not nosiness. However, it's acceptable to deflect politely."
-        },
-        {
-          "title": "Humour in Deflection",
-          "content": "Yoruba people often use humour and proverbs to avoid direct answers. A witty response can defuse tension and keep the conversation light."
+          "title": "Meals and shared food",
+          "content": "Meals are often shared with family or guests. Food names and cooking verbs are practical vocabulary for home and market conversations."
         }
       ],
       "practiceExercises": [
         {
           "type": "multipleChoice",
-          "question": "How do you ask 'Are you married?' informally?",
+          "question": "What does 'ìdáná' mean?",
           "options": [
-            "Ṣé o ti ní ọmọ?",
-            "Ṣé o ti ní ìyàwó?",
-            "Ṣé o lọ sí ilé?",
-            "Ṣé o jẹun?"
+            "cooking",
+            "food / meal",
+            "rice",
+            "beans"
+          ],
+          "correctAnswer": 0,
+          "explanation": "'ìdáná' means cooking."
+        },
+        {
+          "type": "multipleChoice",
+          "question": "Which word means 'meat'?",
+          "options": [
+            "oúnjẹ",
+            "ẹran",
+            "iyọ̀",
+            "sè"
           ],
           "correctAnswer": 1,
-          "explanation": "'Ṣé o ti ní ìyàwó?' is the common way to ask a man if he's married."
+          "explanation": "'ẹran' means meat."
         },
         {
           "type": "multipleChoice",
-          "question": "What is a polite way to avoid answering a personal question?",
+          "question": "What does 'Jọ̀wọ́, mú ìrẹsì wá síbí.' mean?",
           "options": [
-            "Ọlọ́run ló mọ̀",
-            "Bẹ́ẹ̀ ni",
-            "Rárá o",
-            "Ó dára"
+            "Please bring the rice here.",
+            "I will bring it. Do we need fish?",
+            "Yes. Put a little salt in it too.",
+            "Is there enough oil?"
           ],
           "correctAnswer": 0,
-          "explanation": "'Ọlọ́run ló mọ̀' (God knows) is a polite deflection."
+          "explanation": "This is the opening line of the dialogue."
         },
         {
           "type": "multipleChoice",
-          "question": "How do you ask 'How many children do you have?'",
+          "question": "Which expression is used in this lesson's grammar pattern: Using verbs for cooking and eating?",
           "options": [
-            "Mélòó ní ọmọ?",
-            "Mélòó ní ilé?",
-            "Mélòó ní owó?",
-            "Mélòó lọmọ?"
+            "subject + verb + object",
+            "fi + object + place / destination",
+            "noun + noun",
+            "verb + subject"
           ],
           "correctAnswer": 0,
-          "explanation": "'Mélòó ní ọmọ?' is correct."
+          "explanation": "The verb usually comes before the object in a simple action sentence."
         },
         {
           "type": "multipleChoice",
-          "question": "What does 'Bó bá ṣe é' mean?",
+          "question": "Choose the correct meaning of 'jẹ'.",
           "options": [
-            "God willing",
-            "If it happens",
-            "Maybe",
-            "All of the above"
+            "to cook",
+            "to eat",
+            "oil",
+            "salt"
           ],
-          "correctAnswer": 3,
-          "explanation": "It's a flexible expression meaning 'if it is possible / God willing / maybe'."
-        },
-        {
-          "type": "multipleChoice",
-          "question": "If someone asks why you are not fat, what can you say?",
-          "options": [
-            "Ẹ̀yin ló dára",
-            "Mo ní ibà",
-            "Mo ń jẹun púpọ̀",
-            "Ó rẹ̀ mí"
-          ],
-          "correctAnswer": 0,
-          "explanation": "Turning it into a compliment ('you are the one') is a humorous deflection."
+          "correctAnswer": 1,
+          "explanation": "'jẹ' means to eat."
         }
       ],
       "segmentCustomizations": {
         "parent": {
           "tips": [
-            "Teach children how to politely answer or deflect personal questions from elders."
+            "Practise the cooking and meals words together in everyday situations."
           ]
         },
         "young": {
           "tips": [
-            "When visiting Nigeria, be prepared for personal questions. Use these deflections to stay comfortable."
+            "Use the cooking and meals expressions in a short conversation."
           ]
         },
         "pro": {
           "tips": [
-            "In business, if asked personal questions, a light deflection with humour maintains professionalism."
+            "Practise using this vocabulary in clear, polite conversations."
           ]
         },
         "marriage": {
           "tips": [
-            "Spouses often get personal questions from family – practice these responses together."
+            "Practise these expressions together during everyday activities."
           ]
         },
         "nigeria": {
           "tips": [
-            "If you're new, these deflections help you navigate social situations gracefully."
+            "Listen for regional variations when speaking with Yoruba speakers."
           ]
         }
       },
       "tips": [
-        "Smile when deflecting – it shows you're not offended.",
-        "Using 'Ọlọ́run ló mọ̀' is always a safe, respectful answer."
+        "Say each new word aloud and pay attention to its tone marks.",
+        "Use the dialogue as a model, then change the details to make it your own.",
+        "Review the grammar pattern before attempting the practice questions."
       ],
       "prerequisites": [
-        "Complete Level 21: Health"
+        "Complete Level 33"
       ],
       "unlocks": [
-        "Access to Level 23: Preferences"
+        "Access to Level 35"
       ],
       "estimatedTime": "15-20 minutes",
-      "xpReward": 25,
+      "xpReward": 30,
       "difficulty": "Intermediate",
       "tags": [
-        "questions",
-        "deflection",
-        "level-22"
+        "cooking-and-meals",
+        "level-34"
       ]
     },
     {
-      "level": 23,
-      "topic": "Preferences",
-      "subTopic": "Expressing Likes and Dislikes",
-      "title": "Level 23: Preferences",
-      "description": "Expressing likes/dislikes: 'I love this,' 'I hate pepper,' 'I don’t like wahala.'",
+      "level": 35,
+      "topic": "Phones and Digital Communication",
+      "subTopic": "Staying Connected",
+      "title": "Level 35: Phones and Digital Communication",
+      "description": "Talk about phones, messages, photos and simple digital actions.",
       "learningObjectives": [
-        "Express strong likes and dislikes",
-        "Use intensifiers",
-        "Talk about preferences in food, activities, and situations"
+        "Name common digital devices and media",
+        "Say how you contact someone",
+        "Describe sending and receiving messages"
       ],
       "vocabulary": [
         {
-          "word": "Mo nífẹ̀ẹ́",
-          "translation": "I love / I like",
-          "pronunciation": "moh nee-feh-eh",
-          "example": "Mo nífẹ̀ẹ́ oúnjẹ Yorùbá.",
-          "culturalNote": "Strong affection; can be used for people, food, things.",
-          "audioId": "yor-l023-v001"
+          "word": "fóònù",
+          "translation": "phone",
+          "pronunciation": "faw-aw-noo",
+          "example": "Fóònù mi wà níbí.",
+          "exampleTranslation": "My phone is here.",
+          "culturalNote": "Useful in everyday conversations about phones and digital communication.",
+          "audioId": "yor-l035-v001"
         },
         {
-          "word": "Mo fẹ́ràn",
-          "translation": "I like",
-          "pronunciation": "moh feh-rahn",
-          "example": "Mo fẹ́ràn orin fújì.",
-          "culturalNote": "Slightly less intense than 'nífẹ̀ẹ́'.",
-          "audioId": "yor-l023-v002"
+          "word": "kọ̀ǹpútà",
+          "translation": "computer",
+          "pronunciation": "kaw-n-poo-tah",
+          "example": "Ó ń ṣiṣẹ́ lórí kọ̀ǹpútà.",
+          "exampleTranslation": "He or she is working on a computer.",
+          "culturalNote": "Useful in everyday conversations about phones and digital communication.",
+          "audioId": "yor-l035-v002"
         },
         {
-          "word": "Mo kórìíra",
-          "translation": "I hate / I detest",
-          "pronunciation": "moh koh-ree-ee-rah",
-          "example": "Mo kórìíra ata.",
-          "culturalNote": "Strong dislike; use carefully.",
-          "audioId": "yor-l023-v003"
+          "word": "íńtánẹ́ẹ̀tì",
+          "translation": "internet",
+          "pronunciation": "een-tah-neh-eh-tee",
+          "example": "Íńtánẹ́ẹ̀tì kò ṣiṣẹ́.",
+          "exampleTranslation": "The internet is not working.",
+          "culturalNote": "Useful in everyday conversations about phones and digital communication.",
+          "audioId": "yor-l035-v003"
         },
         {
-          "word": "Kò dùn mí",
-          "translation": "I don't like it / It doesn't please me",
-          "pronunciation": "koh doon mee",
-          "example": "Kò dùn mí bí wọ́n ṣe ṣe é.",
-          "culturalNote": "Milder way to express dislike.",
-          "audioId": "yor-l023-v004"
+          "word": "ìfiránṣẹ́",
+          "translation": "message",
+          "pronunciation": "ee-fee-rahn-sheh",
+          "example": "Mo rí ìfiránṣẹ́ rẹ.",
+          "exampleTranslation": "I saw your message.",
+          "culturalNote": "Useful in everyday conversations about phones and digital communication.",
+          "audioId": "yor-l035-v004"
         },
         {
-          "word": "Wàhálà",
-          "translation": "Trouble / Stress",
-          "pronunciation": "wah-hah-lah",
-          "example": "N kò fẹ́ wahálà.",
-          "culturalNote": "Common expression: 'I don't want trouble'.",
-          "audioId": "yor-l023-v005"
+          "word": "pe",
+          "translation": "to call",
+          "pronunciation": "peh",
+          "example": "Pe mí ní alẹ́.",
+          "exampleTranslation": "Call me in the evening.",
+          "culturalNote": "Useful in everyday conversations about phones and digital communication.",
+          "audioId": "yor-l035-v005"
         },
         {
-          "word": "Mo fẹ́ràn láti",
-          "translation": "I like to (do something)",
-          "pronunciation": "moh feh-rahn lah-tee",
-          "example": "Mo fẹ́ràn láti kọ́ èdè.",
-          "culturalNote": "Followed by a verb.",
-          "audioId": "yor-l023-v006"
+          "word": "ránṣẹ́",
+          "translation": "to send",
+          "pronunciation": "rahn-sheh",
+          "example": "Mo fẹ́ ránṣẹ́ sí ọ.",
+          "exampleTranslation": "I want to send you a message.",
+          "culturalNote": "Useful in everyday conversations about phones and digital communication.",
+          "audioId": "yor-l035-v006"
         },
         {
-          "word": "Jù lọ",
-          "translation": "More than / Prefer",
-          "pronunciation": "joo loh",
-          "example": "Mo fẹ́ràn iṣu jù lọ.",
-          "culturalNote": "Used in comparisons.",
-          "audioId": "yor-l023-v007"
+          "word": "fọ́tò",
+          "translation": "photograph",
+          "pronunciation": "faw-taw",
+          "example": "Fọ́tò náà dára.",
+          "exampleTranslation": "The photograph is good.",
+          "culturalNote": "Useful in everyday conversations about phones and digital communication.",
+          "audioId": "yor-l035-v007"
         },
         {
-          "word": "Kò ṣeé ṣe fún mi",
-          "translation": "I can't stand / It's impossible for me",
-          "pronunciation": "koh shay-ee shay foon mee",
-          "example": "Kò ṣeé ṣe fún mi láti jẹ ata.",
-          "culturalNote": "Expressing strong aversion.",
-          "audioId": "yor-l023-v008"
+          "word": "fídíò",
+          "translation": "video",
+          "pronunciation": "fee-dee-aw",
+          "example": "Ó fi fídíò ránṣẹ́ sí mi.",
+          "exampleTranslation": "He or she sent me a video.",
+          "culturalNote": "Useful in everyday conversations about phones and digital communication.",
+          "audioId": "yor-l035-v008"
         },
         {
-          "word": "Dára ju",
-          "translation": "Better than",
-          "pronunciation": "dah-rah joo",
-          "example": "Yam dára ju dòdò.",
-          "culturalNote": "Used in preferences.",
-          "audioId": "yor-l023-v009"
+          "word": "gba",
+          "translation": "to receive / accept",
+          "pronunciation": "gbah",
+          "example": "Mo gba ìfiránṣẹ́ náà.",
+          "exampleTranslation": "I received the message.",
+          "culturalNote": "Useful in everyday conversations about phones and digital communication.",
+          "audioId": "yor-l035-v009"
         },
         {
-          "word": "Ṣe pàtàkì",
-          "translation": "Important / Favourite",
-          "pronunciation": "shay pah-tah-kee",
-          "example": "Oúnjẹ tó ṣe pàtàkì fún mi ni àmàlà.",
-          "culturalNote": "Describing a favourite.",
-          "audioId": "yor-l023-v010"
+          "word": "ṣí",
+          "translation": "to open",
+          "pronunciation": "shee",
+          "example": "Ṣí fóònù rẹ.",
+          "exampleTranslation": "Open your phone.",
+          "culturalNote": "Useful in everyday conversations about phones and digital communication.",
+          "audioId": "yor-l035-v010"
         }
       ],
       "grammarPoints": [
         {
-          "concept": "Expressing Likes with 'fẹ́ràn' and 'nífẹ̀ẹ́'",
-          "explanation": "'Fẹ́ràn' is more common for everyday likes; 'nífẹ̀ẹ́' is stronger, often used for love.",
+          "concept": "Talking about sending and receiving",
+          "explanation": "Use 'ránṣẹ́ sí' for sending a message to someone and 'gba' for receiving something.",
           "examples": [
-            "Mo fẹ́ràn ọ̀gbẹ̀dẹ̀ – I like ogbono soup.",
-            "Mo nífẹ̀ẹ́ rẹ – I love you."
+            "Mo ránṣẹ́ sí Bísí. — I sent Bisi a message.",
+            "Mo gba fọ́tò náà. — I received the photograph."
           ],
-          "pattern": "Subject + fẹ́ràn/nífẹ̀ẹ́ + object"
+          "pattern": "subject + verb + object + sí + recipient"
         },
         {
-          "concept": "Dislikes with 'kórìíra' and 'kò dùn mí'",
-          "explanation": "'Kórìíra' is hate; 'kò dùn mí' is milder (it doesn't please me).",
+          "concept": "Negative statements with 'kò'",
+          "explanation": "Place 'kò' before the verb or predicate to make a simple negative statement.",
           "examples": [
-            "Mo kórìíra ẹ̀gún – I hate bones.",
-            "Kò dùn mí láti lọ síbẹ̀ – I don't like going there."
+            "Íńtánẹ́ẹ̀tì kò ṣiṣẹ́. — The internet is not working.",
+            "Fóònù náà kò ṣí. — The phone does not open."
           ],
-          "pattern": "Subject + kórìíra + object / Kò dùn mí + láti + verb"
+          "pattern": "subject + kò + predicate"
+        }
+      ],
+      "dialogue": [
+        {
+          "speaker": "Bísí",
+          "text": "Ṣé o rí ìfiránṣẹ́ tí mo rán sí ọ?",
+          "translation": "Did you see the message I sent you?",
+          "audioContext": "Checking message",
+          "audioId": "yor-l035-d001"
+        },
+        {
+          "speaker": "Kúnlé",
+          "text": "Bẹ́ẹ̀ ni, mo rí i lórí fóònù mi.",
+          "translation": "Yes, I saw it on my phone.",
+          "audioContext": "Confirming receipt",
+          "audioId": "yor-l035-d002"
+        },
+        {
+          "speaker": "Bísí",
+          "text": "Mo tún fi fọ́tò ránṣẹ́.",
+          "translation": "I also sent a photograph.",
+          "audioContext": "Mentioning attachment",
+          "audioId": "yor-l035-d003"
+        },
+        {
+          "speaker": "Kúnlé",
+          "text": "Mi ò tíì rí fọ́tò náà; íńtánẹ́ẹ̀tì kò ṣiṣẹ́.",
+          "translation": "I haven't seen the photo yet; the internet isn't working.",
+          "audioContext": "Explaining problem",
+          "audioId": "yor-l035-d004"
+        },
+        {
+          "speaker": "Bísí",
+          "text": "Ó yá, màá tún rán an sí ọ lẹ́yìn náà.",
+          "translation": "All right, I will send it to you again later.",
+          "audioContext": "Offering solution",
+          "audioId": "yor-l035-d005"
+        }
+      ],
+      "culturalNotes": [
+        {
+          "title": "Digital communication",
+          "content": "Yoruba speakers commonly mix established Yoruba expressions with borrowed technology terms. Pronunciation and spelling of newer loanwords may vary."
+        }
+      ],
+      "practiceExercises": [
+        {
+          "type": "multipleChoice",
+          "question": "What does 'fóònù' mean?",
+          "options": [
+            "phone",
+            "computer",
+            "internet",
+            "message"
+          ],
+          "correctAnswer": 0,
+          "explanation": "'fóònù' means phone."
+        },
+        {
+          "type": "multipleChoice",
+          "question": "Which word means 'to call'?",
+          "options": [
+            "kọ̀ǹpútà",
+            "pe",
+            "fọ́tò",
+            "gba"
+          ],
+          "correctAnswer": 1,
+          "explanation": "'pe' means to call."
+        },
+        {
+          "type": "multipleChoice",
+          "question": "What does 'Ṣé o rí ìfiránṣẹ́ tí mo rán sí ọ?' mean?",
+          "options": [
+            "Did you see the message I sent you?",
+            "Yes, I saw it on my phone.",
+            "I also sent a photograph.",
+            "I haven't seen the photo yet; the internet isn't working."
+          ],
+          "correctAnswer": 0,
+          "explanation": "This is the opening line of the dialogue."
+        },
+        {
+          "type": "multipleChoice",
+          "question": "Which expression is used in this lesson's grammar pattern: Talking about sending and receiving?",
+          "options": [
+            "subject + verb + object + sí + recipient",
+            "subject + kò + predicate",
+            "noun + noun",
+            "verb + subject"
+          ],
+          "correctAnswer": 0,
+          "explanation": "Use 'ránṣẹ́ sí' for sending a message to someone and 'gba' for receiving something."
+        },
+        {
+          "type": "multipleChoice",
+          "question": "Choose the correct meaning of 'ṣí'.",
+          "options": [
+            "to receive / accept",
+            "to open",
+            "video",
+            "photograph"
+          ],
+          "correctAnswer": 1,
+          "explanation": "'ṣí' means to open."
+        }
+      ],
+      "segmentCustomizations": {
+        "parent": {
+          "tips": [
+            "Practise the phones and digital communication words together in everyday situations."
+          ]
+        },
+        "young": {
+          "tips": [
+            "Use the phones and digital communication expressions in a short conversation."
+          ]
+        },
+        "pro": {
+          "tips": [
+            "Practise using this vocabulary in clear, polite conversations."
+          ]
+        },
+        "marriage": {
+          "tips": [
+            "Practise these expressions together during everyday activities."
+          ]
+        },
+        "nigeria": {
+          "tips": [
+            "Listen for regional variations when speaking with Yoruba speakers."
+          ]
+        }
+      },
+      "tips": [
+        "Say each new word aloud and pay attention to its tone marks.",
+        "Use the dialogue as a model, then change the details to make it your own.",
+        "Review the grammar pattern before attempting the practice questions."
+      ],
+      "prerequisites": [
+        "Complete Level 34"
+      ],
+      "unlocks": [
+        "Access to Level 36"
+      ],
+      "estimatedTime": "15-20 minutes",
+      "xpReward": 30,
+      "difficulty": "Intermediate",
+      "tags": [
+        "phones-and-digital-communication",
+        "level-35"
+      ]
+    },
+    {
+      "level": 36,
+      "topic": "Places in the Community",
+      "subTopic": "Finding Local Services",
+      "title": "Level 36: Places in the Community",
+      "description": "Identify useful public places and ask where to find a service.",
+      "learningObjectives": [
+        "Name common public places",
+        "Ask where a place is located",
+        "Explain why you are going somewhere"
+      ],
+      "vocabulary": [
+        {
+          "word": "ilé ìwòsàn",
+          "translation": "hospital",
+          "pronunciation": "ee-leh ee-waw-sahn",
+          "example": "Mo ń lọ sí ilé ìwòsàn.",
+          "exampleTranslation": "I am going to the hospital.",
+          "culturalNote": "Useful in everyday conversations about places in the community.",
+          "audioId": "yor-l036-v001"
+        },
+        {
+          "word": "ilé ìwé ìkàwé",
+          "translation": "library",
+          "pronunciation": "ee-leh ee-weh ee-kah-weh",
+          "example": "Ilé ìwé ìkàwé náà ṣí sílẹ̀.",
+          "exampleTranslation": "The library is open.",
+          "culturalNote": "Useful in everyday conversations about places in the community.",
+          "audioId": "yor-l036-v002"
+        },
+        {
+          "word": "báǹkì",
+          "translation": "bank",
+          "pronunciation": "bahn-kee",
+          "example": "Báǹkì náà sún mọ́ ọjà.",
+          "exampleTranslation": "The bank is near the market.",
+          "culturalNote": "Useful in everyday conversations about places in the community.",
+          "audioId": "yor-l036-v003"
+        },
+        {
+          "word": "ibùdó ọkọ̀",
+          "translation": "transport stop",
+          "pronunciation": "ee-boo-daw oh-kaw",
+          "example": "Ibùdó ọkọ̀ náà wà níwájú.",
+          "exampleTranslation": "The transport stop is in front.",
+          "culturalNote": "Useful in everyday conversations about places in the community.",
+          "audioId": "yor-l036-v004"
+        },
+        {
+          "word": "ọjà",
+          "translation": "market",
+          "pronunciation": "aw-jah",
+          "example": "Ọjà náà kún fún ènìyàn.",
+          "exampleTranslation": "The market is full of people.",
+          "culturalNote": "Useful in everyday conversations about places in the community.",
+          "audioId": "yor-l036-v005"
+        },
+        {
+          "word": "ilé iṣẹ́ ọlọ́pàá",
+          "translation": "police station",
+          "pronunciation": "ee-leh ee-sheh oh-law-pah-ah",
+          "example": "Ilé iṣẹ́ ọlọ́pàá wà níbẹ̀.",
+          "exampleTranslation": "The police station is there.",
+          "culturalNote": "Useful in everyday conversations about places in the community.",
+          "audioId": "yor-l036-v006"
+        },
+        {
+          "word": "ilé ìjọ́sìn",
+          "translation": "place of worship",
+          "pronunciation": "ee-leh ee-jaw-seen",
+          "example": "Wọ́n lọ sí ilé ìjọ́sìn.",
+          "exampleTranslation": "They went to the place of worship.",
+          "culturalNote": "Useful in everyday conversations about places in the community.",
+          "audioId": "yor-l036-v007"
+        },
+        {
+          "word": "ilé ìgbìmọ̀",
+          "translation": "council building",
+          "pronunciation": "ee-leh ee-gbee-maw",
+          "example": "Ilé ìgbìmọ̀ náà tóbi.",
+          "exampleTranslation": "The council building is large.",
+          "culturalNote": "Useful in everyday conversations about places in the community.",
+          "audioId": "yor-l036-v008"
+        },
+        {
+          "word": "wà lẹ́gbẹ̀ẹ́",
+          "translation": "to be beside",
+          "pronunciation": "wah leh-gbeh-eh",
+          "example": "Ilé náà wà lẹ́gbẹ̀ẹ́ báǹkì.",
+          "exampleTranslation": "The building is beside the bank.",
+          "culturalNote": "Useful in everyday conversations about places in the community.",
+          "audioId": "yor-l036-v009"
+        },
+        {
+          "word": "wà níwájú",
+          "translation": "to be in front",
+          "pronunciation": "wah nee-wah-joo",
+          "example": "Ọkọ̀ náà wà níwájú ilé.",
+          "exampleTranslation": "The vehicle is in front of the house.",
+          "culturalNote": "Useful in everyday conversations about places in the community.",
+          "audioId": "yor-l036-v010"
+        }
+      ],
+      "grammarPoints": [
+        {
+          "concept": "Locative expressions",
+          "explanation": "Use 'wà' to say where something is; add a location phrase such as 'níwájú' or 'lẹ́gbẹ̀ẹ́'.",
+          "examples": [
+            "Báǹkì náà wà lẹ́gbẹ̀ẹ́ ọjà. — The bank is beside the market.",
+            "Ilé ìwòsàn wà níbẹ̀. — The hospital is there."
+          ],
+          "pattern": "subject + wà + location"
+        },
+        {
+          "concept": "Asking where a place is",
+          "explanation": "Use 'Níbo ni ... wà?' to ask where a person or place is located.",
+          "examples": [
+            "Níbo ni báǹkì wà? — Where is the bank?",
+            "Níbo ni ilé ìwòsàn wà? — Where is the hospital?"
+          ],
+          "pattern": "Níbo ni + subject + wà?"
+        }
+      ],
+      "dialogue": [
+        {
+          "speaker": "Arìnrìn-àjò",
+          "text": "Ẹ jọ̀ọ́, níbo ni báǹkì wà?",
+          "translation": "Please, where is the bank?",
+          "audioContext": "Asking directions",
+          "audioId": "yor-l036-d001"
+        },
+        {
+          "speaker": "Olùgbé ibẹ̀",
+          "text": "Ó wà lẹ́gbẹ̀ẹ́ ọjà.",
+          "translation": "It is beside the market.",
+          "audioContext": "Giving directions",
+          "audioId": "yor-l036-d002"
+        },
+        {
+          "speaker": "Arìnrìn-àjò",
+          "text": "Ṣé ilé ìwòsàn tún wà ní agbègbè yìí?",
+          "translation": "Is there also a hospital in this area?",
+          "audioContext": "Asking about service",
+          "audioId": "yor-l036-d003"
+        },
+        {
+          "speaker": "Olùgbé ibẹ̀",
+          "text": "Bẹ́ẹ̀ ni, ó wà níwájú ibùdó ọkọ̀.",
+          "translation": "Yes, it is in front of the transport stop.",
+          "audioContext": "Locating a service",
+          "audioId": "yor-l036-d004"
+        },
+        {
+          "speaker": "Arìnrìn-àjò",
+          "text": "Ẹ ṣé gan-an fún ìrànlọ́wọ́ yín.",
+          "translation": "Thank you very much for your help.",
+          "audioContext": "Expressing thanks",
+          "audioId": "yor-l036-d005"
+        }
+      ],
+      "culturalNotes": [
+        {
+          "title": "Community services",
+          "content": "Knowing the names of public places helps when asking for directions or locating essential services. Place names may have local variants."
+        }
+      ],
+      "practiceExercises": [
+        {
+          "type": "multipleChoice",
+          "question": "What does 'ilé ìwòsàn' mean?",
+          "options": [
+            "hospital",
+            "library",
+            "bank",
+            "transport stop"
+          ],
+          "correctAnswer": 0,
+          "explanation": "'ilé ìwòsàn' means hospital."
+        },
+        {
+          "type": "multipleChoice",
+          "question": "Which word means 'market'?",
+          "options": [
+            "ilé ìwé ìkàwé",
+            "ọjà",
+            "ilé ìjọ́sìn",
+            "wà lẹ́gbẹ̀ẹ́"
+          ],
+          "correctAnswer": 1,
+          "explanation": "'ọjà' means market."
+        },
+        {
+          "type": "multipleChoice",
+          "question": "What does 'Ẹ jọ̀ọ́, níbo ni báǹkì wà?' mean?",
+          "options": [
+            "Please, where is the bank?",
+            "It is beside the market.",
+            "Is there also a hospital in this area?",
+            "Yes, it is in front of the transport stop."
+          ],
+          "correctAnswer": 0,
+          "explanation": "This is the opening line of the dialogue."
+        },
+        {
+          "type": "multipleChoice",
+          "question": "Which expression is used in this lesson's grammar pattern: Locative expressions?",
+          "options": [
+            "subject + wà + location",
+            "Níbo ni + subject + wà?",
+            "noun + noun",
+            "verb + subject"
+          ],
+          "correctAnswer": 0,
+          "explanation": "Use 'wà' to say where something is; add a location phrase such as 'níwájú' or 'lẹ́gbẹ̀ẹ́'."
+        },
+        {
+          "type": "multipleChoice",
+          "question": "Choose the correct meaning of 'wà níwájú'.",
+          "options": [
+            "to be beside",
+            "to be in front",
+            "council building",
+            "place of worship"
+          ],
+          "correctAnswer": 1,
+          "explanation": "'wà níwájú' means to be in front."
+        }
+      ],
+      "segmentCustomizations": {
+        "parent": {
+          "tips": [
+            "Practise the places in the community words together in everyday situations."
+          ]
+        },
+        "young": {
+          "tips": [
+            "Use the places in the community expressions in a short conversation."
+          ]
+        },
+        "pro": {
+          "tips": [
+            "Practise using this vocabulary in clear, polite conversations."
+          ]
+        },
+        "marriage": {
+          "tips": [
+            "Practise these expressions together during everyday activities."
+          ]
+        },
+        "nigeria": {
+          "tips": [
+            "Listen for regional variations when speaking with Yoruba speakers."
+          ]
+        }
+      },
+      "tips": [
+        "Say each new word aloud and pay attention to its tone marks.",
+        "Use the dialogue as a model, then change the details to make it your own.",
+        "Review the grammar pattern before attempting the practice questions."
+      ],
+      "prerequisites": [
+        "Complete Level 35"
+      ],
+      "unlocks": [
+        "Access to Level 37"
+      ],
+      "estimatedTime": "15-20 minutes",
+      "xpReward": 30,
+      "difficulty": "Intermediate",
+      "tags": [
+        "places-in-the-community",
+        "level-36"
+      ]
+    },
+    {
+      "level": 37,
+      "topic": "Plans and Responsibilities",
+      "subTopic": "Talking About What Needs to Be Done",
+      "title": "Level 37: Plans and Responsibilities",
+      "description": "Talk about plans, intentions, duties and things that must be done.",
+      "learningObjectives": [
+        "Describe future intentions",
+        "Express ability and obligation",
+        "Arrange simple plans"
+      ],
+      "vocabulary": [
+        {
+          "word": "èto",
+          "translation": "plan",
+          "pronunciation": "eh-taw",
+          "example": "Èto wa ti yí padà.",
+          "exampleTranslation": "Our plan has changed.",
+          "culturalNote": "Useful in everyday conversations about plans and responsibilities.",
+          "audioId": "yor-l037-v001"
+        },
+        {
+          "word": "ètò iṣẹ́",
+          "translation": "work plan",
+          "pronunciation": "eh-taw ee-sheh",
+          "example": "A ní ètò iṣẹ́ tuntun.",
+          "exampleTranslation": "We have a new work plan.",
+          "culturalNote": "Useful in everyday conversations about plans and responsibilities.",
+          "audioId": "yor-l037-v002"
+        },
+        {
+          "word": "ọ̀la",
+          "translation": "tomorrow",
+          "pronunciation": "aw-lah",
+          "example": "Màá dé lọ́la.",
+          "exampleTranslation": "I will arrive tomorrow.",
+          "culturalNote": "Useful in everyday conversations about plans and responsibilities.",
+          "audioId": "yor-l037-v003"
+        },
+        {
+          "word": "lọ́sẹ̀ tó ń bọ̀",
+          "translation": "next week",
+          "pronunciation": "law-sheh taw n baw",
+          "example": "A ó pàdé lọ́sẹ̀ tó ń bọ̀.",
+          "exampleTranslation": "We will meet next week.",
+          "culturalNote": "Useful in everyday conversations about plans and responsibilities.",
+          "audioId": "yor-l037-v004"
+        },
+        {
+          "word": "fẹ́",
+          "translation": "to want",
+          "pronunciation": "feh",
+          "example": "Mo fẹ́ lọ sílé.",
+          "exampleTranslation": "I want to go home.",
+          "culturalNote": "Useful in everyday conversations about plans and responsibilities.",
+          "audioId": "yor-l037-v005"
+        },
+        {
+          "word": "lè",
+          "translation": "can / be able to",
+          "pronunciation": "leh",
+          "example": "Ó lè ṣe é.",
+          "exampleTranslation": "He or she can do it.",
+          "culturalNote": "Useful in everyday conversations about plans and responsibilities.",
+          "audioId": "yor-l037-v006"
+        },
+        {
+          "word": "gbọ́dọ̀",
+          "translation": "must / have to",
+          "pronunciation": "gbaw-daw",
+          "example": "A gbọ́dọ̀ tètè dé.",
+          "exampleTranslation": "We must arrive early.",
+          "culturalNote": "Useful in everyday conversations about plans and responsibilities.",
+          "audioId": "yor-l037-v007"
+        },
+        {
+          "word": "nílò",
+          "translation": "to need",
+          "pronunciation": "nee-law",
+          "example": "Mo nílò ìrànlọ́wọ́ rẹ.",
+          "exampleTranslation": "I need your help.",
+          "culturalNote": "Useful in everyday conversations about plans and responsibilities.",
+          "audioId": "yor-l037-v008"
+        },
+        {
+          "word": "ṣètò",
+          "translation": "to arrange / organize",
+          "pronunciation": "sheh-taw",
+          "example": "Ẹ jẹ́ ká ṣètò ìpàdé.",
+          "exampleTranslation": "Let us arrange a meeting.",
+          "culturalNote": "Useful in everyday conversations about plans and responsibilities.",
+          "audioId": "yor-l037-v009"
+        },
+        {
+          "word": "ṣe tán",
+          "translation": "to finish doing",
+          "pronunciation": "sheh tahn",
+          "example": "Mo fẹ́ ṣe iṣẹ́ náà tán.",
+          "exampleTranslation": "I want to finish the work.",
+          "culturalNote": "Useful in everyday conversations about plans and responsibilities.",
+          "audioId": "yor-l037-v010"
+        }
+      ],
+      "grammarPoints": [
+        {
+          "concept": "Future intention with 'máa'",
+          "explanation": "Use 'máa' before a verb to express an intended or expected future action.",
+          "examples": [
+            "Màá lọ lọ́la. — I will go tomorrow.",
+            "A ó pàdé lọ́sẹ̀ tó ń bọ̀. — We will meet next week."
+          ],
+          "pattern": "subject + máa / ó + verb"
+        },
+        {
+          "concept": "Ability, desire and obligation",
+          "explanation": "Use 'lè' for ability, 'fẹ́' for wanting, and 'gbọ́dọ̀' for obligation before the main verb.",
+          "examples": [
+            "Mo lè ṣe é. — I can do it.",
+            "A gbọ́dọ̀ ṣiṣẹ́. — We must work."
+          ],
+          "pattern": "subject + modal + verb"
+        }
+      ],
+      "dialogue": [
+        {
+          "speaker": "Bísí",
+          "text": "Kí ni èto rẹ fún lọ́la?",
+          "translation": "What is your plan for tomorrow?",
+          "audioContext": "Asking about plans",
+          "audioId": "yor-l037-d001"
+        },
+        {
+          "speaker": "Adé",
+          "text": "Mo fẹ́ lọ sí ọjà ní òwúrọ̀.",
+          "translation": "I want to go to the market in the morning.",
+          "audioContext": "Stating intention",
+          "audioId": "yor-l037-d002"
+        },
+        {
+          "speaker": "Bísí",
+          "text": "Ṣé o lè dé síbí ní ọ̀sán?",
+          "translation": "Can you get here in the afternoon?",
+          "audioContext": "Checking availability",
+          "audioId": "yor-l037-d003"
+        },
+        {
+          "speaker": "Adé",
+          "text": "Bẹ́ẹ̀ ni, ṣùgbọ́n mo gbọ́dọ̀ parí iṣẹ́ mi kọ́kọ́.",
+          "translation": "Yes, but I must finish my work first.",
+          "audioContext": "Explaining obligation",
+          "audioId": "yor-l037-d004"
+        },
+        {
+          "speaker": "Bísí",
+          "text": "Ó dára. Ẹ jẹ́ ká pàdé ní agogo mẹ́ta.",
+          "translation": "Good. Let us meet at three o'clock.",
+          "audioContext": "Arranging meeting",
+          "audioId": "yor-l037-d005"
+        }
+      ],
+      "culturalNotes": [
+        {
+          "title": "Making plans",
+          "content": "Future plans are often discussed with time expressions such as 'ọ̀la' and 'lọ́sẹ̀ tó ń bọ̀'. The level distinguishes desire, ability and obligation."
+        }
+      ],
+      "practiceExercises": [
+        {
+          "type": "multipleChoice",
+          "question": "What does 'èto' mean?",
+          "options": [
+            "plan",
+            "work plan",
+            "tomorrow",
+            "next week"
+          ],
+          "correctAnswer": 0,
+          "explanation": "'èto' means plan."
+        },
+        {
+          "type": "multipleChoice",
+          "question": "Which word means 'to want'?",
+          "options": [
+            "ètò iṣẹ́",
+            "fẹ́",
+            "gbọ́dọ̀",
+            "ṣètò"
+          ],
+          "correctAnswer": 1,
+          "explanation": "'fẹ́' means to want."
+        },
+        {
+          "type": "multipleChoice",
+          "question": "What does 'Kí ni èto rẹ fún lọ́la?' mean?",
+          "options": [
+            "What is your plan for tomorrow?",
+            "I want to go to the market in the morning.",
+            "Can you get here in the afternoon?",
+            "Yes, but I must finish my work first."
+          ],
+          "correctAnswer": 0,
+          "explanation": "This is the opening line of the dialogue."
+        },
+        {
+          "type": "multipleChoice",
+          "question": "Which expression is used in this lesson's grammar pattern: Future intention with 'máa'?",
+          "options": [
+            "subject + máa / ó + verb",
+            "subject + modal + verb",
+            "noun + noun",
+            "verb + subject"
+          ],
+          "correctAnswer": 0,
+          "explanation": "Use 'máa' before a verb to express an intended or expected future action."
+        },
+        {
+          "type": "multipleChoice",
+          "question": "Choose the correct meaning of 'ṣe tán'.",
+          "options": [
+            "to arrange / organize",
+            "to finish doing",
+            "to need",
+            "must / have to"
+          ],
+          "correctAnswer": 1,
+          "explanation": "'ṣe tán' means to finish doing."
+        }
+      ],
+      "segmentCustomizations": {
+        "parent": {
+          "tips": [
+            "Practise the plans and responsibilities words together in everyday situations."
+          ]
+        },
+        "young": {
+          "tips": [
+            "Use the plans and responsibilities expressions in a short conversation."
+          ]
+        },
+        "pro": {
+          "tips": [
+            "Practise using this vocabulary in clear, polite conversations."
+          ]
+        },
+        "marriage": {
+          "tips": [
+            "Practise these expressions together during everyday activities."
+          ]
+        },
+        "nigeria": {
+          "tips": [
+            "Listen for regional variations when speaking with Yoruba speakers."
+          ]
+        }
+      },
+      "tips": [
+        "Say each new word aloud and pay attention to its tone marks.",
+        "Use the dialogue as a model, then change the details to make it your own.",
+        "Review the grammar pattern before attempting the practice questions."
+      ],
+      "prerequisites": [
+        "Complete Level 36"
+      ],
+      "unlocks": [
+        "Access to Level 38"
+      ],
+      "estimatedTime": "15-20 minutes",
+      "xpReward": 30,
+      "difficulty": "Intermediate",
+      "tags": [
+        "plans-and-responsibilities",
+        "level-37"
+      ]
+    },
+    {
+      "level": 38,
+      "topic": "Comparing and Describing",
+      "subTopic": "Making Comparisons",
+      "title": "Level 38: Comparing and Describing",
+      "description": "Compare people, objects and experiences using simple descriptive language.",
+      "learningObjectives": [
+        "Describe size, length and speed",
+        "Compare two things",
+        "Use common comparative patterns"
+      ],
+      "vocabulary": [
+        {
+          "word": "dára",
+          "translation": "good / well",
+          "pronunciation": "dah-rah",
+          "example": "Iṣẹ́ rẹ dára.",
+          "exampleTranslation": "Your work is good.",
+          "culturalNote": "Useful in everyday conversations about comparing and describing.",
+          "audioId": "yor-l038-v001"
+        },
+        {
+          "word": "burú",
+          "translation": "bad",
+          "pronunciation": "boo-roo",
+          "example": "Ojú ọjọ́ burú lónìí.",
+          "exampleTranslation": "The weather is bad today.",
+          "culturalNote": "Useful in everyday conversations about comparing and describing.",
+          "audioId": "yor-l038-v002"
+        },
+        {
+          "word": "ga",
+          "translation": "tall / high",
+          "pronunciation": "gah",
+          "example": "Ilé yìí ga.",
+          "exampleTranslation": "This building is tall.",
+          "culturalNote": "Useful in everyday conversations about comparing and describing.",
+          "audioId": "yor-l038-v003"
+        },
+        {
+          "word": "kúrú",
+          "translation": "short",
+          "pronunciation": "koo-roo",
+          "example": "Ọ̀nà yìí kúrú.",
+          "exampleTranslation": "This route is short.",
+          "culturalNote": "Useful in everyday conversations about comparing and describing.",
+          "audioId": "yor-l038-v004"
+        },
+        {
+          "word": "gùn",
+          "translation": "long",
+          "pronunciation": "goon",
+          "example": "Ọ̀nà yẹn gùn.",
+          "exampleTranslation": "That road is long.",
+          "culturalNote": "Useful in everyday conversations about comparing and describing.",
+          "audioId": "yor-l038-v005"
+        },
+        {
+          "word": "yára",
+          "translation": "fast / quickly",
+          "pronunciation": "yah-rah",
+          "example": "Ọkọ̀ náà ń lọ yára.",
+          "exampleTranslation": "The vehicle is moving fast.",
+          "culturalNote": "Useful in everyday conversations about comparing and describing.",
+          "audioId": "yor-l038-v006"
+        },
+        {
+          "word": "lọ́ra",
+          "translation": "slow / slowly",
+          "pronunciation": "law-rah",
+          "example": "Ó ń rìn lọ́ra.",
+          "exampleTranslation": "He or she is walking slowly.",
+          "culturalNote": "Useful in everyday conversations about comparing and describing.",
+          "audioId": "yor-l038-v007"
+        },
+        {
+          "word": "dọ́gba",
+          "translation": "to be equal / same",
+          "pronunciation": "daw-gbah",
+          "example": "Àwọn méjèèjì dọ́gba.",
+          "exampleTranslation": "The two are equal.",
+          "culturalNote": "Useful in everyday conversations about comparing and describing.",
+          "audioId": "yor-l038-v008"
+        },
+        {
+          "word": "jù",
+          "translation": "to exceed / be more",
+          "pronunciation": "joo",
+          "example": "Èyí dára jù.",
+          "exampleTranslation": "This one is better.",
+          "culturalNote": "Useful in everyday conversations about comparing and describing.",
+          "audioId": "yor-l038-v009"
+        },
+        {
+          "word": "bíi",
+          "translation": "like / similar to",
+          "pronunciation": "bee-ee",
+          "example": "Ó dà bíi bàbá rẹ̀.",
+          "exampleTranslation": "He or she looks like their father.",
+          "culturalNote": "Useful in everyday conversations about comparing and describing.",
+          "audioId": "yor-l038-v010"
+        }
+      ],
+      "grammarPoints": [
+        {
+          "concept": "Adjectives in descriptions",
+          "explanation": "A descriptive word can follow the noun or appear after 'jẹ́' in a statement.",
+          "examples": [
+            "Ilé náà ga. — The building is tall.",
+            "Iṣẹ́ náà dára. — The work is good."
+          ],
+          "pattern": "noun + adjective"
+        },
+        {
+          "concept": "Comparing with 'jù ... lọ'",
+          "explanation": "Use 'jù ... lọ' to say that one thing is more than another in a comparison.",
+          "examples": [
+            "Adé ga ju Bísí lọ. — Ade is taller than Bisi.",
+            "Èyí dára ju èyẹn lọ. — This is better than that."
+          ],
+          "pattern": "A + adjective + jù + B + lọ"
         }
       ],
       "dialogue": [
         {
           "speaker": "Adé",
-          "text": "Ṣé o fẹ́ràn ẹ̀bà?",
-          "translation": "Do you like eba?",
-          "audioContext": "Asking about food preference",
-          "audioId": "yor-l023-d001"
+          "text": "Èwo ni o fẹ́, ọkọ̀ yìí tàbí èyẹn?",
+          "translation": "Which do you prefer, this vehicle or that one?",
+          "audioContext": "Comparing options",
+          "audioId": "yor-l038-d001"
         },
         {
           "speaker": "Bísí",
-          "text": "Bẹ́ẹ̀ ni, mo fẹ́ràn ẹ̀bà púpọ̀, àmọ́ mo kórìíra ẹ̀fọ́.",
-          "translation": "Yes, I like eba a lot, but I hate vegetables.",
-          "audioContext": "Expressing like and dislike",
-          "audioId": "yor-l023-d002"
+          "text": "Èyí dára, ṣùgbọ́n èyẹn yára ju u lọ.",
+          "translation": "This one is good, but that one is faster.",
+          "audioContext": "Making comparison",
+          "audioId": "yor-l038-d002"
         },
         {
           "speaker": "Adé",
-          "text": "Kí ló dé tí o kórìíra ẹ̀fọ́?",
-          "translation": "Why do you hate vegetables?",
-          "audioContext": "Asking reason",
-          "audioId": "yor-l023-d003"
+          "text": "Ṣé ó tún tóbi ju èyí lọ?",
+          "translation": "Is it also bigger than this one?",
+          "audioContext": "Asking comparison",
+          "audioId": "yor-l038-d003"
         },
         {
           "speaker": "Bísí",
-          "text": "Kò dùn mí, ó ń korò. Mo fẹ́ràn ata jù.",
-          "translation": "I don't like them, they're bitter. I prefer pepper.",
-          "audioContext": "Explaining preference",
-          "audioId": "yor-l023-d004"
+          "text": "Bẹ́ẹ̀ ni. Ṣùgbọ́n èyí kúrú sí i.",
+          "translation": "Yes. But this one is shorter.",
+          "audioContext": "Adding detail",
+          "audioId": "yor-l038-d004"
         },
         {
           "speaker": "Adé",
-          "text": "Èmi náà fẹ́ràn ata, ṣùgbọ́n kò dùn mí tí ó bá pọ̀ jù.",
-          "translation": "I also like pepper, but I don't like it when it's too much.",
-          "audioContext": "Sharing preference",
-          "audioId": "yor-l023-d005"
+          "text": "Ó dáa, ẹ jẹ́ ká yan èyí tó bá wa mu.",
+          "translation": "All right, let us choose the one that suits us.",
+          "audioContext": "Making decision",
+          "audioId": "yor-l038-d005"
         }
       ],
       "culturalNotes": [
         {
-          "title": "Food Preferences",
-          "content": "Food is central to Yoruba culture. Expressing likes and dislikes about food is common in conversations. 'Wàhálà' is often used to describe any bothersome situation, not just food."
-        },
-        {
-          "title": "Politeness in Dislikes",
-          "content": "When offered food you don't like, it's polite to say 'Kò dùn mí' rather than 'Mo kórìíra', which is too strong. A gentle refusal is appreciated."
+          "title": "Describing and comparing",
+          "content": "Comparisons are useful when choosing between objects, routes or services. Pay attention to the full 'jù ... lọ' construction."
         }
       ],
       "practiceExercises": [
         {
           "type": "multipleChoice",
-          "question": "How do you say 'I like' (mild) in Yoruba?",
+          "question": "What does 'dára' mean?",
           "options": [
-            "Mo fẹ́ràn",
-            "Mo nífẹ̀ẹ́",
-            "Mo kórìíra",
-            "Kò dùn mí"
+            "good / well",
+            "bad",
+            "tall / high",
+            "short"
           ],
           "correctAnswer": 0,
-          "explanation": "'Mo fẹ́ràn' is the common way to say 'I like'."
+          "explanation": "'dára' means good / well."
         },
         {
           "type": "multipleChoice",
-          "question": "What does 'Mo kórìíra' mean?",
+          "question": "Which word means 'long'?",
           "options": [
-            "I love",
-            "I like",
-            "I hate",
-            "I don't mind"
-          ],
-          "correctAnswer": 2,
-          "explanation": "'Mo kórìíra' means I hate."
-        },
-        {
-          "type": "multipleChoice",
-          "question": "How do you express a mild dislike, like 'I don't like it'?",
-          "options": [
-            "Kò dùn mí",
-            "Mo fẹ́ràn",
-            "Mo nífẹ̀ẹ́",
-            "Wàhálà"
-          ],
-          "correctAnswer": 0,
-          "explanation": "'Kò dùn mí' is a mild way to say it doesn't please me."
-        },
-        {
-          "type": "multipleChoice",
-          "question": "What does 'wàhálà' mean?",
-          "options": [
-            "Peace",
-            "Trouble",
-            "Food",
-            "Love"
+            "burú",
+            "gùn",
+            "lọ́ra",
+            "jù"
           ],
           "correctAnswer": 1,
-          "explanation": "'Wàhálà' means trouble or stress."
+          "explanation": "'gùn' means long."
         },
         {
           "type": "multipleChoice",
-          "question": "How do you say 'I prefer yam'?",
+          "question": "What does 'Èwo ni o fẹ́, ọkọ̀ yìí tàbí èyẹn?' mean?",
           "options": [
-            "Mo fẹ́ràn iṣu jù",
-            "Mo kórìíra iṣu",
-            "Iṣu dára",
-            "Mo fẹ́ iṣu"
+            "Which do you prefer, this vehicle or that one?",
+            "This one is good, but that one is faster.",
+            "Is it also bigger than this one?",
+            "Yes. But this one is shorter."
           ],
           "correctAnswer": 0,
-          "explanation": "'Jù lọ' indicates preference: 'I like yam more'."
+          "explanation": "This is the opening line of the dialogue."
+        },
+        {
+          "type": "multipleChoice",
+          "question": "Which expression is used in this lesson's grammar pattern: Adjectives in descriptions?",
+          "options": [
+            "noun + adjective",
+            "A + adjective + jù + B + lọ",
+            "noun + noun",
+            "verb + subject"
+          ],
+          "correctAnswer": 0,
+          "explanation": "A descriptive word can follow the noun or appear after 'jẹ́' in a statement."
+        },
+        {
+          "type": "multipleChoice",
+          "question": "Choose the correct meaning of 'bíi'.",
+          "options": [
+            "to exceed / be more",
+            "like / similar to",
+            "to be equal / same",
+            "slow / slowly"
+          ],
+          "correctAnswer": 1,
+          "explanation": "'bíi' means like / similar to."
         }
       ],
       "segmentCustomizations": {
         "parent": {
           "tips": [
-            "Ask children what they like/dislike in Yoruba – it builds vocabulary and emotional expression."
+            "Practise the comparing and describing words together in everyday situations."
           ]
         },
         "young": {
           "tips": [
-            "Use these phrases to talk about your favorite music, food, or activities."
+            "Use the comparing and describing expressions in a short conversation."
           ]
         },
         "pro": {
           "tips": [
-            "In meetings, you can say 'Kò dùn mí' to politely disagree with a proposal."
+            "Practise using this vocabulary in clear, polite conversations."
           ]
         },
         "marriage": {
           "tips": [
-            "Share your preferences with your spouse – it helps in planning meals and activities."
+            "Practise these expressions together during everyday activities."
           ]
         },
         "nigeria": {
           "tips": [
-            "When offered food, it's good to know how to politely refuse something you don't like."
+            "Listen for regional variations when speaking with Yoruba speakers."
           ]
         }
       },
       "tips": [
-        "Use 'púpọ̀' (very) to intensify: 'Mo fẹ́ràn púpọ̀'.",
-        "'Wàhálà' is a versatile word – you can say 'Má ṣe wàhálà' (don't cause trouble)."
+        "Say each new word aloud and pay attention to its tone marks.",
+        "Use the dialogue as a model, then change the details to make it your own.",
+        "Review the grammar pattern before attempting the practice questions."
       ],
       "prerequisites": [
-        "Complete Level 22: Questions"
+        "Complete Level 37"
       ],
       "unlocks": [
-        "Access to Level 24: Gossip"
+        "Access to Level 39"
       ],
       "estimatedTime": "15-20 minutes",
-      "xpReward": 25,
+      "xpReward": 30,
       "difficulty": "Intermediate",
       "tags": [
-        "preferences",
-        "likes",
-        "dislikes",
-        "level-23"
+        "comparing-and-describing",
+        "level-38"
       ]
     },
     {
-      "level": 24,
-      "topic": "Gossip",
-      "subTopic": "Small Talk and Gossip",
-      "title": "Level 24: Gossip",
-      "description": "Small talk vocabulary: 'Did you hear?' 'Who told you?' 'Keep it between us.' Etiquette of secret‑keeping.",
+      "level": 39,
+      "topic": "Solving Everyday Problems",
+      "subTopic": "Explaining What Went Wrong",
+      "title": "Level 39: Solving Everyday Problems",
+      "description": "Explain a simple problem, ask for help and discuss a possible solution.",
       "learningObjectives": [
-        "Use phrases for sharing and receiving news",
-        "Understand gossip etiquette",
-        "Promise discretion"
+        "Describe common problems",
+        "Ask for and offer help",
+        "Explain a simple solution"
       ],
       "vocabulary": [
         {
-          "word": "Ṣé o gbọ́?",
-          "translation": "Did you hear?",
-          "pronunciation": "shay oh gboh",
-          "example": "Ṣé o gbọ́ ohun tó ṣẹlẹ̀ lánàá?",
-          "culturalNote": "Common opener for gossip.",
-          "audioId": "yor-l024-v001"
+          "word": "ìṣòro",
+          "translation": "problem",
+          "pronunciation": "ee-shaw-raw",
+          "example": "Mo ní ìṣòro kan.",
+          "exampleTranslation": "I have a problem.",
+          "culturalNote": "Useful in everyday conversations about solving everyday problems.",
+          "audioId": "yor-l039-v001"
         },
         {
-          "word": "Ta ló sọ fún ọ?",
-          "translation": "Who told you?",
-          "pronunciation": "tah loh soh foon oh",
-          "example": "Ta ló sọ fún ọ? – Ẹnìkan ló sọ.",
-          "culturalNote": "Asking the source of gossip.",
-          "audioId": "yor-l024-v002"
+          "word": "ojútùú",
+          "translation": "solution",
+          "pronunciation": "oh-joo-too-oo",
+          "example": "A nílò ojútùú.",
+          "exampleTranslation": "We need a solution.",
+          "culturalNote": "Useful in everyday conversations about solving everyday problems.",
+          "audioId": "yor-l039-v002"
         },
         {
-          "word": "Jẹ́ kí ó wà láàárín wa",
-          "translation": "Let it be between us / Keep it between us",
-          "pronunciation": "jeh kee oh wah lah-ah-reen wah",
-          "example": "Jẹ́ kí ó wà láàárín wa, má sọ fún ẹlòmíì.",
-          "culturalNote": "Pleading for secrecy.",
-          "audioId": "yor-l024-v003"
+          "word": "ràn lọ́wọ́",
+          "translation": "to help",
+          "pronunciation": "rahn law-waw",
+          "example": "Jọ̀wọ́, ràn mí lọ́wọ́.",
+          "exampleTranslation": "Please help me.",
+          "culturalNote": "Useful in everyday conversations about solving everyday problems.",
+          "audioId": "yor-l039-v003"
         },
         {
-          "word": "Má sọ fún ẹnikẹ́ni",
-          "translation": "Don't tell anyone",
-          "pronunciation": "mah soh foon eh-nee-keh-nee",
-          "example": "Má sọ fún ẹnikẹ́ni, àdìrẹ́ ni.",
-          "culturalNote": "Emphasizing confidentiality.",
-          "audioId": "yor-l024-v004"
+          "word": "bàjẹ́",
+          "translation": "to be damaged / broken",
+          "pronunciation": "bah-jeh",
+          "example": "Fóònù mi bàjẹ́.",
+          "exampleTranslation": "My phone is damaged.",
+          "culturalNote": "Useful in everyday conversations about solving everyday problems.",
+          "audioId": "yor-l039-v004"
         },
         {
-          "word": "Àdìrẹ́",
-          "translation": "Secret",
-          "pronunciation": "ah-dee-reh",
-          "example": "Ó jẹ́ àdìrẹ́ wa.",
-          "culturalNote": "Also the name of a cloth; here it means secret.",
-          "audioId": "yor-l024-v005"
+          "word": "sọnù",
+          "translation": "to get lost / missing",
+          "pronunciation": "saw-noo",
+          "example": "Bọ́tìnì mi sọnù.",
+          "exampleTranslation": "My button is missing.",
+          "culturalNote": "Useful in everyday conversations about solving everyday problems.",
+          "audioId": "yor-l039-v005"
         },
         {
-          "word": "Ó ṣẹlẹ̀ báyìí…",
-          "translation": "It happened like this…",
-          "pronunciation": "oh sheh-leh bah-yee",
-          "example": "Ó ṣẹlẹ̀ báyìí, jẹ́ kí n sọ fún ọ.",
-          "culturalNote": "Starting a story.",
-          "audioId": "yor-l024-v006"
+          "word": "túnṣe",
+          "translation": "to repair / fix",
+          "pronunciation": "toon-sheh",
+          "example": "Ta ni yóò tún un ṣe?",
+          "exampleTranslation": "Who will fix it?",
+          "culturalNote": "Useful in everyday conversations about solving everyday problems.",
+          "audioId": "yor-l039-v006"
         },
         {
-          "word": "Ó jẹ́ òótọ́?",
-          "translation": "Is it true?",
-          "pronunciation": "oh jeh oh-oh-toh",
-          "example": "Ó jẹ́ òótọ́ pé ó fẹ́ fẹ́?",
-          "culturalNote": "Seeking confirmation.",
-          "audioId": "yor-l024-v007"
+          "word": "ṣàlàyé",
+          "translation": "to explain",
+          "pronunciation": "shah-lah-yeh",
+          "example": "Jọ̀wọ́, ṣàlàyé rẹ̀.",
+          "exampleTranslation": "Please explain it.",
+          "culturalNote": "Useful in everyday conversations about solving everyday problems.",
+          "audioId": "yor-l039-v007"
         },
         {
-          "word": "Ọ̀rọ̀ yìí kò ní jáde",
-          "translation": "This matter will not get out",
-          "pronunciation": "oh-roh yee koh nee jah-deh",
-          "example": "Ọ̀rọ̀ yìí kò ní jáde lá ẹnu mi.",
-          "culturalNote": "Pledging secrecy.",
-          "audioId": "yor-l024-v008"
+          "word": "gbìyànjú",
+          "translation": "to try",
+          "pronunciation": "gbee-yahn-joo",
+          "example": "Mo máa gbìyànjú lẹ́ẹ̀kan sí i.",
+          "exampleTranslation": "I will try again.",
+          "culturalNote": "Useful in everyday conversations about solving everyday problems.",
+          "audioId": "yor-l039-v008"
         },
         {
-          "word": "Gbé e fún mi",
-          "translation": "Give me the scoop / Tell me",
-          "pronunciation": "gbeh eh foon mee",
-          "example": "Gbé e fún mi, kí ló ṣẹlẹ̀?",
-          "audioContext": "Informal way to ask for news",
-          "audioId": "yor-l024-v009"
+          "word": "ṣàyẹ̀wò",
+          "translation": "to check / examine",
+          "pronunciation": "shah-yeh-waw",
+          "example": "Ẹ ṣàyẹ̀wò fóònù náà.",
+          "exampleTranslation": "Please check the phone.",
+          "culturalNote": "Useful in everyday conversations about solving everyday problems.",
+          "audioId": "yor-l039-v009"
         },
         {
-          "word": "Ẹnu mi á dí",
-          "translation": "My mouth will be sealed (I won't tell)",
-          "pronunciation": "eh-noo mee ah dee",
-          "example": "Ẹnu mi á dí, má ṣàníyàn.",
-          "culturalNote": "Metaphor for keeping quiet.",
-          "audioId": "yor-l024-v010"
+          "word": "parí",
+          "translation": "to finish / end",
+          "pronunciation": "pah-ree",
+          "example": "A parí iṣẹ́ náà.",
+          "exampleTranslation": "We finished the work.",
+          "culturalNote": "Useful in everyday conversations about solving everyday problems.",
+          "audioId": "yor-l039-v010"
         }
       ],
       "grammarPoints": [
         {
-          "concept": "Reported Speech with 'pé'",
-          "explanation": "Use 'pé' to introduce reported statements or questions.",
+          "concept": "Describing a problem",
+          "explanation": "Use a short statement to identify what happened, then add a request for help.",
           "examples": [
-            "Ó sọ pé ó lọ – He said that he went.",
-            "Ṣé o gbọ́ pé ó ṣẹlẹ̀? – Did you hear that it happened?"
+            "Mo ní ìṣòro kan. — I have a problem.",
+            "Jọ̀wọ́, ràn mí lọ́wọ́. — Please help me."
           ],
-          "pattern": "Verb + pé + clause"
+          "pattern": "statement + request"
         },
         {
-          "concept": "Negative Commands with 'má'",
-          "explanation": "Use 'má' before a verb to form a negative command.",
+          "concept": "Connecting ideas",
+          "explanation": "Use 'ṣùgbọ́n' (but) to contrast two related statements.",
           "examples": [
-            "Má sọ fún ẹnikẹ́ni – Don't tell anyone.",
-            "Má ṣe bẹ́ẹ̀ – Don't do that."
+            "Mo gbìyànjú, ṣùgbọ́n kò ṣiṣẹ́. — I tried, but it did not work.",
+            "Ó bàjẹ́, ṣùgbọ́n a lè tún un ṣe. — It is damaged, but we can repair it."
           ],
-          "pattern": "Má + verb"
-        }
-      ],
-      "dialogue": [
-        {
-          "speaker": "Kẹ́hìndé",
-          "text": "Ṣé o gbọ́ ohun tó ṣẹlẹ̀ lánàá?",
-          "translation": "Did you hear what happened yesterday?",
-          "audioContext": "Starting gossip",
-          "audioId": "yor-l024-d001"
-        },
-        {
-          "speaker": "Táyé",
-          "text": "Rárá, kí ló ṣẹlẹ̀? Ta ló sọ fún ọ?",
-          "translation": "No, what happened? Who told you?",
-          "audioContext": "Eager to hear",
-          "audioId": "yor-l024-d002"
-        },
-        {
-          "speaker": "Kẹ́hìndé",
-          "text": "Mo rí i lójú mi. Ṣùgbọ́n jẹ́ kí ó wà láàárín wa.",
-          "translation": "I saw it with my eyes. But let it stay between us.",
-          "audioContext": "Asking for secrecy",
-          "audioId": "yor-l024-d003"
-        },
-        {
-          "speaker": "Táyé",
-          "text": "Ó dára, ẹnu mi á dí. Sọ fún mi.",
-          "translation": "Okay, my mouth is sealed. Tell me.",
-          "audioContext": "Promising secrecy",
-          "audioId": "yor-l024-d004"
-        },
-        {
-          "speaker": "Kẹ́hìndé",
-          "text": "Ó ṣẹlẹ̀ báyìí… Adé ti fẹ́ ìyàwó!",
-          "translation": "It happened like this… Ade has gotten married!",
-          "audioContext": "Revealing news",
-          "audioId": "yor-l024-d005"
-        },
-        {
-          "speaker": "Táyé",
-          "text": "Ó jẹ́ òótọ́? Ọlọ́run!",
-          "translation": "Is it true? Oh my God!",
-          "audioContext": "Reacting",
-          "audioId": "yor-l024-d006"
-        }
-      ],
-      "culturalNotes": [
-        {
-          "title": "Gossip as Social Bonding",
-          "content": "In Yoruba culture, sharing news (gist) is a way to bond. However, there is an etiquette: secrets are respected, and betraying trust can damage relationships."
-        },
-        {
-          "title": "The Role of Proverbs",
-          "content": "Gossip often includes proverbs to soften the message or add wisdom. For example, 'Ọ̀rọ̀ tí a bá sọ di àdìrẹ́' (a word spoken becomes a secret)."
-        }
-      ],
-      "practiceExercises": [
-        {
-          "type": "multipleChoice",
-          "question": "How do you ask 'Did you hear?' in Yoruba?",
-          "options": [
-            "Ṣé o gbọ́?",
-            "Ṣé o rí?",
-            "Ṣé o mọ̀?",
-            "Ṣé o lọ?"
-          ],
-          "correctAnswer": 0,
-          "explanation": "'Ṣé o gbọ́?' is the common way to ask if someone heard news."
-        },
-        {
-          "type": "multipleChoice",
-          "question": "What does 'Jẹ́ kí ó wà láàárín wa' mean?",
-          "options": [
-            "Tell everyone",
-            "Keep it between us",
-            "It's a secret",
-            "I don't know"
-          ],
-          "correctAnswer": 1,
-          "explanation": "It means 'let it be between us'."
-        },
-        {
-          "type": "multipleChoice",
-          "question": "How do you ask 'Who told you?'",
-          "options": [
-            "Kí ló sọ?",
-            "Ta ló sọ fún ọ?",
-            "Níbo ló sọ?",
-            "Báwo ló ṣe sọ?"
-          ],
-          "correctAnswer": 1,
-          "explanation": "'Ta ló sọ fún ọ?' directly asks who told you."
-        },
-        {
-          "type": "multipleChoice",
-          "question": "What does 'ẹnu mi á dí' mean?",
-          "options": [
-            "I will speak",
-            "My mouth is sealed",
-            "I am hungry",
-            "I am surprised"
-          ],
-          "correctAnswer": 1,
-          "explanation": "It's a metaphor for keeping a secret."
-        },
-        {
-          "type": "multipleChoice",
-          "question": "How do you say 'Don't tell anyone'?",
-          "options": [
-            "Sọ fún gbogbo ènìyàn",
-            "Má sọ fún ẹnikẹ́ni",
-            "Fún mi ní ìrànlọ́wọ́",
-            "Jẹ́ kí a gbọ́"
-          ],
-          "correctAnswer": 1,
-          "explanation": "'Má sọ fún ẹnikẹ́ni' is the correct negative command."
-        }
-      ],
-      "segmentCustomizations": {
-        "parent": {
-          "tips": [
-            "Teach children the importance of keeping promises and not spreading harmful gossip."
-          ]
-        },
-        "young": {
-          "tips": [
-            "When sharing juicy news, always add 'Jẹ́ kí ó wà láàárín wa' to show you trust the person."
-          ]
-        },
-        "pro": {
-          "tips": [
-            "In the workplace, be cautious with gossip. Use these phrases only with trusted colleagues."
-          ]
-        },
-        "marriage": {
-          "tips": [
-            "Between spouses, secrets should be minimal, but these phrases can be used playfully."
-          ]
-        },
-        "nigeria": {
-          "tips": [
-            "Gossip is part of social life, but knowing how to politely ask for secrecy is key."
-          ]
-        }
-      },
-      "tips": [
-        "If you want to stress secrecy, say 'Àdìrẹ́ ni' (it's a secret).",
-        "Be careful: gossip can harm – use these phrases responsibly."
-      ],
-      "prerequisites": [
-        "Complete Level 23: Preferences"
-      ],
-      "unlocks": [
-        "Access to Level 25: Mood"
-      ],
-      "estimatedTime": "15-20 minutes",
-      "xpReward": 25,
-      "difficulty": "Intermediate",
-      "tags": [
-        "gossip",
-        "secrets",
-        "level-24"
-      ]
-    },
-    {
-      "level": 25,
-      "topic": "Mood",
-      "subTopic": "Emotions and Moods",
-      "title": "Level 25: Mood",
-      "description": "Emotions: happiness, anger, sadness, confusion. 'I am annoyed,' 'Don’t worry me,' 'I am just laughing.'",
-      "learningObjectives": [
-        "Express various emotions",
-        "Ask about someone's mood",
-        "Respond to emotional expressions"
-      ],
-      "vocabulary": [
-        {
-          "word": "Inú mi dùn",
-          "translation": "I am happy",
-          "pronunciation": "ee-noo mee doon",
-          "example": "Inú mi dùn láti rí ọ.",
-          "culturalNote": "Literally 'my inside is sweet'.",
-          "audioId": "yor-l025-v001"
-        },
-        {
-          "word": "Inú mi bí",
-          "translation": "I am angry",
-          "pronunciation": "ee-noo mee bee",
-          "example": "Má bínú, inú mi bí.",
-          "culturalNote": "'Inú bí' means anger.",
-          "audioId": "yor-l025-v002"
-        },
-        {
-          "word": "Ọkàn mi bàjẹ́",
-          "translation": "I am sad / My heart is broken",
-          "pronunciation": "oh-kahn mee bah-jeh",
-          "example": "Ọkàn mi bàjẹ́ nítorí ìrìn àjò rẹ.",
-          "culturalNote": "Strong sadness.",
-          "audioId": "yor-l025-v003"
-        },
-        {
-          "word": "Ó rú mi lójú",
-          "translation": "I am confused / It baffles me",
-          "pronunciation": "oh roo mee loh-joo",
-          "example": "Ọ̀rọ̀ tó sọ rú mi lójú.",
-          "culturalNote": "Expression of confusion.",
-          "audioId": "yor-l025-v004"
-        },
-        {
-          "word": "Má ṣe dà mí nídèé",
-          "translation": "Don't worry me / Don't disturb me",
-          "pronunciation": "mah sheh dah mee nee-deh-eh",
-          "example": "Má ṣe dà mí nídèé, mo ń ṣiṣẹ́.",
-          "culturalNote": "Used when annoyed or busy.",
-          "audioId": "yor-l025-v005"
-        },
-        {
-          "word": "Mo ń rẹ́rìn-ín",
-          "translation": "I am laughing",
-          "pronunciation": "moh n reh-reen-een",
-          "example": "Mo ń rẹ́rìn-ín sí ọ̀rọ̀ rẹ.",
-          "culturalNote": "Laughter is common.",
-          "audioId": "yor-l025-v006"
-        },
-        {
-          "word": "Ẹ máa rẹ́rìn-ín",
-          "translation": "Keep laughing / You're joking (can be dismissive)",
-          "pronunciation": "eh mah reh-reen-een",
-          "example": "Ẹ máa rẹ́rìn-ín, òótọ́ ni.",
-          "culturalNote": "Can mean 'you're kidding' or 'stop joking'.",
-          "audioId": "yor-l025-v007"
-        },
-        {
-          "word": "Ó dùn mí",
-          "translation": "I am sorry / It pains me",
-          "pronunciation": "oh doon mee",
-          "example": "Ó dùn mí láti gbọ́ ìròyìn náà.",
-          "culturalNote": "Expressing regret or sadness.",
-          "audioId": "yor-l025-v008"
-        },
-        {
-          "word": "Inú mi tì",
-          "translation": "I am disappointed / disheartened",
-          "pronunciation": "ee-noo mee tee",
-          "example": "Inú mi tì nítorí ìwà rẹ.",
-          "culturalNote": "Disappointment.",
-          "audioId": "yor-l025-v009"
-        },
-        {
-          "word": "Kò sí ọ̀rọ̀",
-          "translation": "No problem / It's nothing (calming)",
-          "pronunciation": "koh see oh-roh",
-          "example": "Kò sí ọ̀rọ̀, ẹ má ṣàníyàn.",
-          "culturalNote": "Used to soothe.",
-          "audioId": "yor-l025-v010"
-        }
-      ],
-      "grammarPoints": [
-        {
-          "concept": "Expressing Emotions with 'inú' and 'ọkàn'",
-          "explanation": "Many emotions use 'inú' (inside/stomach) or 'ọkàn' (heart).",
-          "examples": [
-            "Inú mi dùn – I am happy.",
-            "Ọkàn mi bàjẹ́ – I am sad."
-          ],
-          "pattern": "Inú/Ọkàn + pronoun + adjective/verb"
-        },
-        {
-          "concept": "Negative Imperatives for Emotions",
-          "explanation": "Use 'má ṣe' + verb to tell someone not to do something emotional.",
-          "examples": [
-            "Má ṣe bínú – Don't be angry.",
-            "Má ṣe dà mí nídèé – Don't disturb me."
-          ],
-          "pattern": "Má ṣe + verb (or emotion)"
+          "pattern": "clause + ṣùgbọ́n + clause"
         }
       ],
       "dialogue": [
         {
           "speaker": "Adé",
-          "text": "Kí ló dé? Ojú rẹ kò dára.",
-          "translation": "What's wrong? Your face doesn't look good.",
-          "audioContext": "Noticing mood",
-          "audioId": "yor-l025-d001"
+          "text": "Mo ní ìṣòro kan.",
+          "translation": "I have a problem.",
+          "audioContext": "Introducing a problem",
+          "audioId": "yor-l039-d001"
         },
         {
           "speaker": "Bísí",
-          "text": "Inú mi bí. Ọ̀rọ̀ kan ṣẹlẹ̀ lónìí.",
-          "translation": "I am angry. Something happened today.",
-          "audioContext": "Expressing anger",
-          "audioId": "yor-l025-d002"
+          "text": "Kí ni ó ṣẹlẹ̀?",
+          "translation": "What happened?",
+          "audioContext": "Asking for details",
+          "audioId": "yor-l039-d002"
         },
         {
           "speaker": "Adé",
-          "text": "Má bínú, sọ fún mi kí n lè ràn ọ́.",
-          "translation": "Don't be angry, tell me so I can help.",
-          "audioContext": "Calming",
-          "audioId": "yor-l025-d003"
+          "text": "Fóònù mi bàjẹ́, mi ò sì mọ bí mo ṣe lè tún un ṣe.",
+          "translation": "My phone is damaged, and I do not know how to fix it.",
+          "audioContext": "Explaining the problem",
+          "audioId": "yor-l039-d003"
         },
         {
           "speaker": "Bísí",
-          "text": "Ó ṣeun, ṣùgbọ́n kò sí ọ̀rọ̀. Mo máa fi í sílẹ̀.",
-          "translation": "Thanks, but no problem. I'll let it go.",
-          "audioContext": "Accepting comfort",
-          "audioId": "yor-l025-d004"
+          "text": "Jọ̀wọ́, jẹ́ kí n ṣàyẹ̀wò rẹ̀.",
+          "translation": "Please, let me check it.",
+          "audioContext": "Offering help",
+          "audioId": "yor-l039-d004"
         },
         {
           "speaker": "Adé",
-          "text": "Inú mi dùn pé o sọ fún mi. Jẹ́ ká jẹun papọ̀.",
-          "translation": "I'm happy you told me. Let's eat together.",
-          "audioContext": "Offering company",
-          "audioId": "yor-l025-d005"
-        },
-        {
-          "speaker": "Bísí",
-          "text": "Ó dára, mo fẹ́ràn ìyẹn.",
-          "translation": "Okay, I'd like that.",
-          "audioContext": "Mood improving",
-          "audioId": "yor-l025-d006"
+          "text": "Ẹ ṣé. Mo nírètí pé a ó rí ojútùú.",
+          "translation": "Thank you. I hope we will find a solution.",
+          "audioContext": "Expressing hope",
+          "audioId": "yor-l039-d005"
         }
       ],
       "culturalNotes": [
         {
-          "title": "Expressing Emotions Openly",
-          "content": "Yoruba culture allows for open expression of emotions, but with restraint. Elders may mask anger with proverbs. It's important to read facial expressions and tone."
-        },
-        {
-          "title": "Community Support",
-          "content": "When someone is sad or angry, community members often rally around, offering food, company, or advice. 'Kò sí ọ̀rọ̀' is a common phrase to calm someone."
+          "title": "Asking for help",
+          "content": "A clear explanation of a problem helps another person respond. Start by naming the problem, then ask for help or suggest a solution."
         }
       ],
       "practiceExercises": [
         {
           "type": "multipleChoice",
-          "question": "How do you say 'I am happy'?",
+          "question": "What does 'ìṣòro' mean?",
           "options": [
-            "Inú mi bí",
-            "Inú mi dùn",
-            "Ọkàn mi bàjẹ́",
-            "Ó rú mi lójú"
-          ],
-          "correctAnswer": 1,
-          "explanation": "'Inú mi dùn' is happy."
-        },
-        {
-          "type": "multipleChoice",
-          "question": "What does 'Má ṣe dà mí nídèé' mean?",
-          "options": [
-            "Don't worry me",
-            "I am happy",
-            "I am confused",
-            "Keep laughing"
+            "problem",
+            "solution",
+            "to help",
+            "to be damaged / broken"
           ],
           "correctAnswer": 0,
-          "explanation": "It's a request not to be disturbed."
+          "explanation": "'ìṣòro' means problem."
         },
         {
           "type": "multipleChoice",
-          "question": "How do you express anger?",
+          "question": "Which word means 'to get lost / missing'?",
           "options": [
-            "Inú mi dùn",
-            "Inú mi bí",
-            "Ọkàn mi bàjẹ́",
-            "Mo ń rẹ́rìn-ín"
+            "ojútùú",
+            "sọnù",
+            "ṣàlàyé",
+            "ṣàyẹ̀wò"
           ],
           "correctAnswer": 1,
-          "explanation": "'Inú mi bí' means I am angry."
+          "explanation": "'sọnù' means to get lost / missing."
         },
         {
           "type": "multipleChoice",
-          "question": "What does 'Ó rú mi lójú' mean?",
+          "question": "What does 'Mo ní ìṣòro kan.' mean?",
           "options": [
-            "I am happy",
-            "I am sad",
-            "I am confused",
-            "I am laughing"
+            "I have a problem.",
+            "What happened?",
+            "My phone is damaged, and I do not know how to fix it.",
+            "Please, let me check it."
           ],
-          "correctAnswer": 2,
-          "explanation": "It expresses confusion."
+          "correctAnswer": 0,
+          "explanation": "This is the opening line of the dialogue."
         },
         {
           "type": "multipleChoice",
-          "question": "If someone says 'Kò sí ọ̀rọ̀', they mean:",
+          "question": "Which expression is used in this lesson's grammar pattern: Describing a problem?",
           "options": [
-            "There's a problem",
-            "No problem / It's okay",
-            "I am sad",
-            "I am angry"
+            "statement + request",
+            "clause + ṣùgbọ́n + clause",
+            "noun + noun",
+            "verb + subject"
+          ],
+          "correctAnswer": 0,
+          "explanation": "Use a short statement to identify what happened, then add a request for help."
+        },
+        {
+          "type": "multipleChoice",
+          "question": "Choose the correct meaning of 'parí'.",
+          "options": [
+            "to check / examine",
+            "to finish / end",
+            "to try",
+            "to explain"
           ],
           "correctAnswer": 1,
-          "explanation": "'Kò sí ọ̀rọ̀' is soothing."
+          "explanation": "'parí' means to finish / end."
         }
       ],
       "segmentCustomizations": {
         "parent": {
           "tips": [
-            "Help children name their emotions in Yoruba – it builds emotional intelligence."
+            "Practise the solving everyday problems words together in everyday situations."
           ]
         },
         "young": {
           "tips": [
-            "Use these phrases to express how you feel on social media or with friends."
+            "Use the solving everyday problems expressions in a short conversation."
           ]
         },
         "pro": {
           "tips": [
-            "In the workplace, use 'Kò sí ọ̀rọ̀' to diffuse tension."
+            "Practise using this vocabulary in clear, polite conversations."
           ]
         },
         "marriage": {
           "tips": [
-            "Express your emotions openly with your spouse using these phrases."
+            "Practise these expressions together during everyday activities."
           ]
         },
         "nigeria": {
           "tips": [
-            "Understanding emotional expressions helps you connect with people."
+            "Listen for regional variations when speaking with Yoruba speakers."
           ]
         }
       },
       "tips": [
-        "Tone of voice matters – a happy 'inú mi dùn' sounds different from a sarcastic one.",
-        "If you're confused, you can also say 'ò yé mi' (I don't understand)."
+        "Say each new word aloud and pay attention to its tone marks.",
+        "Use the dialogue as a model, then change the details to make it your own.",
+        "Review the grammar pattern before attempting the practice questions."
       ],
       "prerequisites": [
-        "Complete Level 24: Gossip"
+        "Complete Level 38"
       ],
       "unlocks": [
-        "Access to Level 26: Invitation"
+        "Access to Level 40"
       ],
       "estimatedTime": "15-20 minutes",
-      "xpReward": 25,
+      "xpReward": 30,
       "difficulty": "Intermediate",
       "tags": [
-        "emotions",
-        "mood",
-        "level-25"
+        "solving-everyday-problems",
+        "level-39"
       ]
     },
     {
-      "level": 26,
-      "topic": "Invitation",
-      "subTopic": "Inviting to Events",
-      "title": "Level 26: Invitation",
-      "description": "Inviting to parties, weddings, burials. Stating location, date, and the phrase 'Your presence is requested.'",
+      "level": 40,
+      "topic": "Test 4",
+      "subTopic": "Intermediate Assessment",
+      "title": "Test 4",
+      "description": "Assess the ability to use vocabulary, grammar and conversational strategies from Levels 31–39 in practical everyday situations.",
       "learningObjectives": [
-        "Extend invitations to various events",
-        "State date, time, and location",
-        "Use formal and informal invitation phrases"
-      ],
-      "vocabulary": [
-        {
-          "word": "A ń pe ọ",
-          "translation": "We are inviting you / calling you",
-          "pronunciation": "ah n peh oh",
-          "example": "A ń pe ọ sí ayẹyẹ ìgbéyẹ́wó wa.",
-          "culturalNote": "Common way to invite someone.",
-          "audioId": "yor-l026-v001"
-        },
-        {
-          "word": "Ayẹyẹ",
-          "translation": "Party / Celebration",
-          "pronunciation": "ah-yeh-yeh",
-          "example": "Ayẹyẹ ọjọ́ ìbí mi.",
-          "culturalNote": "Birthday party.",
-          "audioId": "yor-l026-v002"
-        },
-        {
-          "word": "Ìgbéyẹ́wó",
-          "translation": "Wedding",
-          "pronunciation": "ee-gbeh-yeh-woh",
-          "example": "A ó ṣe ìgbéyẹ́wó ní October.",
-          "culturalNote": "Traditional weddings are elaborate.",
-          "audioId": "yor-l026-v003"
-        },
-        {
-          "word": "Ìsìnkú",
-          "translation": "Burial / Funeral",
-          "pronunciation": "ee-seen-koo",
-          "example": "Ìsìnkú bàbá wa yóò wáyé lọ́la.",
-          "culturalNote": "Funerals are important community events.",
-          "audioId": "yor-l026-v004"
-        },
-        {
-          "word": "Wá",
-          "translation": "Come",
-          "pronunciation": "wah",
-          "example": "Ẹ wá gbádùn pẹ̀lú wa.",
-          "culturalNote": "Simple invitation.",
-          "audioId": "yor-l026-v005"
-        },
-        {
-          "word": "Ibùdó",
-          "translation": "Venue / Location",
-          "pronunciation": "ee-boo-doh",
-          "example": "Ibùdó ayẹyẹ náà ni Ilé Ìṣẹ́lẹ̀.",
-          "culturalNote": "Often includes landmarks.",
-          "audioId": "yor-l026-v006"
-        },
-        {
-          "word": "Ọjọ́",
-          "translation": "Date / Day",
-          "pronunciation": "oh-joh",
-          "example": "Ọjọ́ kẹẹ̀ẹ́dógún oṣù kẹfà.",
-          "culturalNote": "Dates are given in day-month order.",
-          "audioId": "yor-l026-v007"
-        },
-        {
-          "word": "Wákàtí",
-          "translation": "Hour / Time",
-          "pronunciation": "wah-kah-tee",
-          "example": "A ó bẹ̀rẹ̀ ní wákàtí kẹsàn-án òwúrọ̀.",
-          "culturalNote": "From English 'hour'.",
-          "audioId": "yor-l026-v008"
-        },
-        {
-          "word": "A fẹ́ kí o wà",
-          "translation": "We want you to be present (formal)",
-          "pronunciation": "ah feh kee oh wah",
-          "example": "A fẹ́ kí o wà ní ayẹyẹ wa.",
-          "culturalNote": "Formal request for presence.",
-          "audioId": "yor-l026-v009"
-        },
-        {
-          "word": "Ẹ wá fi ọwọ́ pàdé",
-          "translation": "Come and grace us with your presence",
-          "pronunciation": "eh wah fee oh-woh pah-deh",
-          "example": "Ẹ wá fi ọwọ́ pàdé ìgbéyẹ́wó wa.",
-          "culturalNote": "Very formal and respectful.",
-          "audioId": "yor-l026-v010"
-        }
-      ],
-      "grammarPoints": [
-        {
-          "concept": "Invitations with 'ń pe'",
-          "explanation": "'Pe' means 'to call' or 'to invite'. Use 'ń pe' for ongoing invitation.",
-          "examples": [
-            "A ń pe ọ sí ayẹyẹ – We are inviting you to the party.",
-            "Ó ń pe mí fún ìsìnkú – He is inviting me to the funeral."
-          ],
-          "pattern": "Subject + ń pe + object + sí + event"
-        },
-        {
-          "concept": "Expressing Date and Time",
-          "explanation": "Use 'ní' before day/time, 'oṣù' for month, 'ọjọ́' for day of month.",
-          "examples": [
-            "A ó ṣe é ní ọjọ́ kẹtàdínlógún oṣù kẹfà – We'll do it on the 17th of June.",
-            "Wákàtí méje ìrọ̀lẹ́ – 7pm."
-          ],
-          "pattern": "ní + ọjọ́ + [number] + oṣù + [name/number]"
-        }
-      ],
-      "dialogue": [
-        {
-          "speaker": "Adé",
-          "text": "Bísí, a ń pe ọ sí ayẹyẹ ọjọ́ ìbí wa.",
-          "translation": "Bisi, we are inviting you to our birthday party.",
-          "audioContext": "Informal invitation",
-          "audioId": "yor-l026-d001"
-        },
-        {
-          "speaker": "Bísí",
-          "text": "Ọpẹ́ o! Nígbà wo? Níbo?",
-          "translation": "Thank you! When? Where?",
-          "audioContext": "Asking details",
-          "audioId": "yor-l026-d002"
-        },
-        {
-          "speaker": "Adé",
-          "text": "Ní ọjọ́ kẹrìndínlógún oṣù keje, ní Ilé Ìgbìmọ̀, ní Ìkejà.",
-          "translation": "On the 14th of July, at the Community Hall, in Ikeja.",
-          "audioContext": "Giving details",
-          "audioId": "yor-l026-d003"
-        },
-        {
-          "speaker": "Bísí",
-          "text": "Wákàtí mélòó?",
-          "translation": "What time?",
-          "audioContext": "Asking time",
-          "audioId": "yor-l026-d004"
-        },
-        {
-          "speaker": "Adé",
-          "text": "A ó bẹ̀rẹ̀ ní wákàtí kẹfà ìrọ̀lẹ́. Ẹ wá fi ọwọ́ pàdé.",
-          "translation": "We'll start at 6pm. Come grace us with your presence.",
-          "audioContext": "Formal touch",
-          "audioId": "yor-l026-d005"
-        },
-        {
-          "speaker": "Bísí",
-          "text": "Mo máa wá, ó dàbọ̀.",
-          "translation": "I will come, goodbye.",
-          "audioContext": "Accepting",
-          "audioId": "yor-l026-d006"
-        }
-      ],
-      "culturalNotes": [
-        {
-          "title": "Invitation Etiquette",
-          "content": "Invitations to events like weddings and funerals are often extended verbally, by phone, or through printed cards. It's polite to respond promptly and attend if possible. If you cannot attend, a timely regret is appreciated."
-        },
-        {
-          "title": "The Phrase 'Ẹ wá fi ọwọ́ pàdé'",
-          "content": "This formal phrase is used for important guests and shows deep respect. It literally means 'come and meet with your hand' – an honouring gesture."
-        }
-      ],
-      "practiceExercises": [
-        {
-          "type": "multipleChoice",
-          "question": "How do you say 'We are inviting you' informally?",
-          "options": [
-            "A ń pe ọ",
-            "A fẹ́ kí o wà",
-            "Ẹ wá fi ọwọ́ pàdé",
-            "Wá síbí"
-          ],
-          "correctAnswer": 0,
-          "explanation": "'A ń pe ọ' is common and informal."
-        },
-        {
-          "type": "multipleChoice",
-          "question": "What does 'ìsìnkú' mean?",
-          "options": [
-            "Wedding",
-            "Burial",
-            "Birthday",
-            "Naming ceremony"
-          ],
-          "correctAnswer": 1,
-          "explanation": "'Ìsìnkú' is funeral/burial."
-        },
-        {
-          "type": "multipleChoice",
-          "question": "How do you ask 'What time?'?",
-          "options": [
-            "Níbo?",
-            "Wákàtí mélòó?",
-            "Ọjọ́ wo?",
-            "Ta ni?"
-          ],
-          "correctAnswer": 1,
-          "explanation": "'Wákàtí mélòó?' asks for the time."
-        },
-        {
-          "type": "multipleChoice",
-          "question": "What is the formal phrase for 'your presence is requested'?",
-          "options": [
-            "A ń pe ọ",
-            "Ẹ wá fi ọwọ́ pàdé",
-            "Wá síbí",
-            "A fẹ́ kí o wà"
-          ],
-          "correctAnswer": 1,
-          "explanation": "'Ẹ wá fi ọwọ́ pàdé' is a very respectful invitation."
-        },
-        {
-          "type": "multipleChoice",
-          "question": "If an invitation says 'Ní ọjọ́ kẹẹ̀ẹ́dógún oṣù kẹfà', when is it?",
-          "options": [
-            "15th June",
-            "16th June",
-            "15th July",
-            "16th July"
-          ],
-          "correctAnswer": 0,
-          "explanation": "'ọjọ́ kẹẹ̀ẹ́dógún' is 15th; 'oṣù kẹfà' is June."
-        }
-      ],
-      "segmentCustomizations": {
-        "parent": {
-          "tips": [
-            "Practice inviting family members to pretend events – it's fun and educational."
-          ]
-        },
-        "young": {
-          "tips": [
-            "When inviting friends to your party, use 'A ń pe ọ' to sound cool and cultured."
-          ]
-        },
-        "pro": {
-          "tips": [
-            "For formal business events, use 'Ẹ wá fi ọwọ́ pàdé' in invitations to show respect."
-          ]
-        },
-        "marriage": {
-          "tips": [
-            "When inviting in‑laws, a formal invitation phrase is appreciated."
-          ]
-        },
-        "nigeria": {
-          "tips": [
-            "If you're invited to an event, confirm the date and time to avoid 'Nigerian time' confusion."
-          ]
-        }
-      },
-      "tips": [
-        "Always confirm the venue and time when invited – they may change.",
-        "For funerals, use a somber tone when inviting."
-      ],
-      "prerequisites": [
-        "Complete Level 25: Mood"
-      ],
-      "unlocks": [
-        "Access to Level 27: Accept/Decline"
-      ],
-      "estimatedTime": "15-20 minutes",
-      "xpReward": 25,
-      "difficulty": "Intermediate",
-      "tags": [
-        "invitation",
-        "events",
-        "level-26"
-      ]
-    },
-    {
-      "level": 27,
-      "topic": "Accept/Decline",
-      "subTopic": "Responding to Invitations",
-      "title": "Level 27: Accept/Decline",
-      "description": "Saying 'Yes' enthusiastically. Saying 'No' without burning bridges: 'I will try,' 'God willing,' 'I am not around.'",
-      "learningObjectives": [
-        "Accept invitations with enthusiasm",
-        "Politely decline without offending",
-        "Use softening phrases"
-      ],
-      "vocabulary": [
-        {
-          "word": "Mo máa wá",
-          "translation": "I will come",
-          "pronunciation": "moh mah wah",
-          "example": "Mo máa wá sí ayẹyẹ rẹ.",
-          "culturalNote": "Simple acceptance.",
-          "audioId": "yor-l027-v001"
-        },
-        {
-          "word": "Dájúdájú",
-          "translation": "Certainly / Definitely",
-          "pronunciation": "dah-joo-dah-joo",
-          "example": "Dájúdájú màá wá.",
-          "culturalNote": "Enthusiastic acceptance.",
-          "audioId": "yor-l027-v002"
-        },
-        {
-          "word": "Mo fẹ́ wá gan-an",
-          "translation": "I really want to come",
-          "pronunciation": "moh feh wah gahn-ahn",
-          "example": "Mo fẹ́ wá gan-an, mo dúpẹ́.",
-          "culturalNote": "Expressing genuine desire.",
-          "audioId": "yor-l027-v003"
-        },
-        {
-          "word": "Bó bá ṣe é",
-          "translation": "If possible / God willing",
-          "pronunciation": "boh bah sheh ay",
-          "example": "Bó bá ṣe é, màá wá.",
-          "culturalNote": "Soft acceptance, not a firm promise.",
-          "audioId": "yor-l027-v004"
-        },
-        {
-          "word": "Mo máa gbìyànjú",
-          "translation": "I will try",
-          "pronunciation": "moh mah gbee-yahn-joo",
-          "example": "Mo máa gbìyànjú láti wá.",
-          "culturalNote": "Polite way to say maybe.",
-          "audioId": "yor-l027-v005"
-        },
-        {
-          "word": "Kò sí iyèméjì",
-          "translation": "No doubt / Certainly",
-          "pronunciation": "koh see ee-yeh-meh-jee",
-          "example": "Kò sí iyèméjì, màá wá.",
-          "culturalNote": "Strong affirmation.",
-          "audioId": "yor-l027-v006"
-        },
-        {
-          "word": "Mi ò ní wà níbẹ̀",
-          "translation": "I won't be there",
-          "pronunciation": "mee oh nee wah nee-beh",
-          "example": "Mi ò ní wà níbẹ̀ nítorí iṣẹ́.",
-          "culturalNote": "Direct but can be softened.",
-          "audioId": "yor-l027-v007"
-        },
-        {
-          "word": "Mi ò wà ní ìlú",
-          "translation": "I am not in town",
-          "pronunciation": "mee oh wah nee ee-loo",
-          "example": "Mi ò wà ní ìlú ní ọjọ́ yẹn.",
-          "culturalNote": "Common polite excuse.",
-          "audioId": "yor-l027-v008"
-        },
-        {
-          "word": "Mo ní ìdílé mìíràn",
-          "translation": "I have another commitment",
-          "pronunciation": "moh nee ee-dee-leh mee-ee-rahn",
-          "example": "Mo ní ìdílé mìíràn, mi ò lè wá.",
-          "culturalNote": "Polite refusal without detail.",
-          "audioId": "yor-l027-v009"
-        },
-        {
-          "word": "Ẹ jọ̀wọ́, ó ṣeun",
-          "translation": "Please, thank you (for declining politely)",
-          "pronunciation": "eh joh-woh, oh shay-oon",
-          "example": "Ẹ jọ̀wọ́, ó ṣeun, ṣùgbọ́n mi ò lè wá.",
-          "culturalNote": "Combining thanks and refusal.",
-          "audioId": "yor-l027-v010"
-        }
-      ],
-      "grammarPoints": [
-        {
-          "concept": "Future with 'máa'",
-          "explanation": "'Máa' indicates future action.",
-          "examples": [
-            "Màá wá – I will come.",
-            "Màá gbìyànjú – I will try."
-          ],
-          "pattern": "Subject + máa + verb"
-        },
-        {
-          "concept": "Polite Negatives with 'kò sí'",
-          "explanation": "Use 'kò sí' (there is no) to soften negatives.",
-          "examples": [
-            "Kò sí ìṣòro – There's no problem.",
-            "Kò sí ààyè – There's no space (can't attend)."
-          ],
-          "pattern": "Kò sí + noun"
-        }
-      ],
-      "dialogue": [
-        {
-          "speaker": "Adé",
-          "text": "Ṣé o máa wá sí ayẹyẹ mi?",
-          "translation": "Will you come to my party?",
-          "audioContext": "Inviting",
-          "audioId": "yor-l027-d001"
-        },
-        {
-          "speaker": "Bísí",
-          "text": "Dájúdájú! Mo fẹ́ wá gan-an. Kí ni ọjọ́?",
-          "translation": "Definitely! I really want to come. What date?",
-          "audioContext": "Enthusiastic acceptance",
-          "audioId": "yor-l027-d002"
-        },
-        {
-          "speaker": "Adé",
-          "text": "Ọjọ́ kẹtàlá oṣù kejìlá.",
-          "translation": "13th December.",
-          "audioContext": "Giving date",
-          "audioId": "yor-l027-d003"
-        },
-        {
-          "speaker": "Kéhìndé (another friend)",
-          "text": "Adé, mi ò ní wà níbẹ̀, mo ní ìdílé mìíràn.",
-          "translation": "Ade, I won't be there, I have another commitment.",
-          "audioContext": "Polite decline",
-          "audioId": "yor-l027-d004"
-        },
-        {
-          "speaker": "Adé",
-          "text": "Kò burú, ó ṣeun fún ìdáhùn rẹ.",
-          "translation": "It's okay, thanks for your response.",
-          "audioContext": "Accepting decline",
-          "audioId": "yor-l027-d005"
-        },
-        {
-          "speaker": "Kéhìndé",
-          "text": "Bó bá ṣe é, màá gbìyànjú fún ìpàdé mìíràn.",
-          "translation": "If possible, I'll try for another meeting.",
-          "audioContext": "Softening",
-          "audioId": "yor-l027-d006"
-        }
-      ],
-      "culturalNotes": [
-        {
-          "title": "The Art of Polite Refusal",
-          "content": "In Yoruba culture, direct refusal can be seen as rude. It's common to use softening phrases like 'bó bá ṣe é' (if possible) or give a reason like 'mi ò wà ní ìlú' (I'm not in town) to avoid hurting feelings."
-        },
-        {
-          "title": "Enthusiasm in Acceptance",
-          "content": "When accepting, it's polite to show enthusiasm – 'Dájúdájú' or 'Mo fẹ́ wá gan-an' – to make the host feel valued."
-        }
-      ],
-      "practiceExercises": [
-        {
-          "type": "multipleChoice",
-          "question": "How do you say 'I will come'?",
-          "options": [
-            "Mo máa wá",
-            "Mo lọ",
-            "Mo wà",
-            "Mo máa lọ"
-          ],
-          "correctAnswer": 0,
-          "explanation": "'Mo máa wá' means I will come."
-        },
-        {
-          "type": "multipleChoice",
-          "question": "What is an enthusiastic acceptance?",
-          "options": [
-            "Dájúdájú",
-            "Bó bá ṣe é",
-            "Mi ò wà",
-            "Mo máa gbìyànjú"
-          ],
-          "correctAnswer": 0,
-          "explanation": "'Dájúdájú' shows certainty and enthusiasm."
-        },
-        {
-          "type": "multipleChoice",
-          "question": "How do you politely decline saying 'I have another commitment'?",
-          "options": [
-            "Mo ní ìdílé mìíràn",
-            "Mi ò wà ní ìlú",
-            "Bó bá ṣe é",
-            "Kò sí ìṣòro"
-          ],
-          "correctAnswer": 0,
-          "explanation": "'Mo ní ìdílé mìíràn' is a polite refusal."
-        },
-        {
-          "type": "multipleChoice",
-          "question": "What does 'Bó bá ṣe é' imply?",
-          "options": [
-            "Definitely",
-            "If possible / Maybe",
-            "I won't come",
-            "Thank you"
-          ],
-          "correctAnswer": 1,
-          "explanation": "It's a non‑committal, polite response."
-        },
-        {
-          "type": "multipleChoice",
-          "question": "If someone says 'Mi ò wà ní ìlú', what do they mean?",
-          "options": [
-            "I am at home",
-            "I am not in town",
-            "I am coming",
-            "I am busy"
-          ],
-          "correctAnswer": 1,
-          "explanation": "It's a common excuse for not attending."
-        }
-      ],
-      "segmentCustomizations": {
-        "parent": {
-          "tips": [
-            "Teach children to respond to invitations politely, whether accepting or declining."
-          ]
-        },
-        "young": {
-          "tips": [
-            "When you can't attend a friend's party, use 'Mo ní ìdílé mìíràn' – it's polite."
-          ]
-        },
-        "pro": {
-          "tips": [
-            "In business, if you can't attend a meeting, say 'Mi ò lè wá, mo ní ìdílé mìíràn' – it's professional."
-          ]
-        },
-        "marriage": {
-          "tips": [
-            "When declining family invitations together, use 'we' forms: 'A kò lè wá'."
-          ]
-        },
-        "nigeria": {
-          "tips": [
-            "Learn these phrases to navigate the many invitations you'll receive."
-          ]
-        }
-      },
-      "tips": [
-        "Always thank the person for the invitation before declining.",
-        "If you say 'Bó bá ṣe é', follow up later if you can attend."
-      ],
-      "prerequisites": [
-        "Complete Level 26: Invitation"
-      ],
-      "unlocks": [
-        "Access to Level 28: Compliments"
-      ],
-      "estimatedTime": "15-20 minutes",
-      "xpReward": 25,
-      "difficulty": "Intermediate",
-      "tags": [
-        "accept",
-        "decline",
-        "invitations",
-        "level-27"
-      ]
-    },
-    {
-      "level": 28,
-      "topic": "Compliments",
-      "subTopic": "Giving and Receiving Compliments",
-      "title": "Level 28: Compliments",
-      "description": "'You look beautiful,' 'You are shining!' 'I love your fit.' Cultural note: avoid praising babies/objects without 'God bless.'",
-      "learningObjectives": [
-        "Give compliments on appearance and possessions",
-        "Respond to compliments humbly",
-        "Understand the cultural need to add 'God bless'"
-      ],
-      "vocabulary": [
-        {
-          "word": "O rẹwà",
-          "translation": "You are beautiful",
-          "pronunciation": "oh reh-wah",
-          "example": "O rẹwà lónìí!",
-          "culturalNote": "Compliment on beauty.",
-          "audioId": "yor-l028-v001"
-        },
-        {
-          "word": "O ń tàn",
-          "translation": "You are shining / glowing",
-          "pronunciation": "oh n tahn",
-          "example": "O ń tàn lónìí!",
-          "culturalNote": "Often said to someone looking radiant.",
-          "audioId": "yor-l028-v002"
-        },
-        {
-          "word": "Aṣọ rẹ dára",
-          "translation": "Your outfit is nice",
-          "pronunciation": "ah-shoh reh dah-rah",
-          "example": "Aṣọ rẹ dára gan-an.",
-          "culturalNote": "Complimenting clothing.",
-          "audioId": "yor-l028-v003"
-        },
-        {
-          "word": "Mo fẹ́ràn ìrísí rẹ",
-          "translation": "I like your look / appearance",
-          "pronunciation": "moh feh-rahn ee-ree-see reh",
-          "example": "Mo fẹ́ràn ìrísí rẹ lónìí.",
-          "culturalNote": "General compliment.",
-          "audioId": "yor-l028-v004"
-        },
-        {
-          "word": "Ọlọ́run á bù kún un",
-          "translation": "God bless it / May God bless (it)",
-          "pronunciation": "oh-loh-roon ah boo koon oon",
-          "example": "Ọmọ rẹ dára, Ọlọ́run á bù kún un.",
-          "culturalNote": "Always add this when praising a baby or object to ward off evil eye.",
-          "audioId": "yor-l028-v005"
-        },
-        {
-          "word": "Kí Ọlọ́run pa á mọ́",
-          "translation": "May God protect it (said after praising)",
-          "pronunciation": "kee oh-loh-roon pah ah mohn",
-          "example": "Ilé rẹ lẹ́wà, kí Ọlọ́run pa á mọ́.",
-          "culturalNote": "Protective blessing after a compliment.",
-          "audioId": "yor-l028-v006"
-        },
-        {
-          "word": "Mo dúpẹ́",
-          "translation": "I thank you (response to compliment)",
-          "pronunciation": "moh doo-peh",
-          "example": "Mo dúpẹ́, ọ̀rọ̀ rẹ ṣe mí lójú.",
-          "culturalNote": "Humble acceptance.",
-          "audioId": "yor-l028-v007"
-        },
-        {
-          "word": "Ọlọ́run ló ṣe é",
-          "translation": "God did it / It's God's doing",
-          "pronunciation": "oh-loh-roon loh sheh ay",
-          "example": "Ọlọ́run ló ṣe é – response to 'you look good'.",
-          "culturalNote": "Attributing beauty to God.",
-          "audioId": "yor-l028-v008"
-        },
-        {
-          "word": "O ṣeun",
-          "translation": "Thank you",
-          "pronunciation": "oh shay-oon",
-          "example": "O ṣeun fún ọ̀rọ̀ rẹ.",
-          "culturalNote": "Simple thanks.",
-          "audioId": "yor-l028-v009"
-        },
-        {
-          "word": "Kò sí ẹni tí ò nífẹ̀ẹ́ rẹ",
-          "translation": "No one wouldn't love you (flirtatious)",
-          "pronunciation": "koh see eh-nee tee oh nee-feh-eh reh",
-          "example": "Kò sí ẹni tí ò nífẹ̀ẹ́ rẹ.",
-          "culturalNote": "A strong compliment.",
-          "audioId": "yor-l028-v010"
-        }
-      ],
-      "grammarPoints": [
-        {
-          "concept": "Complimenting with 'rẹwà' and 'dára'",
-          "explanation": "'Rẹwà' is specifically for beauty; 'dára' is for good/nice.",
-          "examples": [
-            "O rẹwà – You are beautiful.",
-            "Aṣọ rẹ dára – Your outfit is nice."
-          ],
-          "pattern": "Subject + (rẹwà/dára) / Noun + pronoun + dára"
-        },
-        {
-          "concept": "Protective Blessings",
-          "explanation": "After praising, add a blessing like 'Ọlọ́run á bù kún un' to prevent envy.",
-          "examples": [
-            "Ọmọ rẹ dára, Ọlọ́run á bù kún un.",
-            "Ilé yìí lẹ́wà, kí Ọlọ́run pa á mọ́."
-          ],
-          "pattern": "Compliment + , + blessing"
-        }
-      ],
-      "dialogue": [
-        {
-          "speaker": "Adùnní",
-          "text": "O rẹwà lónìí! Kí ni o wọ̀?",
-          "translation": "You are beautiful today! What are you wearing?",
-          "audioContext": "Complimenting appearance",
-          "audioId": "yor-l028-d001"
-        },
-        {
-          "speaker": "Fúnmiláyọ̀",
-          "text": "Mo dúpẹ́. Aṣọ Ankára tuntun ni.",
-          "translation": "Thank you. It's a new Ankara dress.",
-          "audioContext": "Humble response",
-          "audioId": "yor-l028-d002"
-        },
-        {
-          "speaker": "Adùnní",
-          "text": "Ó dára gan-an. Ọlọ́run á bù kún un.",
-          "translation": "It's very nice. God bless it.",
-          "audioContext": "Adding blessing",
-          "audioId": "yor-l028-d003"
-        },
-        {
-          "speaker": "Fúnmiláyọ̀",
-          "text": "Àṣẹ, ẹ ṣé. Ìwọ náà ń tàn lónìí.",
-          "translation": "Amen, thank you. You are also shining today.",
-          "audioContext": "Returning compliment",
-          "audioId": "yor-l028-d004"
-        },
-        {
-          "speaker": "Adùnní",
-          "text": "Ọlọ́run ló ṣe é.",
-          "translation": "God did it.",
-          "audioContext": "Humble attribution",
-          "audioId": "yor-l028-d005"
-        }
-      ],
-      "culturalNotes": [
-        {
-          "title": "The Evil Eye and Praise",
-          "content": "In Yoruba culture, excessive praise without adding a protective blessing (like 'Ọlọ́run á bù kún un') is believed to attract envy or spiritual harm. This is especially important for babies, new cars, or new homes."
-        },
-        {
-          "title": "Humble Responses",
-          "content": "When complimented, it's polite to deflect praise to God or thank the person without appearing proud. 'Ọlọ́run ló ṣe é' is a common humble response."
-        }
-      ],
-      "practiceExercises": [
-        {
-          "type": "multipleChoice",
-          "question": "How do you say 'You are beautiful'?",
-          "options": [
-            "O rẹwà",
-            "O ń tàn",
-            "Aṣọ rẹ dára",
-            "Mo fẹ́ràn rẹ"
-          ],
-          "correctAnswer": 0,
-          "explanation": "'O rẹwà' directly says you are beautiful."
-        },
-        {
-          "type": "multipleChoice",
-          "question": "What should you add after praising a baby?",
-          "options": [
-            "Mo dúpẹ́",
-            "Ọlọ́run á bù kún un",
-            "Ó dára",
-            "Ẹ ṣé"
-          ],
-          "correctAnswer": 1,
-          "explanation": "A blessing like 'God bless it' is essential."
-        },
-        {
-          "type": "multipleChoice",
-          "question": "How do you respond humbly to a compliment?",
-          "options": [
-            "Mo dúpẹ́",
-            "Ọlọ́run ló ṣe é",
-            "Both are acceptable",
-            "Neither"
-          ],
-          "correctAnswer": 2,
-          "explanation": "Both 'thank you' and 'God did it' are humble responses."
-        },
-        {
-          "type": "multipleChoice",
-          "question": "What does 'O ń tàn' mean?",
-          "options": [
-            "You are beautiful",
-            "You are shining",
-            "You are tall",
-            "You are smart"
-          ],
-          "correctAnswer": 1,
-          "explanation": "It means you are glowing or shining."
-        },
-        {
-          "type": "multipleChoice",
-          "question": "If someone says 'Aṣọ rẹ dára', what are they complimenting?",
-          "options": [
-            "Your hair",
-            "Your outfit",
-            "Your shoes",
-            "Your house"
-          ],
-          "correctAnswer": 1,
-          "explanation": "'Aṣọ' means clothing."
-        }
-      ],
-      "segmentCustomizations": {
-        "parent": {
-          "tips": [
-            "Teach children to add 'Ọlọ́run á bù kún un' when they praise friends' toys or clothes."
-          ]
-        },
-        "young": {
-          "tips": [
-            "When you compliment someone's new car or outfit, add the blessing – it shows cultural awareness."
-          ]
-        },
-        "pro": {
-          "tips": [
-            "In business, complimenting a colleague's presentation? Add 'Ọlọ́run á bù kún un' to show respect."
-          ]
-        },
-        "marriage": {
-          "tips": [
-            "Compliment your spouse often, and add a blessing – it strengthens the bond."
-          ]
-        },
-        "nigeria": {
-          "tips": [
-            "If you admire a baby, always say 'Ọlọ́run á pa á mọ́' (God protect him/her)."
-          ]
-        }
-      },
-      "tips": [
-        "When in doubt, add 'Ọlọ́run á bù kún un' after any praise.",
-        "Respond with a smile and 'Mo dúpẹ́'."
-      ],
-      "prerequisites": [
-        "Complete Level 27: Accept/Decline"
-      ],
-      "unlocks": [
-        "Access to Level 29: Condolences"
-      ],
-      "estimatedTime": "15-20 minutes",
-      "xpReward": 25,
-      "difficulty": "Intermediate",
-      "tags": [
-        "compliments",
-        "praise",
-        "level-28"
-      ]
-    },
-    {
-      "level": 29,
-      "topic": "Condolences",
-      "subTopic": "Offering Condolences",
-      "title": "Level 29: Condolences",
-      "description": "High‑stakes phrases: 'Be strong,' 'It is well,' 'Long life to you.'",
-      "learningObjectives": [
-        "Offer condolences appropriately",
-        "Use comforting phrases",
-        "Understand funeral etiquette"
-      ],
-      "vocabulary": [
-        {
-          "word": "Ẹ kú ìnú rere",
-          "translation": "Sorry for your loss / May you have good heart",
-          "pronunciation": "eh koo ee-noo reh-reh",
-          "example": "Ẹ kú ìnú rere lórí ẹni tó ṣaláìsí.",
-          "culturalNote": "Standard condolence phrase.",
-          "audioId": "yor-l029-v001"
-        },
-        {
-          "word": "Ẹ kú ọ̀fọ̀",
-          "translation": "Sorry for your bereavement",
-          "pronunciation": "eh koo oh-foh",
-          "example": "Ẹ kú ọ̀fọ̀, ẹ máa yára gbàdúrà.",
-          "culturalNote": "Another common condolence.",
-          "audioId": "yor-l029-v002"
-        },
-        {
-          "word": "Ẹ máa ṣe",
-          "translation": "Be strong / Take heart",
-          "pronunciation": "eh mah sheh",
-          "example": "Ẹ máa ṣe, Ọlọ́run kò ní fi yín sílẹ̀.",
-          "culturalNote": "Encouragement to the bereaved.",
-          "audioId": "yor-l029-v003"
-        },
-        {
-          "word": "Ó tó",
-          "translation": "It is enough / It is well (consolation)",
-          "pronunciation": "oh toh",
-          "example": "Ó tó, ẹ má ṣàníyàn.",
-          "culturalNote": "Implying the suffering is over for the deceased.",
-          "audioId": "yor-l029-v004"
-        },
-        {
-          "word": "Ọlọ́run á tù yín lára",
-          "translation": "God will comfort you",
-          "pronunciation": "oh-loh-roon ah too yin lah-rah",
-          "example": "Ọlọ́run á tù yín lára nínú ìdààmú yìí.",
-          "culturalNote": "Prayer for comfort.",
-          "audioId": "yor-l029-v005"
-        },
-        {
-          "word": "Kí Ọlọ́run gba ọkàn rẹ̀ sí ibi ìsinmi",
-          "translation": "May God receive his/her soul in rest",
-          "pronunciation": "kee oh-loh-roon gbah oh-kahn reh see ee-bee ee-seen-mee",
-          "example": "Kí Ọlọ́run gba ọkàn rẹ̀ sí ibi ìsinmi.",
-          "culturalNote": "Prayer for the deceased.",
-          "audioId": "yor-l029-v006"
-        },
-        {
-          "word": "Ẹ jẹ́ kí a gbàdúrà",
-          "translation": "Let us pray",
-          "pronunciation": "eh jeh kee ah gbah-doo-rah",
-          "example": "Ẹ jẹ́ kí a gbàdúrà fún ìdínà.",
-          "culturalNote": "Often said at funerals.",
-          "audioId": "yor-l029-v007"
-        },
-        {
-          "word": "Àlàáfíà ni",
-          "translation": "It is peace / May peace be",
-          "pronunciation": "ah-lah-ah-fee-ah nee",
-          "example": "Àlàáfíà ni fún òkú.",
-          "culturalNote": "Wishing peace for the departed.",
-          "audioId": "yor-l029-v008"
-        },
-        {
-          "word": "Ẹ jẹ́ kí a máa báa lọ",
-          "translation": "Let us carry on / continue",
-          "pronunciation": "eh jeh kee ah mah bah-ah loh",
-          "example": "Ẹ jẹ́ kí a máa báa lọ pẹ̀lú ìgbẹ́kẹ̀lé.",
-          "culturalNote": "Encouragement to move forward.",
-          "audioId": "yor-l029-v009"
-        },
-        {
-          "word": "Ẹ jẹ́ kí a rántí wọn",
-          "translation": "Let us remember them",
-          "pronunciation": "eh jeh kee ah rahn-tee wohn",
-          "example": "Ẹ jẹ́ kí a rántí iṣẹ́ rere wọn.",
-          "culturalNote": "Honoring the deceased.",
-          "audioId": "yor-l029-v010"
-        }
-      ],
-      "grammarPoints": [
-        {
-          "concept": "Condolence Formula with 'kú'",
-          "explanation": "As with greetings, 'kú' + noun is used for condolences.",
-          "examples": [
-            "Ẹ kú ìnú rere – Condolences (lit. greetings for good heart).",
-            "Ẹ kú ọ̀fọ̀ – Greetings for bereavement."
-          ],
-          "pattern": "Ẹ kú + [noun]"
-        },
-        {
-          "concept": "Imperatives for Comfort",
-          "explanation": "Use 'ẹ máa' + verb to encourage ongoing action.",
-          "examples": [
-            "Ẹ máa ṣe – Be strong (lit. keep doing).",
-            "Ẹ máa gbàdúrà – Keep praying."
-          ],
-          "pattern": "Ẹ máa + verb"
-        }
-      ],
-      "dialogue": [
-        {
-          "speaker": "Adé",
-          "text": "Mo gbọ́ ìròyìn ẹni tó ṣaláìsí. Ẹ kú ìnú rere.",
-          "translation": "I heard the news of the passing. My condolences.",
-          "audioContext": "Offering condolences",
-          "audioId": "yor-l029-d001"
-        },
-        {
-          "speaker": "Bísí (bereaved)",
-          "text": "Mo dúpẹ́. Ó jẹ́ ìfẹ́ Ọlọ́run.",
-          "translation": "Thank you. It was God's will.",
-          "audioContext": "Accepting with faith",
-          "audioId": "yor-l029-d002"
-        },
-        {
-          "speaker": "Adé",
-          "text": "Ẹ máa ṣe, ẹ máa gbàdúrà. Ọlọ́run á tù yín lára.",
-          "translation": "Be strong, keep praying. God will comfort you.",
-          "audioContext": "Encouraging",
-          "audioId": "yor-l029-d003"
-        },
-        {
-          "speaker": "Bísí",
-          "text": "Àṣẹ, a ó gbìyànjú. Ọlọ́run ló ní.",
-          "translation": "Amen, we will try. It is the Lord's.",
-          "audioContext": "Resigned acceptance",
-          "audioId": "yor-l029-d004"
-        },
-        {
-          "speaker": "Adé",
-          "text": "Kí Ọlọ́run gba ọkàn rẹ̀ sí ibi ìsinmi.",
-          "translation": "May God receive his soul in rest.",
-          "audioContext": "Prayer for deceased",
-          "audioId": "yor-l029-d005"
-        },
-        {
-          "speaker": "Bísí",
-          "text": "Àṣẹ, ẹ ṣé púpọ̀.",
-          "translation": "Amen, thank you very much.",
-          "audioContext": "Grateful",
-          "audioId": "yor-l029-d006"
-        }
-      ],
-      "culturalNotes": [
-        {
-          "title": "Funeral Etiquette",
-          "content": "At Yoruba funerals, it's customary to dress in black or dark colours. Visitors sit with the family, offer condolences, and may stay for prayers and refreshments. It's a time for community support."
-        },
-        {
-          "title": "Expressions of Faith",
-          "content": "Most condolences include references to God or faith. Phrases like 'Ó jẹ́ ìfẹ́ Ọlọ́run' (it was God's will) are common, reflecting deep religious beliefs."
-        }
-      ],
-      "practiceExercises": [
-        {
-          "type": "multipleChoice",
-          "question": "How do you offer condolences in Yoruba?",
-          "options": [
-            "Ẹ kú ìnú rere",
-            "Ẹ káàárọ̀",
-            "Ẹ kú iṣẹ́",
-            "Ẹ máa bọ̀"
-          ],
-          "correctAnswer": 0,
-          "explanation": "'Ẹ kú ìnú rere' is a standard condolence."
-        },
-        {
-          "type": "multipleChoice",
-          "question": "What does 'Ẹ máa ṣe' mean in a condolence context?",
-          "options": [
-            "Be strong",
-            "Go away",
-            "Thank you",
-            "Pray"
-          ],
-          "correctAnswer": 0,
-          "explanation": "It means 'be strong' or 'take heart'."
-        },
-        {
-          "type": "multipleChoice",
-          "question": "How do you say 'God will comfort you'?",
-          "options": [
-            "Ọlọ́run á tù yín lára",
-            "Ọlọ́run á bù kún un",
-            "Ọlọ́run á gbà ọ́",
-            "Ọlọ́run ló ní"
-          ],
-          "correctAnswer": 0,
-          "explanation": "'Ọlọ́run á tù yín lára' is correct."
-        },
-        {
-          "type": "multipleChoice",
-          "question": "What is the meaning of 'Kí Ọlọ́run gba ọkàn rẹ̀ sí ibi ìsinmi'?",
-          "options": [
-            "May God give you strength",
-            "May God receive his soul in rest",
-            "May God protect you",
-            "May God bless you"
-          ],
-          "correctAnswer": 1,
-          "explanation": "It's a prayer for the deceased's soul."
-        },
-        {
-          "type": "multipleChoice",
-          "question": "At a Yoruba funeral, what colour is typically worn?",
-          "options": [
-            "White",
-            "Red",
-            "Black",
-            "Green"
-          ],
-          "correctAnswer": 2,
-          "explanation": "Black or dark colours are mourning colours."
-        }
-      ],
-      "segmentCustomizations": {
-        "parent": {
-          "tips": [
-            "When a family friend loses a loved one, teach your children to say 'Ẹ kú ìnú rere'."
-          ]
-        },
-        "young": {
-          "tips": [
-            "It's important to show up for friends during loss. Use these phrases to express support."
-          ]
-        },
-        "pro": {
-          "tips": [
-            "If a colleague experiences a bereavement, a sincere 'Ẹ kú ìnú rere' goes a long way."
-          ]
-        },
-        "marriage": {
-          "tips": [
-            "When your spouse's family faces a loss, these phrases help you offer appropriate condolences."
-          ]
-        },
-        "nigeria": {
-          "tips": [
-            "Attending funerals is common; knowing these phrases shows respect."
-          ]
-        }
-      },
-      "tips": [
-        "Speak softly and sincerely when offering condolences.",
-        "Sometimes just sitting with the bereaved in silence is more powerful than words."
-      ],
-      "prerequisites": [
-        "Complete Level 28: Compliments"
-      ],
-      "unlocks": [
-        "Access to Level 30: Test 3"
-      ],
-      "estimatedTime": "15-20 minutes",
-      "xpReward": 25,
-      "difficulty": "Intermediate",
-      "tags": [
-        "condolences",
-        "funerals",
-        "level-29"
-      ]
-    },
-    {
-      "level": 30,
-      "topic": "Test 3",
-      "subTopic": "Assessment",
-      "title": "Test 3",
-      "description": "Assessment: Role‑play – a friend is sad. Ask what’s wrong, listen, and offer appropriate comfort.",
-      "learningObjectives": [
-        "Demonstrate comprehension of health, questions, preferences, gossip, mood, invitations, compliments, and condolences",
-        "Apply empathy and comfort phrases",
-        "Navigate a sensitive conversation"
+        "Understand vocabulary from travel, school, clothing, cooking and digital communication",
+        "Use location, comparison, future and obligation patterns",
+        "Respond appropriately in short everyday conversations"
       ],
       "vocabulary": [],
       "grammarPoints": [],
@@ -10394,170 +10404,170 @@
       "practiceExercises": [
         {
           "type": "multipleChoice",
-          "question": "Your friend looks sad. How do you ask what's wrong?",
+          "question": "You want to ask where the bank is. Which question is correct?",
           "options": [
-            "Báwo ni ara rẹ?",
-            "Kí ló dé tí o rí báyìí?",
-            "Ṣé o gbọ́?",
-            "Kí ló ń ṣẹlẹ̀?"
+            "Níbo ni báǹkì wà?",
+            "Báǹkì dàra jù.",
+            "Mo lọ báǹkì lọ́la.",
+            "Báǹkì ń jẹun."
+          ],
+          "correctAnswer": 0,
+          "explanation": "'Níbo ni ... wà?' asks where a place is."
+        },
+        {
+          "type": "multipleChoice",
+          "question": "What does 'gbọ́dọ̀' express?",
+          "options": [
+            "A possibility",
+            "An obligation",
+            "A comparison",
+            "A location"
           ],
           "correctAnswer": 1,
-          "explanation": "'Kí ló dé tí o rí báyìí?' means 'Why do you look like this?' – appropriate for a sad friend."
+          "explanation": "'Gbọdọ̀' expresses must or have to."
         },
         {
           "type": "multipleChoice",
-          "question": "Your friend says 'Ọkàn mi bàjẹ́'. What does that mean?",
+          "question": "Choose the correct phrase for 'new clothes'.",
           "options": [
-            "I am happy",
-            "I am angry",
-            "I am sad",
-            "I am confused"
-          ],
-          "correctAnswer": 2,
-          "explanation": "'Ọkàn mi bàjẹ́' means 'my heart is broken' – sadness."
-        },
-        {
-          "type": "multipleChoice",
-          "question": "What comforting phrase can you offer?",
-          "options": [
-            "Ẹ máa ṣe",
-            "Inú mi dùn",
-            "Mo fẹ́ràn rẹ",
-            "Ó dára"
+            "aṣọ tuntun",
+            "bàtà kékeré",
+            "ìwé tuntun",
+            "ọ̀nà gùn"
           ],
           "correctAnswer": 0,
-          "explanation": "'Ẹ máa ṣe' (be strong) is a comforting encouragement."
+          "explanation": "The adjective follows the noun: aṣọ tuntun."
         },
         {
           "type": "multipleChoice",
-          "question": "Your friend mentions they failed an exam. You want to say 'Don't worry, God will help you'. What do you say?",
+          "question": "Which sentence means 'I received the message'?",
           "options": [
-            "Má ṣàníyàn, Ọlọ́run á ràn ọ́ lọ́wọ́",
-            "Ó dára, kọ́",
-            "Mo rí i",
-            "Kò burú"
-          ],
-          "correctAnswer": 0,
-          "explanation": "That phrase combines comfort and faith."
-        },
-        {
-          "type": "multipleChoice",
-          "question": "After comforting, you want to change the mood by inviting them to eat. How do you say 'Let's eat together'?",
-          "options": [
-            "Jẹ́ ká jẹun papọ̀",
-            "Wá jẹun",
-            "Mo fẹ́ jẹun",
-            "Jẹun"
-          ],
-          "correctAnswer": 0,
-          "explanation": "'Jẹ́ ká jẹun papọ̀' is an inclusive invitation."
-        },
-        {
-          "type": "multipleChoice",
-          "question": "Your friend accepts and thanks you. How do you respond?",
-          "options": [
-            "Kò tọ́pẹ́",
-            "Ẹ ṣé",
-            "Ó dára",
-            "Mo dúpẹ́"
-          ],
-          "correctAnswer": 0,
-          "explanation": "'Kò tọ́pẹ́' is 'you're welcome'."
-        },
-        {
-          "type": "multipleChoice",
-          "question": "What should you avoid doing when a friend is sad?",
-          "options": [
-            "Listening patiently",
-            "Offering solutions immediately",
-            "Sitting in silence",
-            "Praying for them"
+            "Mo ránṣẹ́ sí ọ.",
+            "Mo gba ìfiránṣẹ́ náà.",
+            "Mo pe ọ.",
+            "Mo ṣí fóònù."
           ],
           "correctAnswer": 1,
-          "explanation": "Sometimes just listening is better than immediate solutions."
+          "explanation": "'Mo gba ìfiránṣẹ́ náà' means I received the message."
         },
         {
           "type": "multipleChoice",
-          "question": "If your friend says 'Mo kórìíra ayé', what emotion are they expressing?",
+          "question": "Complete the comparison: 'Adé ga ___ Bísí lọ.'",
           "options": [
-            "Happiness",
-            "Anger at the world",
-            "Excitement",
-            "Confusion"
+            "sí",
+            "jù",
+            "ní",
+            "pẹ̀lú"
           ],
           "correctAnswer": 1,
-          "explanation": "'Mo kórìíra ayé' means 'I hate the world' – anger/frustration."
+          "explanation": "The comparative pattern is 'jù ... lọ'."
         },
         {
           "type": "multipleChoice",
-          "question": "Which phrase shows you are offering condolences for a loss?",
+          "question": "What does 'ojútùú' mean?",
           "options": [
-            "Ẹ kú ìnú rere",
-            "Ẹ kú iṣẹ́",
-            "Ẹ káàárọ̀",
-            "Ẹ kú ojúmọ́"
+            "Problem",
+            "Solution",
+            "Journey",
+            "Driver"
           ],
-          "correctAnswer": 0,
-          "explanation": "That's a condolence phrase."
+          "correctAnswer": 1,
+          "explanation": "'Ojútùú' means solution."
         },
         {
           "type": "multipleChoice",
-          "question": "After the conversation, your friend says 'Mo dúpẹ́ púpọ̀'. What do you say?",
+          "question": "You want to say 'I will go tomorrow'. Which is correct?",
           "options": [
-            "Kò tọ́pẹ́",
-            "Ó dára",
-            "Bẹ́ẹ̀ ni",
-            "Mo fẹ́ràn rẹ"
+            "Màá lọ lọ́la.",
+            "Mo lọ lánàá.",
+            "Mo ń lọ nísinsìnyí.",
+            "Kò lọ síbẹ̀."
           ],
           "correctAnswer": 0,
-          "explanation": "'Kò tọ́pẹ́' is the appropriate response to thanks."
+          "explanation": "'Màá lọ lọ́la' expresses a future intention."
+        },
+        {
+          "type": "multipleChoice",
+          "question": "Which word means 'teacher'?",
+          "options": [
+            "akẹ́kọ̀ọ́",
+            "olùkọ́",
+            "ìwé",
+            "kíláàsì"
+          ],
+          "correctAnswer": 1,
+          "explanation": "'Olùkọ́' means teacher."
+        },
+        {
+          "type": "multipleChoice",
+          "question": "A phone is damaged. Which phrase best describes it?",
+          "options": [
+            "Fóònù mi bàjẹ́.",
+            "Fóònù mi ga.",
+            "Fóònù mi ń jẹun.",
+            "Fóònù mi wà lọ́la."
+          ],
+          "correctAnswer": 0,
+          "explanation": "'Bàjẹ́' describes something damaged or broken."
+        },
+        {
+          "type": "multipleChoice",
+          "question": "Someone asks if you can help. Which phrase expresses ability?",
+          "options": [
+            "Mo fẹ́ ràn ọ́ lọ́wọ́.",
+            "Mo lè ràn ọ́ lọ́wọ́.",
+            "Mo gbọ́dọ̀ lọ.",
+            "Mo ti dé."
+          ],
+          "correctAnswer": 1,
+          "explanation": "'Lè' expresses ability: I can help you."
         }
       ],
       "segmentCustomizations": {
         "parent": {
           "tips": [
-            "Role‑play this scenario with your child to build empathy and language skills."
+            "Review the lesson topics together and encourage complete answers."
           ]
         },
         "young": {
           "tips": [
-            "Practice comforting a friend – it's a valuable life skill."
+            "Use the questions as a quick review of everyday Yoruba."
           ]
         },
         "pro": {
           "tips": [
-            "In the workplace, showing empathy to a stressed colleague builds trust."
+            "Focus on clear grammar and appropriate register."
           ]
         },
         "marriage": {
           "tips": [
-            "Use these phrases to comfort your spouse during tough times."
+            "Practise the dialogues together and switch roles."
           ]
         },
         "nigeria": {
           "tips": [
-            "Emotional support is highly valued – knowing these phrases helps you connect."
+            "Pay attention to tone marks and local usage differences."
           ]
         }
       },
       "tips": [
-        "Review vocabulary from levels 21-29 before starting.",
-        "Take your time; empathy requires genuine feeling.",
-        "You can retry if needed."
+        "Read each question carefully.",
+        "Use the grammar patterns from Levels 31–39.",
+        "Review any topic where you were unsure."
       ],
       "prerequisites": [
-        "Complete Level 29: Condolences"
+        "Complete Level 39"
       ],
       "unlocks": [
-        "Access to Level 31: Travel"
+        "Access to Level 41: Proverbs"
       ],
-      "estimatedTime": "10-15 minutes",
-      "xpReward": 50,
+      "estimatedTime": "20-25 minutes",
+      "xpReward": 100,
       "difficulty": "Intermediate",
       "tags": [
         "test",
         "assessment",
-        "level-30"
+        "level-40"
       ]
     },
     {
