@@ -2205,8 +2205,8 @@
         },
         {
           "word": "Ịrụ ọrụ",
-          "translation": "I am busy",
-          "pronunciation": "ah-noh m or-roo",
+          "translation": "Working / To work",
+          "pronunciation": "ee-roo or-roo",
           "example": "Ana m arụ ọrụ, enweghị m oge.",
           "culturalNote": "Excuse to leave or decline.",
           "audioId": ""
@@ -3174,7 +3174,7 @@
           "translation": "Head",
           "pronunciation": "ee-see",
           "example": "Isi na-afụ m ụfụ.",
-          "culturalNote": "Literal: 'My head is spinning' – means dizzy or headache.",
+          "culturalNote": "This expression means that the head hurts; use a different phrase to describe dizziness.",
           "audioId": ""
         },
         {
@@ -3253,7 +3253,7 @@
       "grammarPoints": [
         {
           "concept": "Expressing Pain",
-          "explanation": "Use 'na-egbu m mgbu' (is causing me pain) or 'na-afụ ụfụ' (hurts). 'Isi na-afụ m ụfụ' (my head is spinning) is idiomatic.",
+          "explanation": "Use 'na-egbu m mgbu' (is causing me pain) or 'na-afụ ụfụ' (hurts). 'Isi na-afụ m ụfụ' means 'I have a headache'.",
           "examples": [
             "Aka m na-egbu m mgbu",
             "Afọ na-afụ m ụfụ",
@@ -3999,9 +3999,9 @@
         },
         {
           "word": "Igwe ọkụ",
-          "translation": "Generator / Battery",
-          "pronunciation": "m-kpoo-roo",
-          "example": "Gbanye mkpụrụ, biko.",
+          "translation": "Generator",
+          "pronunciation": "ee-gweh or-koo",
+          "example": "Gbanye igwe ọkụ, biko.",
           "culturalNote": "Common term for a generator; battery is usually 'batrị'.",
           "audioId": ""
         },
@@ -9594,9 +9594,9 @@
           "audioId": ""
         },
         {
-          "word": "Kpọọ",
+          "word": "Sie",
           "translation": "Boil / Heat",
-          "pronunciation": "kpo-oh",
+          "pronunciation": "see-eh",
           "example": "Sie mmiri tupu ị tinye tea.",
           "culturalNote": "Boil water.",
           "audioId": ""
@@ -9618,9 +9618,9 @@
           "audioId": ""
         },
         {
-          "word": "Nụrụ",
+          "word": "Detụ ire",
           "translation": "Taste",
-          "pronunciation": "noo-roo",
+          "pronunciation": "deh-too ee-reh",
           "example": "Detụ ya ire ma ọ dị ụtọ.",
           "culturalNote": "Check seasoning.",
           "audioId": ""
@@ -9739,7 +9739,7 @@
           "type": "multipleChoice",
           "question": "How do you say 'Turn off the generator'?",
           "options": [
-            "Gbanye mkpụrụ",
+            "Gbanye igwe ọkụ",
             "Gbachie mkpụrụ",
             "Tinye mkpụrụ",
             "Kwụsị mkpụrụ"
