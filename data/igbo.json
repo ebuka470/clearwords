@@ -289,7 +289,7 @@
           "word": "Abụọ",
           "translation": "Two",
           "pronunciation": "ah-BWUH",
-          "example": "Abụọ ụmụaka nọ ebe a. (Two children are here.)",
+          "example": "Ụmụaka abụọ nọ ebe a. (Two children are here.)",
           "culturalNote": "Numbers in Igbo are often used in proverbs. 'Abụọ abụọ' means 'two by two'.",
           "audioId": ""
         },
@@ -297,7 +297,7 @@
           "word": "Atọ",
           "translation": "Three",
           "pronunciation": "ah-TOH",
-          "example": "Atọ ụbọchị gara aga. (Three days passed.)",
+          "example": "Ụbọchị atọ gara aga. (Three days ago.)",
           "culturalNote": "The number three is considered sacred in Igbo cosmology, representing the three worlds: the living, the ancestors, and the unborn.",
           "audioId": ""
         },
@@ -305,7 +305,7 @@
           "word": "Anọ",
           "translation": "Four",
           "pronunciation": "ah-NOH",
-          "example": "Anọ ụkwụ oche. (Four legs of the chair.)",
+          "example": "Ụkwụ oche anọ. (Four chair legs.)",
           "culturalNote": "Four market days (Eke, Orie, Afọ, Nkwọ) form the traditional Igbo week.",
           "audioId": ""
         },
@@ -649,7 +649,7 @@
           "explanation": "To negate 'bụ', add '-ghị' to form 'bụghị'.",
           "examples": [
             "Ọ bụghị eziokwu",
-            "Nke a bụghị m"
+            "Nke a abụghị nke m"
           ],
           "pattern": "[Noun/Pronoun] + bụghị + [complement]"
         }
@@ -911,14 +911,14 @@
       "dialogue": [
         {
           "speaker": "Ifeanyi",
-          "text": "Ọ m kpatara ihe ahụ. Ọ dị m nwute.",
+          "text": "Ọ bụ m kpatara ihe ahụ. Ọ dị m nwute.",
           "translation": "I caused that. I am sorry.",
           "audioContext": "Apology",
           "audioId": ""
         },
         {
           "speaker": "Adaeze",
-          "text": "Ndo, ọ dị mma. Gbaghara m gị.",
+          "text": "Ndo, ọ dị mma. Gbaghara m.",
           "translation": "Sorry (empathy), it's okay. I forgive you.",
           "audioContext": "Acceptance",
           "audioId": ""
@@ -1147,7 +1147,7 @@
           "word": "Enyemaka",
           "translation": "Help",
           "pronunciation": "eh-nyeh-mah-kah",
-          "example": "Chọrọ m enyemaka gị.",
+          "example": "Achọrọ m enyemaka gị.",
           "culturalNote": "Asking for assistance.",
           "audioId": ""
         }
@@ -1157,7 +1157,7 @@
           "concept": "Expressing Want/Need",
           "explanation": "The verb 'chọrọ' (want/need) is used with the pronoun prefix: A chọrọ m (I want), Ị chọrọ (you want), Ọ chọrọ (he/she wants).",
           "examples": [
-            "A chọrọ m mmiri",
+            "Achọrọ m mmiri",
             "Ị chọrọ nri?",
             "Ha chọrọ enyemaka"
           ],
@@ -1177,7 +1177,7 @@
       "dialogue": [
         {
           "speaker": "Obinna",
-          "text": "Nnọọ, nne. A chọrọ m mmiri, biko.",
+          "text": "Nnọọ, nne. Achọrọ m mmiri, biko.",
           "translation": "Welcome, mother. I want water, please.",
           "audioContext": "Request",
           "audioId": ""
@@ -1226,13 +1226,13 @@
           "type": "multipleChoice",
           "question": "How do you say 'I want water' in Igbo?",
           "options": [
-            "A chọrọ m mmiri",
+            "Achọrọ m mmiri",
             "Ị chọrọ mmiri",
             "Nye m mmiri",
             "Mmiri dị mma"
           ],
           "correctAnswer": 0,
-          "explanation": "'A chọrọ m mmiri' is 'I want water'."
+          "explanation": "'Achọrọ m mmiri' is 'I want water'."
         },
         {
           "type": "multipleChoice",
@@ -1371,7 +1371,7 @@
           "word": "Ogede",
           "translation": "Plantain",
           "pronunciation": "oh-geh-deh",
-          "example": "Ogede na groundnut na-aga ofuma.",
+          "example": "Unere na ahụekere na-atọ ụtọ ọnụ.",
           "culturalNote": "Ogede (plantain) is often roasted over charcoal and eaten with groundnut.",
           "audioId": ""
         },
@@ -1392,7 +1392,7 @@
           "audioId": ""
         },
         {
-          "word": "Ntụkwasị",
+          "word": "Gbakwunye",
           "translation": "Add (more)",
           "pronunciation": "n-too-kwa-see",
           "example": "Biko, ntụkwasị ose.",
@@ -1505,7 +1505,7 @@
           "question": "How do you say 'Yam and egg' in Igbo?",
           "options": [
             "Ji na àkwá",
-            "Ogede na groundnut",
+            "Unere na ahụekere",
             "Suya na ose",
             "Nri ụtụtụ"
           ],
@@ -2204,10 +2204,10 @@
           "audioId": ""
         },
         {
-          "word": "Anọ m ọrụ",
+          "word": "Ịrụ ọrụ",
           "translation": "I am busy",
           "pronunciation": "ah-noh m or-roo",
-          "example": "Anọ m ọrụ, enweghị m oge.",
+          "example": "Ana m arụ ọrụ, enweghị m oge.",
           "culturalNote": "Excuse to leave or decline.",
           "audioId": ""
         },
@@ -2307,7 +2307,7 @@
         },
         {
           "speaker": "Ezinne",
-          "text": "Ọ dịghị m aka. Anọ m ọrụ n'ezie. M ga-ezitere gị ozi.",
+          "text": "Enweghị m ohere. Ana m arụ ọrụ n'ezie. M ga-ezitere gị ozi.",
           "translation": "I can't. I'm really busy. I will send you a message.",
           "audioContext": "Politely declining",
           "audioId": ""
@@ -2366,13 +2366,13 @@
           "type": "multipleChoice",
           "question": "How do you say 'I am busy' in Igbo?",
           "options": [
-            "Anọ m ọrụ",
+            "Ana m arụ ọrụ",
             "Ọ na-aga m",
             "Ụra na-atụ m",
             "Agụụ na-agụ m"
           ],
           "correctAnswer": 0,
-          "explanation": "'Anọ m ọrụ' literally 'I am at work' means busy."
+          "explanation": "'Ana m arụ ọrụ' literally 'I am at work' means busy."
         },
         {
           "type": "multipleChoice",
@@ -2407,7 +2407,7 @@
         },
         "young": {
           "tips": [
-            "Use 'Anọ m ọrụ' as a polite way to end a phone call with parents."
+            "Use 'Ana m arụ ọrụ' as a polite way to end a phone call with parents."
           ]
         },
         "pro": {
@@ -3173,7 +3173,7 @@
           "word": "Isi",
           "translation": "Head",
           "pronunciation": "ee-see",
-          "example": "Isi m na-awụ.",
+          "example": "Isi na-afụ m ụfụ.",
           "culturalNote": "Literal: 'My head is spinning' – means dizzy or headache.",
           "audioId": ""
         },
@@ -3221,7 +3221,7 @@
           "word": "Afọ",
           "translation": "Stomach / Belly",
           "pronunciation": "ah-foh",
-          "example": "Afọ na-agwọ m.",
+          "example": "Afọ na-afụ m ụfụ.",
           "culturalNote": "I have stomach ache.",
           "audioId": ""
         },
@@ -3253,10 +3253,10 @@
       "grammarPoints": [
         {
           "concept": "Expressing Pain",
-          "explanation": "Use 'na-egbu m mgbu' (is causing me pain) or 'na-afụ ụfụ' (hurts). 'Isi m na-awụ' (my head is spinning) is idiomatic.",
+          "explanation": "Use 'na-egbu m mgbu' (is causing me pain) or 'na-afụ ụfụ' (hurts). 'Isi na-afụ m ụfụ' (my head is spinning) is idiomatic.",
           "examples": [
             "Aka m na-egbu m mgbu",
-            "Afọ na-agwọ m",
+            "Afọ na-afụ m ụfụ",
             "Ọkpụkpụ m na-afụ ụfụ"
           ],
           "pattern": "[Body part] + na- + [pain expression]"
@@ -3324,7 +3324,7 @@
           "type": "multipleChoice",
           "question": "How do you say 'My head hurts'?",
           "options": [
-            "Isi m na-awụ",
+            "Isi na-afụ m ụfụ",
             "Isi m na-egbu m mgbu",
             "Aka m na-afụ ụfụ",
             "Ụkwụ m na-egbu m"
@@ -3372,13 +3372,13 @@
           "type": "multipleChoice",
           "question": "Which phrase describes a stomach ache?",
           "options": [
-            "Afọ na-agwọ m",
+            "Afọ na-afụ m ụfụ",
             "Isi na-awụ m",
             "Ụkwụ na-egbu m",
             "Aka na-afụ m ụfụ"
           ],
           "correctAnswer": 0,
-          "explanation": "'Afọ na-agwọ m' means 'my stomach is hurting me'."
+          "explanation": "'Afọ na-afụ m ụfụ' means 'my stomach is hurting me'."
         }
       ],
       "segmentCustomizations": {
@@ -3389,7 +3389,7 @@
         },
         "young": {
           "tips": [
-            "Use these terms if you feel unwell while in Nigeria – 'Isi m na-awụ' is widely understood."
+            "Use these terms if you feel unwell while in Nigeria – 'Isi na-afụ m ụfụ' is widely understood."
           ]
         },
         "pro": {
@@ -3757,7 +3757,7 @@
           "audioId": ""
         },
         {
-          "word": "Fụọ",
+          "word": "Sa ezé",
           "translation": "Brush (teeth)",
           "pronunciation": "foo-oh",
           "example": "A fụrụ m ezé m.",
@@ -3998,11 +3998,11 @@
           "audioId": ""
         },
         {
-          "word": "Mkpụrụ",
+          "word": "Igwe ọkụ",
           "translation": "Generator / Battery",
           "pronunciation": "m-kpoo-roo",
           "example": "Gbanye mkpụrụ, biko.",
-          "culturalNote": "'Mkpụrụ' short for 'mkpụrụ ọkụ' (power plant).",
+          "culturalNote": "Common term for a generator; battery is usually 'batrị'.",
           "audioId": ""
         },
         {
@@ -4380,7 +4380,7 @@
         },
         {
           "speaker": "Nkechi",
-          "text": "A bụ m onye ahịa. A na-ere m akwa.",
+          "text": "A bụ m onye ahịa. Ana m ere akwa.",
           "translation": "I am a trader. I sell clothes.",
           "audioContext": "Response",
           "audioId": ""
@@ -4925,7 +4925,7 @@
       "dialogue": [
         {
           "speaker": "Ada",
-          "text": "Ihu igwe taa dị ụkọ! Anwụ ọkụ nke ukwuu.",
+          "text": "Ihu igwe taa dị mma! Anwụ ọkụ nke ukwuu.",
           "translation": "The weather today is extreme! The sun is very hot.",
           "audioContext": "Comment",
           "audioId": ""
@@ -5603,7 +5603,7 @@
           "word": "Afọ ole?",
           "translation": "How old?",
           "pronunciation": "ah-for oh-leh",
-          "example": "Afa ole ka ị dị?",
+          "example": "Afọ ole ka ị dị?",
           "culturalNote": "Asking age is normal.",
           "audioId": ""
         },
@@ -6931,10 +6931,10 @@
           "audioId": ""
         },
         {
-          "word": "Ọ bụ Chukwu",
+          "word": "Ọ bụrụ na Chukwu chọrọ",
           "translation": "God willing",
           "pronunciation": "aw boo choo-kwoo",
-          "example": "Ọ bụ Chukwu, m ga-abịa.",
+          "example": "Ọ bụrụ na Chukwu chọrọ, m ga-abịa.",
           "culturalNote": "Pious deferral.",
           "audioId": ""
         },
@@ -7060,7 +7060,7 @@
         },
         {
           "title": "God Willing",
-          "content": "Ọ bụ Chukwu (If God wills) is a common qualifier. It acknowledges that plans are not certain, and also reflects deep faith."
+          "content": "Ọ bụrụ na Chukwu chọrọ (If God wills) is a common qualifier. It acknowledges that plans are not certain, and also reflects deep faith."
         }
       ],
       "practiceExercises": [
@@ -7071,7 +7071,7 @@
             "M ga-agbalị",
             "Ọ ga-amasị m ịbịa",
             "Anọghị m n'obodo",
-            "Ọ bụ Chukwu"
+            "Ọ bụrụ na Chukwu chọrọ"
           ],
           "correctAnswer": 1,
           "explanation": "'Ọ ga-amasị m' shows genuine desire to attend."
@@ -7094,7 +7094,7 @@
           "options": [
             "Ọ dị m nwute, enweghị m ike ịbịa",
             "Aga m abịa",
-            "Ọ bụ Chukwu",
+            "Ọ bụrụ na Chukwu chọrọ",
             "Anọghị m ebe ahụ"
           ],
           "correctAnswer": 0,
@@ -7148,7 +7148,7 @@
         },
         "nigeria": {
           "tips": [
-            "Some communities expect you to say 'Ọ bụ Chukwu' even for definite plans – it's humility."
+            "Some communities expect you to say 'Ọ bụrụ na Chukwu chọrọ' even for definite plans – it's humility."
           ]
         }
       },
@@ -8838,7 +8838,7 @@
         },
         {
           "speaker": "Chidi",
-          "text": "A na-esi m nri. Nri ji na àkwá.",
+          "text": "Ana m esi nri. Nri ji na àkwá.",
           "translation": "I am cooking food. Yam and eggs.",
           "audioContext": "Current activity",
           "audioId": ""
@@ -8852,7 +8852,7 @@
         },
         {
           "speaker": "Chidi",
-          "text": "Chee ntị! Mmiri na-ezo. Bata ngwa ngwa.",
+          "text": "Gee ntị! Mmiri na-ezo. Bata ngwa ngwa.",
           "translation": "Listen! It is raining. Come in quickly.",
           "audioContext": "Urgent",
           "audioId": ""
@@ -9578,10 +9578,10 @@
           "audioId": ""
         },
         {
-          "word": "Gbanwụọ",
+          "word": "Gbanye",
           "translation": "Switch on",
           "pronunciation": "gba-nwoo-oh",
-          "example": "Gbanwụọ ọkụ, biko.",
+          "example": "Gbanye ọkụ, biko.",
           "culturalNote": "Turn on light/appliance.",
           "audioId": ""
         },
@@ -9597,7 +9597,7 @@
           "word": "Kpọọ",
           "translation": "Boil / Heat",
           "pronunciation": "kpo-oh",
-          "example": "Kpọọ mmiri tupu ị tinye tea.",
+          "example": "Sie mmiri tupu ị tinye tea.",
           "culturalNote": "Boil water.",
           "audioId": ""
         },
@@ -9621,7 +9621,7 @@
           "word": "Nụrụ",
           "translation": "Taste",
           "pronunciation": "noo-roo",
-          "example": "Nụrụ ya ma ọ dị ụtọ.",
+          "example": "Detụ ya ire ma ọ dị ụtọ.",
           "culturalNote": "Check seasoning.",
           "audioId": ""
         }
@@ -9739,7 +9739,7 @@
           "type": "multipleChoice",
           "question": "How do you say 'Turn off the generator'?",
           "options": [
-            "Gbanwụọ mkpụrụ",
+            "Gbanye mkpụrụ",
             "Gbachie mkpụrụ",
             "Tinye mkpụrụ",
             "Kwụsị mkpụrụ"
