@@ -3555,7 +3555,7 @@
         },
         {
           "speaker": "Adanna",
-          "text": "Daalụ. Ọ dị acha anụnụ anụnụ. Azụrụ m Ankara n'ahịa.",
+          "text": "Daalụ. Ọ bụ acha anụnụ anụnụ. Azụrụ m Ankara n'ahịa.",
           "translation": "Thank you. It is blue. I bought the Ankara at the market.",
           "audioContext": "Response",
           "audioId": ""
@@ -6638,7 +6638,7 @@
         {
           "word": "Ịkpọ òkù",
           "translation": "Invitation / inviting",
-          "pronunciation": "or-ree-ree",
+          "pronunciation": "ee-kpoh oh-koo",
           "example": "A kpọrọ m òkù.",
           "culturalNote": "A common expression meaning to invite someone or issue an invitation.",
           "audioId": ""
@@ -7509,11 +7509,11 @@
           "audioId": ""
         },
         {
-          "word": "Ị ga-ebi ndụ ogologo",
-          "translation": "You will live long",
-          "pronunciation": "ee gah eh-bee n-doo oh-goh-loh-goh",
-          "example": "Ị ga-ebi ndụ ogologo, nne.",
-          "culturalNote": "Blessing to the bereaved.",
+          "word": "Chineke ga-akasi gị obi",
+          "translation": "God will comfort you",
+          "pronunciation": "chee-neh-keh gah ah-kah-see gee oh-bee",
+          "example": "Chineke ga-akasi gị obi.",
+          "culturalNote": "A faith-based expression of comfort; use when appropriate to the listener's beliefs.",
           "audioId": ""
         },
         {
@@ -7535,7 +7535,7 @@
         {
           "word": "Daalụ maka nkasi obi unu",
           "translation": "Thank you for your comfort / condolences",
-          "pronunciation": "dah-loo mah-kah n-doh gee",
+          "pronunciation": "dah-loo mah-kah n-kah-see oh-bee oo-noo",
           "example": "Daalụ maka nkasi obi unu.",
           "culturalNote": "A response expressing gratitude for other people's sympathy and support.",
           "audioId": ""
@@ -7571,8 +7571,8 @@
         },
         {
           "speaker": "Ada",
-          "text": "Daalụ, Chuka. Ọ bụ ọnwụ siri ike.",
-          "translation": "Thank you, Chuka. It was a hard death.",
+          "text": "Daalụ, Chuka. Ọ bụ oge siri ike.",
+          "translation": "Thank you, Chuka. This is a difficult time.",
           "audioContext": "Gratitude",
           "audioId": ""
         },
@@ -9652,7 +9652,7 @@
       "dialogue": [
         {
           "speaker": "Nne",
-          "text": "Ada, bịa zie m nri.",
+          "text": "Ada, bịa sie m nri.",
           "translation": "Ada, come and cook for me.",
           "audioContext": "Call",
           "audioId": ""
@@ -9687,14 +9687,14 @@
         },
         {
           "speaker": "Ada",
-          "text": "M ga-eme nke ahụ. Ọ ga-esi ruo mgbe?",
+          "text": "Ọ ga-ewe oge ole ka o sie?",
           "translation": "I will do that. How long will it cook?",
           "audioContext": "Clarify",
           "audioId": ""
         },
         {
           "speaker": "Nne",
-          "text": "Chere ihe dịka nkeji iri, gbachie ọkụ, nụrụ ya.",
+          "text": "Chere ihe dịka nkeji iri, gbanyụọ ọkụ, detụ ya ire.",
           "translation": "Wait about ten minutes, turn off the heat, taste it.",
           "audioContext": "Final steps",
           "audioId": ""
@@ -11146,8 +11146,8 @@
         },
         {
           "speaker": "Chibụike",
-          "text": "Ọ dị mma, mana enweghị m gbese. Ajebo ka ị bụ?",
-          "translation": "I'm good, but I have no cash. Are you an ajebo?",
+          "text": "Ọ dị mma, mana enweghị m ego ugbu a. Ajebo ka ị bụ?",
+          "translation": "I'm good, but I don't have money right now. Are you an ajebo?",
           "audioContext": "Teasing",
           "audioId": ""
         },
@@ -11160,7 +11160,7 @@
         },
         {
           "speaker": "Chibụike",
-          "text": "Ọ bụrụ na enwere m gbese, m ga-abịa. Ma nwatakịrị a kọnkọ nke ukwuu, gị onwe gị!",
+          "text": "Ọ bụrụ na enwere m ego, m ga-abịa. Ma nwatakịrị a kọnkọ nke ukwuu, gị onwe gị!",
           "translation": "If I have money, I will come. But this child is very stubborn, you yourself!",
           "audioContext": "Playful insult",
           "audioId": ""
