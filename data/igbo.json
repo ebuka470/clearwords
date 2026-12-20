@@ -1371,7 +1371,7 @@
           "word": "Ogede",
           "translation": "Plantain",
           "pronunciation": "oh-geh-deh",
-          "example": "Unere na ahụekere na-atọ ụtọ ọnụ.",
+          "example": "Ogede na ahụekere na-atọ ụtọ ọnụ.",
           "culturalNote": "Ogede (plantain) is often roasted over charcoal and eaten with groundnut.",
           "audioId": ""
         },
@@ -1394,8 +1394,8 @@
         {
           "word": "Gbakwunye",
           "translation": "Add (more)",
-          "pronunciation": "n-too-kwa-see",
-          "example": "Biko, ntụkwasị ose.",
+          "pronunciation": "gba-deh-zhee-eh",
+          "example": "Biko, gbakwunye ose.",
           "culturalNote": "Used when asking for extra portion.",
           "audioId": ""
         },
@@ -1411,7 +1411,7 @@
           "word": "Kechie",
           "translation": "Pack / Wrap",
           "pronunciation": "keh-chee-eh",
-          "example": "Biko, kechie m ya were laa.",
+          "example": "Biko, kechie ya ka m were laa.",
           "culturalNote": "Asking for takeaway.",
           "audioId": ""
         },
@@ -1419,7 +1419,7 @@
           "word": "Were laa",
           "translation": "Take away",
           "pronunciation": "weh-reh lah-ah",
-          "example": "A chọrọ m ji were laa.",
+          "example": "Achọrọ m ji were laa.",
           "culturalNote": "Phrase for takeout.",
           "audioId": ""
         }
@@ -1505,7 +1505,7 @@
           "question": "How do you say 'Yam and egg' in Igbo?",
           "options": [
             "Ji na àkwá",
-            "Unere na ahụekere",
+            "Ogede na ahụekere",
             "Suya na ose",
             "Nri ụtụtụ"
           ],
